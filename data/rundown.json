@@ -1,21 +1,21 @@
 {
   "event": {
-    "name": "Eagle TOP 2000",
+    "name": "Eagle TOP 2090",
     "rise": "RISE",
     "location": "Atlanta, GA",
     "dates": {
-      "en": "March 11–14, 2027"
+      "en": "December 10–13, 2026"
     },
     "timezone": "America/New_York",
     "dayDates": {
-      "1": "2027-03-11",
-      "2": "2027-03-12",
-      "3": "2027-03-13",
-      "4": "2027-03-14"
+      "1": "2026-12-10",
+      "2": "2026-12-11",
+      "3": "2026-12-12",
+      "4": "2026-12-13"
     },
-    "source": "V4 — Eagle Rundown — TOP 2000 (Corrected English)",
-    "version": "2027-03-13T12:32:34Z",
-    "revision": 4
+    "source": "V4 — Eagle Rundown — TOP 2090 (Corrected English)",
+    "version": "2026-12-09T22:04:44Z",
+    "revision": 5
   },
   "languages": [
     "en"
@@ -66,25 +66,25 @@
     "1": {
       "en": {
         "label": "Day 1",
-        "date": "Thursday, March 11, 2027"
+        "date": "Thursday, December 10, 2026"
       }
     },
     "2": {
       "en": {
         "label": "Day 2",
-        "date": "Friday, March 11, 2027"
+        "date": "Friday, December 11, 2026"
       }
     },
     "3": {
       "en": {
         "label": "Day 3",
-        "date": "Saturday, March 11, 2027"
+        "date": "Saturday, December 12, 2026"
       }
     },
     "4": {
       "en": {
         "label": "Day 4",
-        "date": "Sunday, March 11, 2027"
+        "date": "Sunday, December 13, 2026"
       }
     }
   },
