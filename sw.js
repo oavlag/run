@@ -1,13 +1,14 @@
 const CACHE_PREFIX = 'top000-github-pages-';
-const CACHE = CACHE_PREFIX + 'v5';
+const CACHE = CACHE_PREFIX + 'v6';
 const FILES = [
-  './', 'index.html', 'app.css', 'app.js', 'config.js', 'data/rundown.json',
+  './', 'index.html', 'app.css?v=6', 'app.js?v=6', 'config.js?v=6', 'data/rundown.json',
   'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
   'assets/eagle.svg', 'assets/legendarios.svg', 'assets/top.svg'
 ];
 
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
+  const requests = FILES.map(path => new Request(new URL(path, self.registration.scope), { cache: 'reload' }));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(requests)).then(() => self.skipWaiting()));
 });
 
 self.addEventListener('activate', event => {
