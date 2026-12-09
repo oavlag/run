@@ -24,8 +24,7 @@
     </div>
     <div class="sidebar-section-label">WORKSPACE</div>
     <nav class="side-links" aria-label="Sections">
-      <a href="#overview" class="side-link active"><span class="side-icon">◫</span>Overview</a>
-      <a href="#schedule" class="side-link"><span class="side-icon">▤</span>Schedule</a>
+      <a href="#schedule" class="side-link active"><span class="side-icon">▤</span>Schedule</a>
       <a href="#reference" class="side-link"><span class="side-icon">▧</span>Reference</a>
       <button id="sidebarSetBtn" type="button" class="side-link"><span class="side-icon">⚙</span>Settings</button>
     </nav>
@@ -47,25 +46,8 @@
     </header>
 
     <main class="page">
-      <section id="overview" class="hero" aria-label="Event overview">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> Eagle <span class="eyebrow-slash">/</span> RISE 2026</div>
-          <h1>Every moment.<br><span>One mission.</span></h1>
-          <p class="hero-description" id="mastSub">Master Rundown</p>
-          <div class="hero-meta"><span><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18"/></svg><span id="eventDates">December 10–13, 2026</span></span><span><svg viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span id="eventLocation">Atlanta, GA</span></span></div>
-        </div>
-        <div class="hero-art" aria-label="TOP 2090 branding"><div class="hero-art-top">LEGENDÁRIOS <span>•</span> OPERATIONS</div><div class="hero-art-mid"><div class="hero-art-ring"><span>TOP</span><strong>2090</strong></div></div><div class="hero-art-bottom">THE ROAD TO TRANSFORMATION <span>↗</span></div></div>
-      </section>
-
-      <section class="stats" aria-label="Schedule insights">
-        <div class="stat"><div class="stat-icon stat-orange">▤</div><div class="stat-info"><span>Total cues</span><strong id="statAll">—</strong><small>In the full rundown</small></div></div>
-        <div class="stat"><div class="stat-icon stat-blue">◷</div><div class="stat-info"><span>Showing now</span><strong id="statVisible">—</strong><small>After your filters</small></div></div>
-        <div class="stat"><div class="stat-icon stat-green">✓</div><div class="stat-info"><span>Completed</span><strong id="statDone">—</strong><small>Marked on this device</small></div></div>
-        <div class="stat"><div class="stat-icon stat-purple">▦</div><div class="stat-info"><span>Event days</span><strong id="statDays">4</strong><small>December 10–13</small></div></div>
-      </section>
-
       <section id="schedule" class="schedule-section" aria-label="Schedule">
-        <div class="section-heading"><div><div class="section-kicker">YOUR PLAYBOOK</div><h2>Run of show<span class="heading-dot">.</span></h2><p>Stay aligned. Find your role. Keep every cue moving.</p></div><button type="button" id="quickNowBtn" class="outline-btn"><span class="now-btn-circle" aria-hidden="true">●</span> Jump to current</button></div>
+        <div class="section-heading"><div><div class="section-kicker">YOUR PLAYBOOK</div><h1>Run of show<span class="heading-dot">.</span></h1><p>Stay aligned. Find your role. Keep every cue moving.</p></div><button type="button" id="quickNowBtn" class="outline-btn"><span class="now-btn-circle" aria-hidden="true">●</span> Jump to current</button></div>
         <div id="nowbar" class="nowbar" hidden><div class="nowbar-l"><span class="pulse"></span><div><small>LIVE EVENT TIMELINE</small><strong id="nowLabel">Loading event status…</strong></div></div><button id="nowBtn" class="nowjump">Go to cue <span>↗</span></button></div>
         <div id="delaybar" class="delaybar" hidden></div>
         <div class="filter-panel">
@@ -88,7 +70,7 @@
     </main>
   </div>
 </div>
-<nav class="mobile-nav" aria-label="Mobile navigation"><a href="#overview"><span>◫</span>Overview</a><a href="#schedule"><span>▤</span>Schedule</a><a href="#reference"><span>▧</span>Reference</a><button id="mobileSetBtn" type="button"><span>⚙</span>Settings</button></nav>
+<nav class="mobile-nav" aria-label="Mobile navigation"><a href="#schedule"><span>▤</span>Schedule</a><a href="#reference"><span>▧</span>Reference</a><button id="mobileSetBtn" type="button"><span>⚙</span>Settings</button></nav>
 <div id="sheet" class="sheet" hidden><div class="sheet-bg" data-close></div><div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><div class="sheet-hd"><div><small>PERSONALIZE YOUR VIEW</small><strong id="sheetTitle">Settings</strong></div><button class="icon-btn" data-close aria-label="Close settings">✕</button></div><label class="fld"><span id="lblMyDept">My team</span><select id="myDept" class="sel"></select></label><div class="fld"><span id="lblDelay">Running late</span><div class="delayctl" id="delayctl"><button data-delay="-15">−15</button><button data-delay="-5">−5</button><output id="delayVal">0</output><button data-delay="5">+5</button><button data-delay="15">+15</button><button data-delay="0" class="zero">Reset</button></div><p id="delayHint" class="hint"></p></div><div class="fld"><button id="clearDone" class="outline-btn wide">Clear all ticks</button></div><p id="verTxt" class="hint version-note"></p></div></div>
 <button id="installBtn" class="install" hidden>Add to home screen</button>
 <script src="config.js"></script><script src="app.js"></script>

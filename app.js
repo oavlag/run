@@ -84,9 +84,6 @@
   }
 
   function buildStatic() {
-    $("#mastSub").textContent = "Operational schedule · " + t("subtitle");
-    $("#eventDates").textContent = D.event.dates[lang];
-    $("#eventLocation").textContent = D.event.location;
     $("#q").placeholder = t("search");
     // Reset button has a visible icon and label in the new layout.
     // The jump button has a descriptive label in the new layout.
@@ -194,14 +191,7 @@
     $("#empty").hidden = rows.length > 0;
     $("#empty").textContent = t("empty");
 
-    var marked = D.cues.filter(function (c) { return !!done[c.ref]; }).length;
-    $("#statAll").textContent = D.cues.length;
-    $("#statVisible").textContent = rows.length;
-    $("#statDone").textContent = marked;
-    $("#statDays").textContent = Object.keys(D.days).length;
-    var pct = Math.round(marked * 100 / (D.cues.length || 1));
-    $("#progressText").textContent = pct + "% complete";
-    $("#progressFill").style.width = pct + "%";
+    renderProgress();
     var mineN = rows.filter(mine).length;
     $("#count").innerHTML = "<b>" + rows.length + "</b> " + esc(t("shown")) +
       (myDept !== "all" ? ' · <b class="hl">' + mineN + "</b> " + esc(t("mine_count")) : "");
@@ -223,7 +213,7 @@
   function cueHTML(c) {
     var L = c[lang], isMine = mine(c);
     var tags = c.depts.map(function (d) {
-      return '<span class="tag' + (d === myDept ? ' own' : '') +
+      return '<span class="tag team-tag' + (d === myDept ? ' own' : '') +
         '" style="background:' + D.depts[d].color + '">' + esc(deptName(d)) + '</span>';
     }).join('');
     var job = isMine ? '<div class="job"><b>' + esc(t('your_job')).toUpperCase() +
@@ -251,13 +241,12 @@
       '<div class="meta"><span class="tag secTag" style="background:' + c.sectionColor + '">' +
       esc(L.section) + '</span>' + tags + '</div>' + job + '</div>' +
       '<div class="cue-actions"><button class="tick" aria-label="' + esc(t('done')) + '" aria-pressed="' +
-      String(!!done[c.ref]) + '">✓</button><button type="button" class="cue-chevron" aria-expanded="false" aria-label="Show details for cue ' + esc(c.ref) + '">⌄</button></div></div>' +
+      String(!!done[c.ref]) + '"><span aria-hidden="true">✓</span></button><button type="button" class="cue-chevron" aria-expanded="false" aria-label="Show details for cue ' + esc(c.ref) + '">⌄</button></div></div>' +
       '<div class="cue-bd">' + dl + teamBlock + flag + '</div></article>';
   }
 
-  function renderCountersOnly() {
+  function renderProgress() {
     var marked = D.cues.filter(function (c) { return !!done[c.ref]; }).length;
-    $("#statDone").textContent = marked;
     var pct = Math.round(marked * 100 / (D.cues.length || 1));
     $("#progressText").textContent = pct + "% complete";
     $("#progressFill").style.width = pct + "%";
@@ -417,7 +406,7 @@
         set("done", JSON.stringify(done));
         art.classList.toggle("is-done");
         tick.setAttribute("aria-pressed", String(!!done[ref]));
-        renderCountersOnly();
+        renderProgress();
         return;
       }
       var hd = ev.target.closest(".cue-hd");
@@ -481,7 +470,7 @@
     $("#clearDone").addEventListener("click", function () {
       done = {}; set("done", "{}");
       $$(".cue").forEach(function (a) { a.classList.remove("is-done"); var b = a.querySelector(".tick"); if (b) b.setAttribute("aria-pressed","false"); });
-      renderCountersOnly();
+      renderProgress();
     });
 
     window.addEventListener("online", syncPull);
