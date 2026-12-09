@@ -28,13 +28,10 @@
 
   /* ---------- tempo ---------- */
   function eventNowAbs() {
-    var s = new Date().toLocaleString("en-US", { timeZone: D.event.timezone,
-      year: "numeric", month: "2-digit", day: "2-digit",
-      hour: "2-digit", minute: "2-digit", hour12: false });
-    var m = s.match(/(\d+)\/(\d+)\/(\d+),?\s+(\d+):(\d+)/);
-    if (!m) return null;
-    var h = (+m[4] === 24) ? 0 : +m[4];
-    var cur = Date.UTC(+m[3], +m[1] - 1, +m[2], h, +m[5]);
+    var now = new Date();
+    // Compare calendar times without applying daylight-saving offsets to the schedule.
+    var cur = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate(),
+      now.getHours(), now.getMinutes());
     var b = D.event.dayDates["1"].split("-");
     return Math.round((cur - Date.UTC(+b[0], +b[1] - 1, +b[2], 0, 0)) / 60000);
   }
@@ -91,13 +88,10 @@
     $("#lblMyDept").textContent = t("mydept");
     $("#lblDelay").textContent = t("delay");
     $("#clearDone").textContent = t("clear_done");
-    $("#glossBox").querySelector("summary").textContent = t("glossary");
-    $("#notesBox").querySelector("summary").textContent = t("notes");
-    $("#keyBox").querySelector("summary").textContent = t("deptkey");
     $("#delayHint").textContent = syncOn()
       ? "Shifts the schedule for everyone."
       : "Shifts every displayed time on this phone only.";
-    $("#footTxt").textContent = D.event.location + " · " + D.event.dates[lang] + " · local time (24h)";
+    $("#footTxt").textContent = D.event.location + " · " + D.event.dates[lang] + " · device time (24h)";
 
     var dr = $("#dayRow");
     dr.innerHTML = '<button class="chip day" data-day="all" aria-pressed="true">' +
@@ -128,14 +122,6 @@
 
     fillBlocks();
 
-    $("#gloss").innerHTML = D.glossary[lang].map(function (g) {
-      return "<dt>" + esc(g.t) + "</dt><dd>" + esc(g.d) + "</dd>"; }).join("");
-    $("#notes").innerHTML = D.cues.filter(function (c) { return c[lang].flag; })
-      .map(function (c) { return "<li><b>" + esc(c.ref) + "</b> — " +
-        esc(c[lang].flag) + "</li>"; }).join("");
-    $("#deptKey").innerHTML = Object.keys(D.depts).map(function (k) {
-      return '<span class="tag" style="background:' + D.depts[k].color + '">' +
-        esc(deptName(k)) + "</span>"; }).join("");
     $("#verTxt").textContent = "Data version: " + D.event.version +
       " · rev " + D.event.revision + " · " + D.cues.length + " cues";
   }
@@ -237,7 +223,7 @@
       '<div class="tcol"><span class="t1">' + esc(shift(c.start, delay)) + '</span><span class="t2">' +
       esc(shift(c.end, delay)) + ' · ' + esc(fmtDur(c.durMin)) + '</span></div>' +
       '<div class="mid"><div class="cue-kicker"><span>CUE ' + esc(c.ref) + '</span><i></i><span>' +
-      esc(fmtDur(c.durMin)) + '</span></div><h3 class="act">' + esc(L.activity) + '</h3>' +
+      esc(fmtDur(c.durMin)) + '</span><span class="cue-now">In progress</span></div><h3 class="act">' + esc(L.activity) + '</h3>' +
       '<div class="meta"><span class="tag secTag" style="background:' + c.sectionColor + '">' +
       esc(L.section) + '</span>' + tags + '</div>' + job + '</div>' +
       '<div class="cue-actions"><button class="tick" aria-label="' + esc(t('done')) + '" aria-pressed="' +
@@ -257,7 +243,6 @@
 
   function paintNow() {
     var abs = eventNowAbs(), bar = $("#nowbar");
-    if (abs === null) { bar.hidden = true; return; }
     var adj = abs - delay;
     var all = D.cues;
     var first = all[0];
@@ -265,7 +250,10 @@
 
     $$(".cue").forEach(function (el) {
       var s = +el.dataset.abs, e = +el.dataset.absend;
-      el.classList.toggle("is-now", adj >= s && adj < e);
+      var active = adj >= s && adj < e;
+      el.classList.toggle("is-now", active);
+      if (active) el.setAttribute("aria-current", "time");
+      else el.removeAttribute("aria-current");
       el.classList.toggle("is-past", adj >= e);
     });
 

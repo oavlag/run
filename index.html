@@ -25,7 +25,6 @@
     <div class="sidebar-section-label">WORKSPACE</div>
     <nav class="side-links" aria-label="Sections">
       <a href="#schedule" class="side-link active"><span class="side-icon">▤</span>Schedule</a>
-      <a href="#reference" class="side-link"><span class="side-icon">▧</span>Reference</a>
       <button id="sidebarSetBtn" type="button" class="side-link"><span class="side-icon">⚙</span>Settings</button>
     </nav>
     <div class="sidebar-foot">
@@ -65,12 +64,11 @@
         <div id="empty" class="empty" hidden><div class="empty-icon">⌕</div><h3>No cues found</h3><p>Try removing a filter or using a different search.</p></div>
       </section>
 
-      <section id="reference" class="reference-section"><div class="section-heading reference-heading"><div><div class="section-kicker">FIELD NOTES</div><h2>Reference<span class="heading-dot">.</span></h2><p>Everything you need, all in one place.</p></div></div><div class="refs"><details id="glossBox"><summary>Glossary</summary><dl id="gloss"></dl></details><details id="notesBox"><summary>Notes</summary><ul id="notes"></ul></details><details id="keyBox"><summary>Team key</summary><div id="deptKey" class="deptkey"></div></details></div></section>
       <footer class="foot"><div class="foot-brand">TOP <span>2090</span> <span class="foot-divider">/</span> Eagle</div><p id="footTxt"></p><span>Built for the journey.</span></footer>
     </main>
   </div>
 </div>
-<nav class="mobile-nav" aria-label="Mobile navigation"><a href="#schedule"><span>▤</span>Schedule</a><a href="#reference"><span>▧</span>Reference</a><button id="mobileSetBtn" type="button"><span>⚙</span>Settings</button></nav>
+<nav class="mobile-nav" aria-label="Mobile navigation"><a href="#schedule"><span>▤</span>Schedule</a><button id="mobileSetBtn" type="button"><span>⚙</span>Settings</button></nav>
 <div id="sheet" class="sheet" hidden><div class="sheet-bg" data-close></div><div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><div class="sheet-hd"><div><small>PERSONALIZE YOUR VIEW</small><strong id="sheetTitle">Settings</strong></div><button class="icon-btn" data-close aria-label="Close settings">✕</button></div><label class="fld"><span id="lblMyDept">My team</span><select id="myDept" class="sel"></select></label><div class="fld"><span id="lblDelay">Running late</span><div class="delayctl" id="delayctl"><button data-delay="-15">−15</button><button data-delay="-5">−5</button><output id="delayVal">0</output><button data-delay="5">+5</button><button data-delay="15">+15</button><button data-delay="0" class="zero">Reset</button></div><p id="delayHint" class="hint"></p></div><div class="fld"><button id="clearDone" class="outline-btn wide">Clear all ticks</button></div><p id="verTxt" class="hint version-note"></p></div></div>
 <button id="installBtn" class="install" hidden>Add to home screen</button>
 <script src="config.js"></script><script src="app.js"></script>
