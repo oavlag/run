@@ -83,7 +83,6 @@
   function buildStatic() {
     $("#q").placeholder = t("search");
     // Reset button has a visible icon and label in the new layout.
-    // The jump button has a descriptive label in the new layout.
     $("#sheetTitle").textContent = t("settings");
     $("#lblMyDept").textContent = t("mydept");
     $("#lblDelay").textContent = t("delay");
@@ -414,7 +413,7 @@
     $("#blockSel").addEventListener("change", function (e) { state.block = e.target.value; render(); });
     $("#q").addEventListener("input", function (e) { state.q = e.target.value.toLowerCase().trim(); render(); });
     $("#nowBtn").addEventListener("click", jumpNow);
-    $("#quickNowBtn").addEventListener("click", function () { $("#schedule").scrollIntoView({behavior:"smooth"}); jumpNow(); });
+    $("#quickNowBtn").addEventListener("click", jumpNow);
     $("#sidebarSetBtn").addEventListener("click", function () { $("#setBtn").click(); });
     $("#mobileSetBtn").addEventListener("click", function () { $("#setBtn").click(); });
     document.addEventListener("keydown", function (e) {

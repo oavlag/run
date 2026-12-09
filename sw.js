@@ -1,7 +1,7 @@
 const CACHE_PREFIX = 'top000-github-pages-';
-const CACHE = CACHE_PREFIX + 'v6';
+const CACHE = CACHE_PREFIX + 'v7';
 const FILES = [
-  './', 'index.html', 'app.css?v=6', 'app.js?v=6', 'config.js?v=6', 'data/rundown.json',
+  './', 'index.html', 'app.css?v=7', 'app.js?v=7', 'config.js?v=7', 'data/rundown.json',
   'manifest.webmanifest', 'icons/icon.svg', 'icons/icon-192.png', 'icons/icon-512.png',
   'assets/eagle.svg', 'assets/legendarios.svg', 'assets/top.svg'
 ];
