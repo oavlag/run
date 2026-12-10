@@ -64,7 +64,6 @@ a:focus-visible, summary:focus-visible { outline-color: var(--accent-strong); }
   .filter-heading { align-items: flex-start; gap: 10px; }
   .filter-title, .advanced-filters summary{ font-size: 1rem; }
   .filter-label, .filter-field > span, .count, .progress-summary { font-size: .8125rem; }
-  .days { flex-wrap: wrap; margin-right: 0; padding-right: 0; }
   .chip.day, .chip.sec, .chip.mode { font-size: .875rem; }
   .modes, .filter-bottom, .nowbar { flex-wrap: wrap; }
   .nowbar strong, .dayhd span, .blkhd h2 { font-size: .9375rem; }
@@ -182,8 +181,6 @@ body[data-theme="night"] .cue.is-next {
   border: 0;
 }
 .schedule-adjustment legend { padding: 0; }
-.schedule-adjustment button { min-width: 44px; }
-.schedule-adjustment output { min-width: 51px; font-size: .9375rem; }
 
 @media (max-width: 640px) {
   .top-actions { min-width: 0; }
@@ -210,4 +207,31 @@ body[data-theme="night"] .cue.is-next {
 @media (max-width: 380px) {
   .top-actions .pill { font-size: 0; padding: 8px; }
   .top-actions .pill::before { margin: 0; }
+}
+
+.days {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+  max-width: 330px;
+  margin-right: 0;
+  padding-right: 0;
+  overflow: visible;
+}
+.chip.day { min-height: 44px; padding-inline: 0; }
+.schedule-adjustment .delayctl {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(52px, 1.25fr) repeat(2, minmax(0, 1fr));
+  gap: 6px;
+  max-width: 330px;
+}
+.schedule-adjustment .delayctl button {
+  min-width: 0;
+  min-height: 44px;
+  padding-inline: 0;
+}
+.schedule-adjustment output {
+  min-width: 0;
+  font-size: .8125rem;
+  white-space: nowrap;
 }

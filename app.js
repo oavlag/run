@@ -59,7 +59,7 @@
   }
 
   /* ---------- boot ---------- */
-  fetch("data/rundown.json?v=10", { cache: "no-cache" })
+  fetch("data/rundown.json?v=11", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (j) { D = j; init(); })
     .catch(function (e) {
@@ -118,8 +118,10 @@
 
     var dr = $("#dayRow");
     dr.innerHTML = ["all"].concat(Object.keys(D.days)).map(function (day) {
-      return '<button class="chip day" data-day="' + day + '" aria-pressed="' +
-        String(state.day === day) + '">' + esc(day === "all" ? t("all_days") : dayLabel(day)) + "</button>";
+      var allDays = day === "all";
+      return '<button type="button" class="chip day" data-day="' + day + '" aria-pressed="' +
+        String(state.day === day) + '" aria-label="' + esc(allDays ? t("all_days") : dayLabel(day)) +
+        '">' + (allDays ? "ALL" : "D" + day) + "</button>";
     }).join("");
 
     var sr = $("#secRow");
