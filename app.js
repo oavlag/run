@@ -25,6 +25,7 @@
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
     return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
   function t(k) { return translations[lang][k] || translations.en[k] || D.ui.en[k] || k; }
+  function activityTitle(cue) { return (cue[lang] || cue.en).activity; }
   function sectionName(key) { return (translations[lang].types || {})[key] || D.sections[key].en; }
   function deptName(c) { return D.depts[c] ? ((translations[lang].teams || {})[c] || D.depts[c].en) : c; }
 
@@ -56,7 +57,7 @@
   }
 
   /* ---------- boot ---------- */
-  fetch("data/rundown.json", { cache: "no-cache" })
+  fetch("data/rundown.json?v=9", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (j) { D = j; init(); })
     .catch(function (e) {
@@ -169,7 +170,7 @@
     if (state.block !== "all" && c.en.block !== state.block) return false;
     if (state.secs.length && state.secs.indexOf(c.section) < 0) return false;
     if (state.q) {
-      var hay = [c.en.activity, c.en.lead, c.en.direction, c.en.outcome,
+      var hay = [activityTitle(c), c.en.activity, c.en.lead, c.en.direction, c.en.outcome,
         c.en.block, c.en.section, sectionName(c.section), c.ref].concat(
         Object.keys(c.tasks).map(function (k) { return c.tasks[k]; })).join(" ").toLowerCase();
       if (hay.indexOf(state.q) < 0) return false;
@@ -238,23 +239,39 @@
     var teamBlock = tasks ? '<div class="teams"><b>' + esc(t('team_tasks')).toUpperCase() +
       '</b><div class="teams-grid">' + tasks + '</div></div>' : '';
     var flag = L.flag ? '<div class="flag"><b>' + esc(t('check')) + '</b>' + esc(L.flag) + '</div>' : '';
-    return '<article class="cue' + (done[c.ref] ? ' is-done' : '') +
-      (isMine ? ' is-mine' : '') + '" data-ref="' + esc(c.ref) +
+    return '<article class="cue' + (isMine ? ' is-mine' : '') + '" data-ref="' + esc(c.ref) +
       '" data-abs="' + c.absStart + '" data-absend="' + c.absEnd + '">' +
       '<div class="cue-hd">' +
       '<div class="tcol"><span class="t1">' + esc(shift(c.start, delay)) + '</span><span class="t2">' +
       esc(shift(c.end, delay)) + ' · ' + esc(fmtDur(c.durMin)) + '</span></div>' +
       '<div class="mid"><div class="cue-kicker"><span>' + esc(t('cue').toUpperCase()) + ' ' + esc(c.ref) + '</span><i></i><span>' +
-      esc(fmtDur(c.durMin)) + '</span><span class="cue-now">' + esc(t("in_progress")) + '</span></div><h3 class="act">' + esc(L.activity) + '</h3>' +
+      esc(fmtDur(c.durMin)) + '</span><span class="cue-now">' + esc(t("in_progress")) + '</span></div><h3 class="act">' + esc(activityTitle(c)) + '</h3>' +
       '<div class="meta"><span class="tag secTag" style="background:' + c.sectionColor + '">' +
       esc(sectionName(c.section)) + '</span>' + tags + '</div>' + job + '</div>' +
       '<div class="cue-actions"><button class="tick" aria-label="' + esc(t('done')) + '" aria-pressed="' +
-      String(!!done[c.ref]) + '"><span aria-hidden="true">✓</span></button><button type="button" class="cue-chevron" aria-expanded="false" aria-label="' + esc(t("cue_details")) + ' ' + esc(c.ref) + '">⌄</button></div></div>' +
+      'false"><span aria-hidden="true">✓</span></button><button type="button" class="cue-chevron" aria-expanded="false" aria-label="' + esc(t("cue_details")) + ' ' + esc(c.ref) + '">⌄</button></div></div>' +
       '<div class="cue-bd">' + dl + teamBlock + flag + '</div></article>';
   }
 
   function renderProgress() {
-    var marked = D.cues.filter(function (c) { return !!done[c.ref]; }).length;
+    var marked = 0;
+    var nextIndex = 0;
+    D.cues.forEach(function (cue, index) {
+      if (done[cue.ref]) {
+        marked++;
+        nextIndex = index + 1;
+      }
+    });
+    var nextCue = D.cues[nextIndex];
+    $$(".cue").forEach(function (element) {
+      var completed = !!done[element.dataset.ref];
+      var next = !!nextCue && element.dataset.ref === nextCue.ref;
+      element.classList.toggle("is-done", completed);
+      element.classList.toggle("is-next", next);
+      element.querySelector(".tick").setAttribute("aria-pressed", String(completed));
+      if (next) element.setAttribute("aria-current", "step");
+      else element.removeAttribute("aria-current");
+    });
     var pct = Math.round(marked * 100 / (D.cues.length || 1));
     $("#progressText").textContent = pct + "% " + t("complete");
     $("#progressFill").style.width = pct + "%";
@@ -274,8 +291,6 @@
       var s = +el.dataset.abs, e = +el.dataset.absend;
       var active = adj >= s && adj < e;
       el.classList.toggle("is-now", active);
-      if (active) el.setAttribute("aria-current", "time");
-      else el.removeAttribute("aria-current");
       el.classList.toggle("is-past", adj >= e);
     });
 
@@ -289,12 +304,12 @@
       // em cues simultâneos, o da minha equipe ganha
       var pick = cur.filter(mine)[0] || cur[0];
       if (pick) {
-        label = pick.ref + " · " + pick.en.activity + " — " +
+        label = pick.ref + " · " + activityTitle(pick) + " — " +
           t("ends_in") + " " + fmtGap(pick.absEnd - adj);
       } else {
         var nx = all.filter(function (c) { return c.absStart > adj; })
           .sort(function (a, b) { return a.absStart - b.absStart; })[0];
-        label = nx ? (t("next") + ": " + nx.ref + " · " + nx.en.activity + " — " +
+        label = nx ? (t("next") + ": " + nx.ref + " · " + activityTitle(nx) + " — " +
           t("starts_in") + " " + fmtGap(nx.absStart - adj)) : t("finished");
       }
     }
@@ -421,11 +436,14 @@
       var tick = ev.target.closest(".tick");
       if (tick) {
         ev.stopPropagation();
-        var art = tick.closest(".cue"), ref = art.dataset.ref;
-        if (done[ref]) delete done[ref]; else done[ref] = 1;
+        var ref = tick.closest(".cue").dataset.ref;
+        if (done[ref]) {
+          delete done[ref];
+        } else {
+          var last = D.cues.findIndex(function (cue) { return cue.ref === ref; });
+          D.cues.slice(0, last + 1).forEach(function (cue) { done[cue.ref] = 1; });
+        }
         set("done", JSON.stringify(done));
-        art.classList.toggle("is-done");
-        tick.setAttribute("aria-pressed", String(!!done[ref]));
         renderProgress();
         return;
       }
@@ -484,7 +502,6 @@
 
     $("#clearDone").addEventListener("click", function () {
       done = {}; set("done", "{}");
-      $$(".cue").forEach(function (a) { a.classList.remove("is-done"); var b = a.querySelector(".tick"); if (b) b.setAttribute("aria-pressed","false"); });
       renderProgress();
     });
 

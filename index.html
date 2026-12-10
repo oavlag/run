@@ -12,14 +12,14 @@
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
-  <link rel="stylesheet" href="app.css?v=8">
+  <link rel="stylesheet" href="app.css?v=9">
 </head>
 <body data-theme="dark">
-<div id="boot" class="boot"><div class="boot-in"><div class="boot-logo">T<span>0</span></div><p>TOP 2090</p><div class="boot-spinner"></div></div></div>
+<div id="boot" class="boot"><div class="boot-in"><img class="boot-logo" src="assets/eagle.svg" alt="" width="76" height="76"><p>TOP 2090</p><div class="boot-spinner"></div></div></div>
 <div class="app-shell">
   <aside class="sidebar" aria-label="Primary navigation" data-i18n-label="primary_nav">
     <div class="sidebar-head">
-      <div class="brand-symbol" aria-hidden="true"><span class="brand-glyph">T</span><span class="brand-spark"></span></div>
+      <img class="brand-symbol" src="assets/eagle.svg" alt="" width="47" height="47">
       <div class="brand-name"><strong>Eagle <span>Path</span></strong></div>
     </div>
     <div class="sidebar-section-label" data-i18n="workspace">WORKSPACE</div>
@@ -35,7 +35,7 @@
 
   <div class="workspace">
     <header class="topbar">
-      <div class="breadcrumb"><span data-i18n="command_center">EVENT COMMAND CENTER</span><b>/</b><strong>Eagle Path</strong></div>
+      <div class="breadcrumb"><img class="mobile-brand-symbol" src="assets/eagle.svg" alt="" width="30" height="30"><span data-i18n="command_center">EVENT COMMAND CENTER</span><b>/</b><strong>Eagle Path</strong></div>
       <div class="top-actions">
         <span id="syncPill" class="pill off" role="status" title="Saved on this device">Local only</span>
         <button id="nightBtn" class="icon-btn" title="Toggle appearance" aria-label="Toggle appearance" data-i18n-label="toggle_theme" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15.5A8.5 8.5 0 018.5 4 8.5 8.5 0 1020 15.5Z"/></svg></button>
@@ -50,28 +50,26 @@
         <div id="delaybar" class="delaybar" hidden></div>
         <div class="filter-panel">
           <div class="filter-heading"><div><span class="filter-title" data-i18n="filters">Explore the schedule</span><span class="filter-subtitle" data-i18n="filter_hint">Filter by day, team or activity</span></div><button id="resetBtn" class="reset-btn" type="button" aria-label="Reset filters" data-i18n-label="reset_filters">↻ <span data-i18n="reset_filters">Reset filters</span></button></div>
-          <div class="schedule-preferences">
-            <label class="filter-field"><span data-i18n="language">App language</span>
-              <select id="languageSel" class="sel">
-                <option value="en" lang="en">English</option>
-                <option value="pt-BR" lang="pt-BR">Português (Brasil)</option>
-                <option value="es" lang="es">Español</option>
-              </select>
-            </label>
-            <fieldset class="schedule-adjustment">
-              <legend class="filter-label" data-i18n="time_adjustment">Schedule adjustment</legend>
-              <div class="delayctl">
-                <button type="button" data-delay="-30">−30</button>
-                <button type="button" data-delay="-15">−15</button>
-                <output id="quickDelayVal" aria-label="Current adjustment" data-i18n-label="adjustment_value">0 min</output>
-                <button type="button" data-delay="15">+15</button>
-                <button type="button" data-delay="30">+30</button>
-                <button type="button" data-delay="0" class="zero" data-i18n="reset" data-i18n-label="reset_time">Reset</button>
-              </div>
-            </fieldset>
-          </div>
+          <label class="filter-field schedule-language"><span data-i18n="language">App language</span>
+            <select id="languageSel" class="sel">
+              <option value="en" lang="en">English</option>
+              <option value="pt-BR" lang="pt-BR">Português</option>
+              <option value="es" lang="es">Español</option>
+            </select>
+          </label>
           <div class="filter-label" data-i18n="select_day">SELECT A DAY</div>
           <div class="days" id="dayRow" role="group" aria-label="Filter by day" data-i18n-label="select_day"></div>
+          <fieldset class="schedule-adjustment">
+            <legend class="filter-label" data-i18n="time_adjustment">Schedule adjustment</legend>
+            <div class="delayctl">
+              <button type="button" data-delay="-30">−30</button>
+              <button type="button" data-delay="-15">−15</button>
+              <output id="quickDelayVal" aria-label="Current adjustment" data-i18n-label="adjustment_value">0 min</output>
+              <button type="button" data-delay="15">+15</button>
+              <button type="button" data-delay="30">+30</button>
+              <button type="button" data-delay="0" class="zero" data-i18n="reset" data-i18n-label="reset_time">Reset</button>
+            </div>
+          </fieldset>
           <div class="filter-fields"><label class="filter-field"><span data-i18n="your_team">YOUR TEAM</span><select id="deptSel" class="sel"></select></label><label class="filter-field"><span data-i18n="moment">MOMENT</span><select id="blockSel" class="sel"></select></label></div>
           <div class="filter-search"><svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="q" type="search" autocomplete="off" class="search" aria-label="Search schedule" data-i18n-label="search_label" placeholder="Search activities, leads or cue numbers…"></div>
           <div class="modes" id="modeRow" hidden role="group" aria-label="My team mode" data-i18n-label="team_mode"><button id="modeAll" class="chip mode" aria-pressed="true">Full schedule</button><button id="modeMine" class="chip mode" aria-pressed="false">Only my cues</button></div>
@@ -90,6 +88,6 @@
 <nav class="mobile-nav" aria-label="Mobile navigation" data-i18n-label="mobile_nav"><a href="#schedule"><span>▤</span><span class="nav-label" data-i18n="schedule">Schedule</span></a><button id="mobileSetBtn" type="button"><span>⚙</span><span class="nav-label" data-i18n="settings">Settings</span></button></nav>
 <div id="sheet" class="sheet" hidden><div class="sheet-bg" data-close></div><div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><div class="sheet-hd"><div><small data-i18n="personalize">PERSONALIZE YOUR VIEW</small><strong id="sheetTitle">Settings</strong></div><button class="icon-btn" data-close aria-label="Close settings" data-i18n-label="close_settings">✕</button></div><label class="fld"><span id="lblMyDept">My team</span><select id="myDept" class="sel"></select></label><div class="fld"><span id="lblDelay">Running late</span><div class="delayctl" id="delayctl"><button data-delay="-15">−15</button><button data-delay="-5">−5</button><output id="delayVal">0</output><button data-delay="5">+5</button><button data-delay="15">+15</button><button data-delay="0" class="zero">Reset</button></div><p id="delayHint" class="hint"></p></div><div class="fld"><button id="clearDone" class="outline-btn wide">Clear all ticks</button></div><p id="verTxt" class="hint version-note"></p></div></div>
 <button id="installBtn" class="install" hidden data-i18n="install">Add to home screen</button>
-<script src="config.js?v=8"></script><script src="i18n.js?v=8"></script><script src="app.js?v=8"></script>
+<script src="config.js?v=9"></script><script src="i18n.js?v=9"></script><script src="app.js?v=9"></script>
 </body>
 </html>

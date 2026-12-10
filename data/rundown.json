@@ -288,6 +288,12 @@
         "direction": "Logistics, Administration and Hakunas",
         "outcome": "Set up registration to receive Travelers and Servers",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Preparar o credenciamento de servidores e viajantes e reunir a equipe"
+      },
+      "es": {
+        "activity": "Preparar el registro de servidores y viajeros y reunir al equipo"
       }
     },
     {
@@ -330,6 +336,12 @@
         "direction": "Leadership, support from admin, communion",
         "outcome": "Open the TOP and Prepare the Servers to the TOP",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "(Obrigatório) Boas-vindas aos servidores e abertura oficial do TOP"
+      },
+      "es": {
+        "activity": "(Obligatorio) Bienvenida a los servidores y apertura oficial del TOP"
       }
     },
     {
@@ -371,6 +383,12 @@
         "direction": "Logistics, Administration and Hakunas",
         "outcome": "Get check in ready for travelers",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Preparar a recepção dos viajantes e orientar o trânsito para o credenciamento"
+      },
+      "es": {
+        "activity": "Preparar la recepción de los viajeros y dirigir el tránsito para el registro"
       }
     },
     {
@@ -412,6 +430,12 @@
         "direction": "Logistics, Administration and Hakunas",
         "outcome": "Receive the Travelers and direct them to the designated area",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Credenciamento dos viajantes"
+      },
+      "es": {
+        "activity": "Registro de los viajeros"
       }
     },
     {
@@ -453,6 +477,12 @@
         "direction": "Voices",
         "outcome": "Organize and assign a captain and vice-captain for each Tribe",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Organização das tribos"
+      },
+      "es": {
+        "activity": "Organización de las tribus"
       }
     },
     {
@@ -494,6 +524,12 @@
         "direction": "VOICES/LOGISTICS",
         "outcome": "All teams aligned in position",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Reunir todas as tribos, iniciar os exercícios e distribuir água"
+      },
+      "es": {
+        "activity": "Reunir a todas las tribus, iniciar los ejercicios y distribuir agua"
       }
     },
     {
@@ -537,6 +573,12 @@
         "direction": "Events Director",
         "outcome": "General personal safety briefing",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Medidas de segurança: retirar relógios e eletrônicos — 1ª REVISTA"
+      },
+      "es": {
+        "activity": "Medidas de seguridad: retirar relojes y dispositivos electrónicos — 1.ª REVISIÓN"
       }
     },
     {
@@ -579,6 +621,12 @@
         "direction": "GIVE THE WELCOME",
         "outcome": "ENSURE THEY UNDERSTAND THE ESSENCE",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "DISCURSO DE BOAS-VINDAS"
+      },
+      "es": {
+        "activity": "DISCURSO DE BIENVENIDA"
       }
     },
     {
@@ -620,6 +668,12 @@
         "direction": "ADM — PICK UP CHICK-FIL-A / GATORADE / CHIPS",
         "outcome": "CHICK-FIL-A + CHIPS + GATORADE",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Jantar dos viajantes"
+      },
+      "es": {
+        "activity": "Cena de los viajeros"
       }
     },
     {
@@ -661,6 +715,12 @@
         "direction": "LOGISTICS",
         "outcome": "LEAVE THE AREA CLEAN",
         "flag": "70 minutes allowed to clear the area — considerably longer than the equivalent cue in the previous TOP. Confirm this is a deliberate buffer."
+      },
+      "pt-BR": {
+        "activity": "Deixar a área limpa"
+      },
+      "es": {
+        "activity": "Dejar limpia la zona"
       }
     },
     {
@@ -703,6 +763,12 @@
         "direction": "EVENTS COORDINATES THE TRIBES ONTO THE BUSES; VOICES HELPS WITH ORGANIZATION",
         "outcome": "BOARD THE BUSES IN AN ORDERLY MANNER",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "EMBARCAR NOS ÔNIBUS"
+      },
+      "es": {
+        "activity": "SUBIR A LOS AUTOBUSES"
       }
     },
     {
@@ -745,6 +811,12 @@
         "direction": "EVENTS IS RESPONSIBLE FOR BUS BOARDING",
         "outcome": "Read Psalm 91",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Deslocamento ao ponto de desembarque. Salmo 91."
+      },
+      "es": {
+        "activity": "Traslado al punto de descenso. Salmo 91."
       }
     },
     {
@@ -786,6 +858,12 @@
         "direction": "TRIBE LEADER",
         "outcome": "CHECK BUS CLEANLINESS",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "DESEMBARCAR DOS ÔNIBUS E FORMAR POR TRIBOS"
+      },
+      "es": {
+        "activity": "BAJAR DE LOS AUTOBUSES Y FORMAR POR TRIBUS"
       }
     },
     {
@@ -828,6 +906,12 @@
         "direction": "Stay in line until directed to go to the second search area",
         "outcome": "KEEP THE AREA CLEAN",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Reunir todos por tribos e preparar a ida à área da segunda revista"
+      },
+      "es": {
+        "activity": "Reunir a todos por tribus y preparar el traslado a la zona de la segunda revisión"
       }
     },
     {
@@ -871,6 +955,12 @@
         "direction": "DO NOT REMOVE MEDICATIONS; DO NOT REMOVE FORKS OR SPOONS; REMOVE ONLY PLASTIC KNIVES",
         "outcome": "REMOVE POSSIBLE BLADES/WEAPONS AND ELECTRONIC DEVICES",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "SEGUNDA REVISTA"
+      },
+      "es": {
+        "activity": "SEGUNDA REVISIÓN"
       }
     },
     {
@@ -912,6 +1002,12 @@
         "direction": "TURN IN HIDDEN ITEMS SUCH AS DRUGS, ETC.",
         "outcome": "TEACHING — YOUR TRANSFORMATION",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "O Quarto Escuro"
+      },
+      "es": {
+        "activity": "El Cuarto Oscuro"
       }
     },
     {
@@ -954,6 +1050,12 @@
         "direction": "Logistics Director and Assistant Director",
         "outcome": "Distribute food and provide instructions for use",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Distribuição de rações MRE, pá, água e fogareiro"
+      },
+      "es": {
+        "activity": "Distribución de raciones MRE, pala, agua y hornillo"
       }
     },
     {
@@ -997,6 +1099,12 @@
         "direction": "EVERYONE WALKING IN A LINE",
         "outcome": "ARRIVE AT THE CEMETERY LOCATION",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada até o cemitério"
+      },
+      "es": {
+        "activity": "Caminata hasta el cementerio"
       }
     },
     {
@@ -1038,6 +1146,12 @@
         "direction": "BE IMPACTED BY THE DREAMS THEY ARE LEAVING BEHIND",
         "outcome": "MAY THEY TAKE ADVANTAGE OF THEIR OPPORTUNITIES",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Aproveite sua oportunidade"
+      },
+      "es": {
+        "activity": "Aprovecha tu oportunidad"
       }
     },
     {
@@ -1082,6 +1196,12 @@
         "direction": "EVENTS DIRECTORS, TRIBE LEADERS, HAKUNAS",
         "outcome": "WALK TO THE \"ENJOY THE JOURNEY\" TEACHING",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Início da caminhada"
+      },
+      "es": {
+        "activity": "Inicio de la caminata"
       }
     },
     {
@@ -1123,6 +1243,12 @@
         "direction": "BE IMPACTED BY ENJOYING THE JOURNEY WITH JESUS",
         "outcome": "MAY THEY UNDERSTAND THAT ENJOYING THE JOURNEY MEANS ENJOYING JESUS",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Aproveite a jornada"
+      },
+      "es": {
+        "activity": "Disfruta el camino"
       }
     },
     {
@@ -1167,6 +1293,12 @@
         "direction": "Events Director, Tribe Leaders",
         "outcome": "Get them to start breaking down physically",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Fim da caminhada de 1,6 milha"
+      },
+      "es": {
+        "activity": "Fin de la caminata de 1,6 millas"
       }
     },
     {
@@ -1208,6 +1340,12 @@
         "direction": "Leave your distractions behind; what matters is focusing on Jesus.",
         "outcome": "Understand the meaning of what is being done here.",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Vou levar você ao deserto"
+      },
+      "es": {
+        "activity": "Te llevaré al desierto"
       }
     },
     {
@@ -1250,6 +1388,12 @@
         "direction": "SET UP TENTS BY TRIBE",
         "outcome": "Assemble the tents",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "MONTAR O ACAMPAMENTO"
+      },
+      "es": {
+        "activity": "MONTAR EL CAMPAMENTO"
       }
     },
     {
@@ -1291,6 +1435,12 @@
         "direction": "",
         "outcome": "ALLOW THE TRAVELERS TO REST",
         "flag": "Runs until 07:00, but the Travelers are woken at 06:30 on Day 2. Overlaps by 30 minutes."
+      },
+      "pt-BR": {
+        "activity": "SILÊNCIO GERAL"
+      },
+      "es": {
+        "activity": "SILENCIO GENERAL"
       }
     },
     {
@@ -1332,6 +1482,12 @@
         "direction": "Encourage and pray for the team",
         "outcome": "Lift their spirists and teach that our nurishment comes from God",
         "flag": "Numbered 26 in the source, same as the next cue. Runs 45 minutes before the Travelers are woken, and overlaps Day 1's General Silence — Servers only."
+      },
+      "pt-BR": {
+        "activity": "Oração da manhã"
+      },
+      "es": {
+        "activity": "Oración de la mañana"
       }
     },
     {
@@ -1373,6 +1529,12 @@
         "direction": "Teach aleartness",
         "outcome": "The entire campsite must be clean",
         "flag": "Also numbered 26 in the source — duplicate of the previous cue."
+      },
+      "pt-BR": {
+        "activity": "Acordar ao som da trombeta e ir ao local do Pão Nosso de Cada Dia"
+      },
+      "es": {
+        "activity": "Despertar al sonido de la trompeta e ir al lugar del Pan Nuestro de Cada Día"
       }
     },
     {
@@ -1414,6 +1576,12 @@
         "direction": "TAKE THE BACKPACKS TO THE CAMPSITE, COVER THEM WITH A TARP, AND SEPARATE THEM BY FAMILY",
         "outcome": "Learn to work in teams and share the load.",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Deixar as mochilas e levar uma com comida"
+      },
+      "es": {
+        "activity": "Dejar las mochilas y llevar una con comida"
       }
     },
     {
@@ -1455,6 +1623,12 @@
         "direction": "Logistics to provide a basket with bread / Worship Team",
         "outcome": "Learn to be thankful for our daily bread",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "O Pão Nosso de Cada Dia"
+      },
+      "es": {
+        "activity": "El Pan Nuestro de Cada Día"
       }
     },
     {
@@ -1498,6 +1672,12 @@
         "direction": "Events Director",
         "outcome": "Walk to the Games Area",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada até a área dos jogos"
+      },
+      "es": {
+        "activity": "Caminata hasta la zona de juegos"
       }
     },
     {
@@ -1541,6 +1721,12 @@
         "direction": "Logistics to provide the necessary equipment",
         "outcome": "Get them energized and ready to go",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Jogos da manhã"
+      },
+      "es": {
+        "activity": "Juegos de la mañana"
       }
     },
     {
@@ -1584,6 +1770,12 @@
         "direction": "Logistics to guide everyone and direct the exit from the water.",
         "outcome": "Feel that they can make it",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada do acampamento até a travessia do lago por corda"
+      },
+      "es": {
+        "activity": "Caminata desde el campamento hasta el cruce del lago con cuerda"
       }
     },
     {
@@ -1625,6 +1817,12 @@
         "direction": "Go Ahead preparing the way for travelers",
         "outcome": "Get them ready to cross the lake",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Enviar os pastores e Hakunas à frente na travessia"
+      },
+      "es": {
+        "activity": "Enviar a los pastores y Hakunas por delante en el cruce"
       }
     },
     {
@@ -1666,6 +1864,12 @@
         "direction": "After the water crossing while they are wet",
         "outcome": "For them to clean themselves internally",
         "flag": "Station 2 does not appear anywhere in the rundown — it jumps from Station 1 to Station 3."
+      },
+      "pt-BR": {
+        "activity": "Estação 1: Pureza Radical (duas famílias por vez)"
+      },
+      "es": {
+        "activity": "Estación 1: Pureza Radical (dos familias a la vez)"
       }
     },
     {
@@ -1707,6 +1911,12 @@
         "direction": "Direct them to the crossing",
         "outcome": "Prepare for them to be wased clean",
         "flag": "Numbered 33 in the source, same as the next cue."
+      },
+      "pt-BR": {
+        "activity": "Travessia para o outro lado do lago"
+      },
+      "es": {
+        "activity": "Cruce al otro lado del lago"
       }
     },
     {
@@ -1749,6 +1959,12 @@
         "direction": "Everyone",
         "outcome": "All Tribes together",
         "flag": "Also numbered 33 in the source — duplicate of the previous cue."
+      },
+      "pt-BR": {
+        "activity": "Caminhada até o próximo ensinamento"
+      },
+      "es": {
+        "activity": "Caminata hasta la siguiente enseñanza"
       }
     },
     {
@@ -1790,6 +2006,12 @@
         "direction": "Understand life is made of choices",
         "outcome": "Learn that God is the way, the truth and life.",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Escolha seu caminho (duas famílias por vez)"
+      },
+      "es": {
+        "activity": "Elige tu camino (dos familias a la vez)"
       }
     },
     {
@@ -1832,6 +2054,12 @@
         "direction": "Guide everyone to stop and have lunch by Tribe.",
         "outcome": "Everyone having lunch by Tribe",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "ALMOÇO"
+      },
+      "es": {
+        "activity": "ALMUERZO"
       }
     },
     {
@@ -1874,6 +2102,12 @@
         "direction": "Everyone",
         "outcome": "All Tribes together",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "CAMINHADA"
+      },
+      "es": {
+        "activity": "CAMINATA"
       }
     },
     {
@@ -1915,6 +2149,12 @@
         "direction": "LOGISTICS TO COME FROM THE OPPOSITE DIRECTION TO SET UP THE ABANDONED HOUSE",
         "outcome": "remind the of the responsabilities at home",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "A Casa Abandonada"
+      },
+      "es": {
+        "activity": "La Casa Abandonada"
       }
     },
     {
@@ -1957,6 +2197,12 @@
         "direction": "One team sweeps the river route and ensures no one is left behind.",
         "outcome": "All Tribes together",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada de 2,5 milhas até a estação 3: Parábola de Naamã"
+      },
+      "es": {
+        "activity": "Caminata de 2,5 millas hasta la estación 3: Parábola de Naamán"
       }
     },
     {
@@ -1999,6 +2245,12 @@
         "direction": "Everyone together for this teaching.",
         "outcome": "Cleanse everyone from all pestelences",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Estação 3: PARÁBOLA DE NAAMÃ"
+      },
+      "es": {
+        "activity": "Estación 3: PARÁBOLA DE NAAMÁN"
       }
     },
     {
@@ -2040,6 +2292,12 @@
         "direction": "All teams support Logistics and ADM; have the prizes ready",
         "outcome": "Get ready for the teaching",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada até a área dos Jogos Vorazes"
+      },
+      "es": {
+        "activity": "Caminata hasta la zona de los Juegos del Hambre"
       }
     },
     {
@@ -2081,6 +2339,12 @@
         "direction": "Logistics and ADM ready with prizes and ropes All teams supporting",
         "outcome": "Awaken the good hunter",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Chegada ao acampamento 2: Parábola do Caçador e Jogos Vorazes"
+      },
+      "es": {
+        "activity": "Llegada al campamento 2: Parábola del Cazador y Juegos del Hambre"
       }
     },
     {
@@ -2122,6 +2386,12 @@
         "direction": "LED BY VOICES; ADM TO BE READY WITH ROASTED CHICKEN",
         "outcome": "Show the travelers they have energy to fight.",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "JOGOS VORAZES"
+      },
+      "es": {
+        "activity": "JUEGOS DEL HAMBRE"
       }
     },
     {
@@ -2164,6 +2434,12 @@
         "direction": "ADM to be ready with the THREADS; all teams supporting",
         "outcome": "Understand that small sins are a great trap",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "O Fio"
+      },
+      "es": {
+        "activity": "El Hilo"
       }
     },
     {
@@ -2205,6 +2481,12 @@
         "direction": "Each Pastor responsible for their Tribe accompanies the venting session",
         "outcome": "May they open their hearts and share their testimonies",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "SESSÃO DE VENTILAÇÃO"
+      },
+      "es": {
+        "activity": "SESIÓN DE VENTILACIÓN"
       }
     },
     {
@@ -2246,6 +2528,12 @@
         "direction": "Camp by Tribe",
         "outcome": "Get ready to sleep",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Montar o acampamento"
+      },
+      "es": {
+        "activity": "Montar el campamento"
       }
     },
     {
@@ -2288,6 +2576,12 @@
         "direction": "Everyone together.",
         "outcome": "Everyone Silent",
         "flag": "Runs 21:45–23:45 in the source and overlaps cue 47 (Servers, 22:00–23:30) and the start of the Midnight Prayer at 23:30. Kept as parallel tracks — confirm."
+      },
+      "pt-BR": {
+        "activity": "Jantar e dormir"
+      },
+      "es": {
+        "activity": "Cenar y dormir"
       }
     },
     {
@@ -2330,6 +2624,12 @@
         "direction": "Everyone together.",
         "outcome": "Eating and Praising",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "DESPERTAR E SERVIÇO GERAL DOS SERVIDORES — ENSINAMENTO: O PESO DO PECADO"
+      },
+      "es": {
+        "activity": "DESPERTAR Y SERVICIO GENERAL DE LOS SERVIDORES — ENSEÑANZA: EL PESO DEL PECADO"
       }
     },
     {
@@ -2372,6 +2672,12 @@
         "direction": "By the Fore",
         "outcome": "Midnight Prayer Teaching",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "ORAÇÃO DA MEIA-NOITE NA FOGUEIRA"
+      },
+      "es": {
+        "activity": "ORACIÓN DE MEDIANOCHE EN LA FOGATA"
       }
     },
     {
@@ -2414,6 +2720,12 @@
         "direction": "Travelers may stay by the campfire as long as they want",
         "outcome": "General Silence",
         "flag": "Legendaries sleep until 06:30, but the Day 3 Alignment Meeting starts at 06:00. Overlaps by 30 minutes."
+      },
+      "pt-BR": {
+        "activity": "Os Legendários vão dormir e deixam os viajantes"
+      },
+      "es": {
+        "activity": "Los Legendarios se van a dormir y dejan a los viajeros"
       }
     },
     {
@@ -2456,6 +2768,12 @@
         "direction": "Speak about the Day",
         "outcome": "Be on time",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Reunião de alinhamento"
+      },
+      "es": {
+        "activity": "Reunión de coordinación"
       }
     },
     {
@@ -2498,6 +2816,12 @@
         "direction": "Wake up with order and love",
         "outcome": "Do not delay departure",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Acordar os viajantes com música e limpar a área"
+      },
+      "es": {
+        "activity": "Despertar a los viajeros con música y limpiar la zona"
       }
     },
     {
@@ -2540,6 +2864,12 @@
         "direction": "Events Team.",
         "outcome": "leave everything in order",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Café da manhã"
+      },
+      "es": {
+        "activity": "Desayuno"
       }
     },
     {
@@ -2582,6 +2912,12 @@
         "direction": "All teams supporting",
         "outcome": "TESTIMONIES AND TEACHINGS / LETTERS",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Premiação dos tênis — TODOS JUNTOS"
+      },
+      "es": {
+        "activity": "Premiación de zapatillas — TODOS JUNTOS"
       }
     },
     {
@@ -2623,6 +2959,12 @@
         "direction": "All teams supporting",
         "outcome": "RESPONSIBILITY AVOIDERS.",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "FUGINDO DA RESPONSABILIDADE — TODOS JUNTOS"
+      },
+      "es": {
+        "activity": "EVITAR LA RESPONSABILIDAD — TODOS JUNTOS"
       }
     },
     {
@@ -2664,6 +3006,12 @@
         "direction": "Take them to the Mountain",
         "outcome": "Get to the next preaching",
         "flag": "Numbered 55 in the source, same as the next cue. Both start at 10:00: this walk runs 10:00–10:30 while Give Me This Mountain runs 10:00–10:15 and Walk 2.0 starts at 10:15. Confirm the order and times."
+      },
+      "pt-BR": {
+        "activity": "Caminhada até a próxima pregação"
+      },
+      "es": {
+        "activity": "Caminata hasta la siguiente prédica"
       }
     },
     {
@@ -2705,6 +3053,12 @@
         "direction": "All teams supporting",
         "outcome": "\"GIVE ME THIS MOUNTAIN\"",
         "flag": "Also numbered 55 in the source — duplicate of the previous cue. Starts at the same time as the walk before it."
+      },
+      "pt-BR": {
+        "activity": "DÁ-ME ESTE MONTE — TODOS JUNTOS"
+      },
+      "es": {
+        "activity": "DAME ESTE MONTE — TODOS JUNTOS"
       }
     },
     {
@@ -2749,6 +3103,12 @@
         "direction": "Events Director and Assistant Director.",
         "outcome": "Get to the next preaching",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada 2.0"
+      },
+      "es": {
+        "activity": "Caminata 2.0"
       }
     },
     {
@@ -2790,6 +3150,12 @@
         "direction": "Each Pastor responsible for their Tribe accompanies the venting session",
         "outcome": "Help the travelers stay correctly oriented",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "VENTILAÇÃO — BÚSSOLA"
+      },
+      "es": {
+        "activity": "VENTILACIÓN — BRÚJULA"
       }
     },
     {
@@ -2832,6 +3198,12 @@
         "direction": "Put them together with their families",
         "outcome": "Feed the travelers",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Almoço antes da caminhada e ida ao batismo"
+      },
+      "es": {
+        "activity": "Almuerzo antes de la caminata y traslado al bautismo"
       }
     },
     {
@@ -2873,6 +3245,12 @@
         "direction": "Pastors lined up in the water, ready for baptism; the entire team praying and interceding",
         "outcome": "Baptize those who decide to say yes",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "VENTILAÇÃO E BATISMO — TODOS JUNTOS"
+      },
+      "es": {
+        "activity": "VENTILACIÓN Y BAUTISMO — TODOS JUNTOS"
       }
     },
     {
@@ -2914,6 +3292,12 @@
         "direction": "Send them to the waters",
         "outcome": "Get them Baptized",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Uma família por vez e retirada das bandeiras"
+      },
+      "es": {
+        "activity": "Una familia a la vez y retirada de banderas"
       }
     },
     {
@@ -2955,6 +3339,12 @@
         "direction": "Gather the Flags",
         "outcome": "Teach to protect the GAP",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "SENTINELA (BANDEIRA) — TODOS JUNTOS"
+      },
+      "es": {
+        "activity": "CENTINELA (BANDERA) — TODOS JUNTOS"
       }
     },
     {
@@ -2997,6 +3387,12 @@
         "direction": "Gather with their family",
         "outcome": "Rest",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Beber água, organizar os grupos e usar o banheiro"
+      },
+      "es": {
+        "activity": "Beber agua, organizar los grupos e ir al baño"
       }
     },
     {
@@ -3039,6 +3435,12 @@
         "direction": "Keep moving forward",
         "outcome": "Get to the next preaching",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada até o ensinamento da Milha Extra"
+      },
+      "es": {
+        "activity": "Caminata hasta la enseñanza de la Milla Extra"
       }
     },
     {
@@ -3080,6 +3482,12 @@
         "direction": "Keep Pushing",
         "outcome": "Give your best",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "ENSINAMENTO DA MILHA EXTRA"
+      },
+      "es": {
+        "activity": "ENSEÑANZA DE LA MILLA EXTRA"
       }
     },
     {
@@ -3121,6 +3529,12 @@
         "direction": "Exercise and tire them out",
         "outcome": "Arrive at the next activity very tired",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada e exercícios intensos"
+      },
+      "es": {
+        "activity": "Caminata y ejercicios intensos"
       }
     },
     {
@@ -3162,6 +3576,12 @@
         "direction": "We need to stay together to protect one another",
         "outcome": "We are stronger together",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "MELHOR SEREM DOIS DO QUE UM"
+      },
+      "es": {
+        "activity": "MEJOR SON DOS QUE UNO"
       }
     },
     {
@@ -3203,6 +3623,12 @@
         "direction": "Head to the mud pit",
         "outcome": "Get travelers inside the mud pit",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "CAMINHADA ATÉ A BATALHA"
+      },
+      "es": {
+        "activity": "CAMINATA HACIA LA BATALLA"
       }
     },
     {
@@ -3246,6 +3672,12 @@
         "direction": "Events Director and Assistant Director.",
         "outcome": "Learn how to fight",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "LUTA NA LAMA — TODOS JUNTOS"
+      },
+      "es": {
+        "activity": "LUCHA EN EL BARRO — TODOS JUNTOS"
       }
     },
     {
@@ -3288,6 +3720,12 @@
         "direction": "ENSURE EVERYONE CAN WASH OFF THE MUD FROM THE BATTLE",
         "outcome": "Get travelers clean again",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "LAVAR OS VIAJANTES"
+      },
+      "es": {
+        "activity": "LAVAR A LOS VIAJEROS"
       }
     },
     {
@@ -3330,6 +3768,12 @@
         "direction": "Prepare Travelers to receive the teaching",
         "outcome": "Have travelers in formation to listen",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada até Simão de Cirene"
+      },
+      "es": {
+        "activity": "Caminata hasta Simón de Cirene"
       }
     },
     {
@@ -3371,6 +3815,12 @@
         "direction": "Get them ready to walk",
         "outcome": "Direct them to their logs",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "SIMÃO DE CIRENE — TODOS JUNTOS"
+      },
+      "es": {
+        "activity": "SIMÓN DE CIRENE — TODOS JUNTOS"
       }
     },
     {
@@ -3412,6 +3862,12 @@
         "direction": "By Tribe, one by one",
         "outcome": "Teaching: \"Simon of Cyrene\".",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Entregar as toras aos viajantes"
+      },
+      "es": {
+        "activity": "Entregar los troncos a los viajeros"
       }
     },
     {
@@ -3454,6 +3910,12 @@
         "direction": "Tribe Leaders reading Isaiah 53:3-12",
         "outcome": "Remember who is the one who deliver from suffering",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhar com as toras até a cruz"
+      },
+      "es": {
+        "activity": "Caminar con los troncos hasta la cruz"
       }
     },
     {
@@ -3496,6 +3958,12 @@
         "direction": "With great love and respect in this moment. Reflection on the time when Christ was crucified",
         "outcome": "Venting Session and Testimonies",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Descarregar as toras e alinhar os viajantes perto da cruz"
+      },
+      "es": {
+        "activity": "Descargar los troncos y alinear a los viajeros cerca de la cruz"
       }
     },
     {
@@ -3537,6 +4005,12 @@
         "direction": "Surrender everything to Christ and trust that all provision comes from Him",
         "outcome": "Leave all addictions, sins, desires, and the old self at the cross",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "ENTREGUE TUDO"
+      },
+      "es": {
+        "activity": "ENTRÉGALO TODO"
       }
     },
     {
@@ -3578,6 +4052,12 @@
         "direction": "Surrender everything to Christ and trust that all provision comes from Him",
         "outcome": "Leave all your provision at the Cross",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "OFEREÇA SUA PROVISÃO"
+      },
+      "es": {
+        "activity": "OFRECE TU PROVISIÓN"
       }
     },
     {
@@ -3620,6 +4100,12 @@
         "direction": "Walk together with flashlights off (Voice walking backward with lights shining toward the new LGNDs)",
         "outcome": "They saw nothing",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada até a área da formatura"
+      },
+      "es": {
+        "activity": "Caminata hasta la zona de graduación"
       }
     },
     {
@@ -3662,6 +4148,12 @@
         "direction": "Everyone united; read the name of each new Legendary during the presentation.",
         "outcome": "Celebrate the moment",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Apresentação da camisa"
+      },
+      "es": {
+        "activity": "Presentación de la camiseta"
       }
     },
     {
@@ -3703,6 +4195,12 @@
         "direction": "All teams supporting",
         "outcome": "Know that it depends on God",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "LEMA DOS LEGENDÁRIOS"
+      },
+      "es": {
+        "activity": "LEMA DE LOS LEGENDARIOS"
       }
     },
     {
@@ -3745,6 +4243,12 @@
         "direction": "Walk together with flashlights off (Voice walking backward with lights shining toward the new LGNDs)",
         "outcome": "They see nothing until reaching the welcome area",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada até a Cena do Rei"
+      },
+      "es": {
+        "activity": "Caminata hasta la Escena del Rey"
       }
     },
     {
@@ -3786,6 +4290,12 @@
         "direction": "Be ready before the Travelers arrive",
         "outcome": "Do not delay dinner",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Banquete do Rei"
+      },
+      "es": {
+        "activity": "Banquete del Rey"
       }
     },
     {
@@ -3829,6 +4339,12 @@
         "direction": "Ask everyone to focus on the Screen",
         "outcome": "Relive the experience",
         "flag": "Runs inside the King's Feast (00:00–02:00). Kept as a parallel cue."
+      },
+      "pt-BR": {
+        "activity": "Vídeo da equipe de mídia"
+      },
+      "es": {
+        "activity": "Video del equipo de medios"
       }
     },
     {
@@ -3870,6 +4386,12 @@
         "direction": "REGISTER ALL TRAVELERS IN THE BOOK WITH THEIR LEGENDARY NUMBER",
         "outcome": "REGISTER BY FAMILY",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Entrega de bonés, broches e distintivos e registro oficial dos novos Legendários"
+      },
+      "es": {
+        "activity": "Entrega de gorras, pines y parches y registro oficial de los nuevos Legendarios"
       }
     },
     {
@@ -3911,6 +4433,12 @@
         "direction": "Go rest because we still have a big day tomorrow (Nothing Changed)",
         "outcome": "",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Montar o acampamento e dormir"
+      },
+      "es": {
+        "activity": "Montar el campamento y dormir"
       }
     },
     {
@@ -3953,6 +4481,12 @@
         "direction": "Speak about the Day",
         "outcome": "Be on time",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Reunião de alinhamento"
+      },
+      "es": {
+        "activity": "Reunión de coordinación"
       }
     },
     {
@@ -3995,6 +4529,12 @@
         "direction": "Pack everything and leave the place better than we found it",
         "outcome": "Everything clean and ready to leave on time",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Concluir a limpeza geral do acampamento"
+      },
+      "es": {
+        "activity": "Completar la limpieza general del campamento"
       }
     },
     {
@@ -4037,6 +4577,12 @@
         "direction": "May receive help from Logistics and Media if needed",
         "outcome": "Work as a team",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Café da manhã e cumprimentos"
+      },
+      "es": {
+        "activity": "Desayuno y saludos"
       }
     },
     {
@@ -4080,6 +4626,12 @@
         "direction": "We depend on everyone to keep the movement moving forward",
         "outcome": "Return to serve",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Mensagem da manhã: O que acontece na montanha fica na montanha. Expansão e Manifesto"
+      },
+      "es": {
+        "activity": "Mensaje de la mañana: Lo que sucede en la montaña se queda en la montaña. Expansión y Manifiesto"
       }
     },
     {
@@ -4122,6 +4674,12 @@
         "direction": "By Media",
         "outcome": "",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Foto dos Legendários"
+      },
+      "es": {
+        "activity": "Foto de los Legendarios"
       }
     },
     {
@@ -4164,6 +4722,12 @@
         "direction": "Do it with excellence",
         "outcome": "Leave the place better than we found it",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Limpeza geral do acampamento com todos ajudando a guardar mesas e cadeiras"
+      },
+      "es": {
+        "activity": "Limpieza general del campamento con todos ayudando a guardar mesas y sillas"
       }
     },
     {
@@ -4206,6 +4770,12 @@
         "direction": "Nothing changed",
         "outcome": "Departure on time",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Caminhada até os ônibus e ensinamento"
+      },
+      "es": {
+        "activity": "Caminata hasta los autobuses y enseñanza"
       }
     },
     {
@@ -4248,6 +4818,12 @@
         "direction": "Be efficient to avoid delays",
         "outcome": "Departure on time",
         "flag": "Source reads 10:30–10:30 with a 15-minute duration. End set to 10:45. The source still starts Travel to the Welcome area at 10:30, so boarding and travel overlap by 15 minutes — confirm the departure time."
+      },
+      "pt-BR": {
+        "activity": "Embarcar nos ônibus"
+      },
+      "es": {
+        "activity": "Subir a los autobuses"
       }
     },
     {
@@ -4290,6 +4866,12 @@
         "direction": "Tribe Leaders: share testimonies and practice the motto",
         "outcome": "Stories worthy of being told",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Deslocamento até a área de boas-vindas"
+      },
+      "es": {
+        "activity": "Traslado a la zona de bienvenida"
       }
     },
     {
@@ -4332,6 +4914,12 @@
         "direction": "Events Coordinator, Tribe Leaders",
         "outcome": "",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Chegada à recepção e alinhamento das famílias"
+      },
+      "es": {
+        "activity": "Llegada a la recepción y formación de las familias"
       }
     },
     {
@@ -4373,6 +4961,12 @@
         "direction": "",
         "outcome": "They are ready for the challenges they will encounter",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Mensagem: A transformação continua. O mundo não mudou."
+      },
+      "es": {
+        "activity": "Mensaje: La transformación continúa. El mundo no ha cambiado."
       }
     },
     {
@@ -4415,6 +5009,12 @@
         "direction": "Well formed",
         "outcome": "",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Entrada na recepção"
+      },
+      "es": {
+        "activity": "Entrada a la recepción"
       }
     },
     {
@@ -4457,6 +5057,12 @@
         "direction": "DIRECTORS / MINISTRY",
         "outcome": "Families crying tears of joy",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Celebração dos novos Legendários"
+      },
+      "es": {
+        "activity": "Celebración de los nuevos Legendarios"
       }
     },
     {
@@ -4498,6 +5104,12 @@
         "direction": "ADM",
         "outcome": "Return all belongings",
         "flag": ""
+      },
+      "pt-BR": {
+        "activity": "Devolução dos pertences pessoais"
+      },
+      "es": {
+        "activity": "Devolución de las pertenencias personales"
       }
     }
   ]
