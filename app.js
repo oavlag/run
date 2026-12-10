@@ -59,7 +59,7 @@
   }
 
   /* ---------- boot ---------- */
-  fetch("data/rundown.json?v=12", { cache: "no-cache" })
+  fetch("data/rundown.json?v=13", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (j) { D = j; init(); })
     .catch(function (e) {
@@ -95,10 +95,8 @@
     $$("[data-i18n-label]").forEach(function (element) {
       element.setAttribute("aria-label", t(element.dataset.i18nLabel));
     });
-    ["#nightBtn", "#setBtn"].forEach(function (selector) {
-      var button = $(selector);
-      button.title = button.getAttribute("aria-label");
-    });
+    var themeButton = $("#nightBtn");
+    themeButton.title = themeButton.getAttribute("aria-label");
     $("#sheetTitle").textContent = t("settings");
     $("#lblMyDept").textContent = t("mydept");
     $("#lblDelay").textContent = t("delay");
@@ -376,7 +374,7 @@
 
   function syncPull() {
     if (!syncOn()) {
-      pill("off", t("local_only"));
+      pill("off", t("offline"));
       $("#syncPill").title = t("local_status");
       return;
     }

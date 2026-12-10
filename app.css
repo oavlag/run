@@ -201,10 +201,7 @@ body[data-theme="night"] .cue.is-next {
   .topbar { gap: 8px; }
 }
 
-@media (max-width: 380px) {
-  .top-actions .pill { font-size: 0; padding: 8px; }
-  .top-actions .pill::before { margin: 0; }
-}
+
 
 .days {
   display: grid;
@@ -267,3 +264,13 @@ body[data-theme="night"] .filter-panel .chip[aria-pressed="true"] {
   color: #171a20;
 }
 .filter-panel .progress-track { background: #343c47; }
+
+.filter-actions {
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+.filter-actions button { min-height: 44px; }
+.filter-top .schedule-language { flex: none; }
