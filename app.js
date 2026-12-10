@@ -6,7 +6,8 @@
   var CFG = window.TOP000_CONFIG || {};
   var LS = "top1833:"; // keep earlier saved team and completed cues
   var D = null;
-  var lang = "en";
+  var translations = window.RUNDOWN_I18N;
+  var lang = get("language", "en");
   var theme = get("theme", "dark");
   var myDept = get("myDept", "all");
   var onlyMine = get("onlyMine", "0") === "1";
@@ -23,8 +24,9 @@
   function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
     return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  function t(k) { return (D && D.ui[lang] && D.ui[lang][k]) || k; }
-  function deptName(c) { return D.depts[c] ? (D.depts[c][lang] || D.depts[c].en) : c; }
+  function t(k) { return translations[lang][k] || translations.en[k] || D.ui.en[k] || k; }
+  function sectionName(key) { return (translations[lang].types || {})[key] || D.sections[key].en; }
+  function deptName(c) { return D.depts[c] ? ((translations[lang].teams || {})[c] || D.depts[c].en) : c; }
 
   /* ---------- tempo ---------- */
   function eventNowAbs() {
@@ -64,12 +66,10 @@
     });
 
   function init() {
-    lang = (D.languages && D.languages[0]) || "en";
-    document.documentElement.lang = lang;
+    if (!Object.hasOwn(translations, lang)) lang = "en";
     document.body.dataset.theme = theme;
     $("#nightBtn").setAttribute("aria-pressed", theme === "night");
     document.querySelector('meta[name="theme-color"]').setAttribute("content", theme === "night" ? "#11151a" : "#f7f8fa");
-    if (!D.languages || D.languages.length < 2) $("#langBtn").hidden = true;
     buildStatic();
     render();
     renderDelayBar();
@@ -81,35 +81,50 @@
   }
 
   function buildStatic() {
+    document.documentElement.lang = lang;
+    $("#languageSel").value = lang;
+    $$("[data-i18n]").forEach(function (element) {
+      element.textContent = t(element.dataset.i18n);
+    });
+    $$("[data-i18n-label]").forEach(function (element) {
+      element.setAttribute("aria-label", t(element.dataset.i18nLabel));
+    });
+    ["#nightBtn", "#setBtn"].forEach(function (selector) {
+      var button = $(selector);
+      button.title = button.getAttribute("aria-label");
+    });
     $("#q").placeholder = t("search");
-    // Reset button has a visible icon and label in the new layout.
     $("#sheetTitle").textContent = t("settings");
     $("#lblMyDept").textContent = t("mydept");
     $("#lblDelay").textContent = t("delay");
     $("#clearDone").textContent = t("clear_done");
-    $("#delayHint").textContent = syncOn()
-      ? "Shifts the schedule for everyone."
-      : "Shifts every displayed time on this phone only.";
-    $("#footTxt").textContent = D.event.location + " · " + D.event.dates[lang] + " · device time (24h)";
+    var dates = Object.values(D.event.dayDates);
+    var range = new Intl.DateTimeFormat(lang, { dateStyle: "long", timeZone: "UTC" });
+    var start = new Date(dates[0]);
+    var end = new Date(dates[dates.length - 1]);
+    var eventDates = D.event.dates.en;
+    if (lang !== "en") {
+      eventDates = range.formatRange ? range.formatRange(start, end) : range.format(start) + " – " + range.format(end);
+    }
+    $("#sidebarDate").textContent = eventDates;
+    $("#footTxt").textContent = D.event.location + " · " + eventDates + " · " + t("device_time");
+    renderDelayControls();
 
     var dr = $("#dayRow");
-    dr.innerHTML = '<button class="chip day" data-day="all" aria-pressed="true">' +
-      esc(t("all_days")) + "</button>";
-    [1, 2, 3, 4].forEach(function (d) {
-      dr.insertAdjacentHTML("beforeend", '<button class="chip day" data-day="' + d +
-        '" aria-pressed="false">' + esc(D.days[d][lang].label) + "</button>");
-    });
+    dr.innerHTML = ["all"].concat(Object.keys(D.days)).map(function (day) {
+      return '<button class="chip day" data-day="' + day + '" aria-pressed="' +
+        String(state.day === day) + '">' + esc(day === "all" ? t("all_days") : dayLabel(day)) + "</button>";
+    }).join("");
 
     var sr = $("#secRow");
-    sr.innerHTML = "";
-    Object.keys(D.sections).forEach(function (k) {
-      sr.insertAdjacentHTML("beforeend", '<button class="chip sec" data-sec="' + esc(k) +
-        '" aria-pressed="false">' + esc(D.sections[k][lang] || k) + "</button>");
-    });
+    sr.innerHTML = Object.keys(D.sections).map(function (k) {
+      return '<button class="chip sec" data-sec="' + esc(k) + '" aria-pressed="' +
+        String(state.secs.indexOf(k) >= 0) + '">' + esc(sectionName(k)) + "</button>";
+    }).join("");
 
     var opts = '<option value="all">' + esc(t("all_depts")) + "</option>";
     Object.keys(D.depts).sort(function (a, b) {
-      return deptName(a).localeCompare(deptName(b)); }).forEach(function (k) {
+      return deptName(a).localeCompare(deptName(b), lang); }).forEach(function (k) {
       opts += '<option value="' + k + '">' + esc(deptName(k)) + "</option>";
     });
     $("#deptSel").innerHTML = opts;
@@ -121,15 +136,23 @@
 
     fillBlocks();
 
-    $("#verTxt").textContent = "Data version: " + D.event.version +
-      " · rev " + D.event.revision + " · " + D.cues.length + " cues";
+    $("#verTxt").textContent = t("data_version") + ": " + D.event.version +
+      " · rev " + D.event.revision + " · " + D.cues.length + " " + t("cues");
+  }
+
+  function dayLabel(day) { return lang === "en" ? D.days[day].en.label : t("day") + " " + day; }
+
+  function dayDate(day) {
+    if (lang === "en") return D.days[day].en.date;
+    return new Intl.DateTimeFormat(lang, { dateStyle: "full", timeZone: "UTC" })
+      .format(new Date(D.event.dayDates[day]));
   }
 
   function fillBlocks() {
     var seen = [], sel = $("#blockSel"), cur = state.block;
     D.cues.forEach(function (c) {
       if (state.day !== "all" && String(c.day) !== state.day) return;
-      if (seen.indexOf(c[lang].block) < 0) seen.push(c[lang].block);
+      if (seen.indexOf(c.en.block) < 0) seen.push(c.en.block);
     });
     sel.innerHTML = '<option value="all">' + esc(t("all_moments")) + "</option>" +
       seen.map(function (b) { return '<option value="' + esc(b) + '">' + esc(b) + "</option>"; }).join("");
@@ -143,11 +166,11 @@
   function match(c) {
     if (state.day !== "all" && String(c.day) !== state.day) return false;
     if (onlyMine && myDept !== "all" && !mine(c)) return false;
-    if (state.block !== "all" && c[lang].block !== state.block) return false;
+    if (state.block !== "all" && c.en.block !== state.block) return false;
     if (state.secs.length && state.secs.indexOf(c.section) < 0) return false;
     if (state.q) {
-      var hay = [c[lang].activity, c[lang].lead, c[lang].direction, c[lang].outcome,
-        c[lang].block, c[lang].section, c.ref].concat(
+      var hay = [c.en.activity, c.en.lead, c.en.direction, c.en.outcome,
+        c.en.block, c.en.section, sectionName(c.section), c.ref].concat(
         Object.keys(c.tasks).map(function (k) { return c.tasks[k]; })).join(" ").toLowerCase();
       if (hay.indexOf(state.q) < 0) return false;
     }
@@ -160,12 +183,12 @@
     rows.forEach(function (c) {
       if (c.day !== curDay) {
         curDay = c.day; curBlock = null;
-        html += '<div class="dayhd"><b>' + esc(D.days[c.day][lang].label) + "</b><span>" +
-          esc(D.days[c.day][lang].date) + "</span></div>";
+        html += '<div class="dayhd"><b>' + esc(dayLabel(c.day)) + "</b><span>" +
+          esc(dayDate(c.day)) + "</span></div>";
       }
-      if (c[lang].block !== curBlock) {
-        curBlock = c[lang].block;
-        var bl = rows.filter(function (x) { return x.day === c.day && x[lang].block === curBlock; });
+      if (c.en.block !== curBlock) {
+        curBlock = c.en.block;
+        var bl = rows.filter(function (x) { return x.day === c.day && x.en.block === curBlock; });
         html += '<div class="blkhd"><h2>' + esc(curBlock) + "</h2><em>" +
           esc(shift(bl[0].start, delay)) + " – " +
           esc(shift(bl[bl.length - 1].end, delay)) + "</em></div>";
@@ -196,7 +219,7 @@
   }
 
   function cueHTML(c) {
-    var L = c[lang], isMine = mine(c);
+    var L = c.en, isMine = mine(c);
     var tags = c.depts.map(function (d) {
       return '<span class="tag team-tag' + (d === myDept ? ' own' : '') +
         '" style="background:' + D.depts[d].color + '">' + esc(deptName(d)) + '</span>';
@@ -221,19 +244,19 @@
       '<div class="cue-hd">' +
       '<div class="tcol"><span class="t1">' + esc(shift(c.start, delay)) + '</span><span class="t2">' +
       esc(shift(c.end, delay)) + ' · ' + esc(fmtDur(c.durMin)) + '</span></div>' +
-      '<div class="mid"><div class="cue-kicker"><span>CUE ' + esc(c.ref) + '</span><i></i><span>' +
-      esc(fmtDur(c.durMin)) + '</span><span class="cue-now">In progress</span></div><h3 class="act">' + esc(L.activity) + '</h3>' +
+      '<div class="mid"><div class="cue-kicker"><span>' + esc(t('cue').toUpperCase()) + ' ' + esc(c.ref) + '</span><i></i><span>' +
+      esc(fmtDur(c.durMin)) + '</span><span class="cue-now">' + esc(t("in_progress")) + '</span></div><h3 class="act">' + esc(L.activity) + '</h3>' +
       '<div class="meta"><span class="tag secTag" style="background:' + c.sectionColor + '">' +
-      esc(L.section) + '</span>' + tags + '</div>' + job + '</div>' +
+      esc(sectionName(c.section)) + '</span>' + tags + '</div>' + job + '</div>' +
       '<div class="cue-actions"><button class="tick" aria-label="' + esc(t('done')) + '" aria-pressed="' +
-      String(!!done[c.ref]) + '"><span aria-hidden="true">✓</span></button><button type="button" class="cue-chevron" aria-expanded="false" aria-label="Show details for cue ' + esc(c.ref) + '">⌄</button></div></div>' +
+      String(!!done[c.ref]) + '"><span aria-hidden="true">✓</span></button><button type="button" class="cue-chevron" aria-expanded="false" aria-label="' + esc(t("cue_details")) + ' ' + esc(c.ref) + '">⌄</button></div></div>' +
       '<div class="cue-bd">' + dl + teamBlock + flag + '</div></article>';
   }
 
   function renderProgress() {
     var marked = D.cues.filter(function (c) { return !!done[c.ref]; }).length;
     var pct = Math.round(marked * 100 / (D.cues.length || 1));
-    $("#progressText").textContent = pct + "% complete";
+    $("#progressText").textContent = pct + "% " + t("complete");
     $("#progressFill").style.width = pct + "%";
   }
 
@@ -266,12 +289,12 @@
       // em cues simultâneos, o da minha equipe ganha
       var pick = cur.filter(mine)[0] || cur[0];
       if (pick) {
-        label = pick.ref + " · " + pick[lang].activity + " — " +
+        label = pick.ref + " · " + pick.en.activity + " — " +
           t("ends_in") + " " + fmtGap(pick.absEnd - adj);
       } else {
         var nx = all.filter(function (c) { return c.absStart > adj; })
           .sort(function (a, b) { return a.absStart - b.absStart; })[0];
-        label = nx ? (t("next") + ": " + nx.ref + " · " + nx[lang].activity + " — " +
+        label = nx ? (t("next") + ": " + nx.ref + " · " + nx.en.activity + " — " +
           t("starts_in") + " " + fmtGap(nx.absStart - adj)) : t("finished");
       }
     }
@@ -297,20 +320,30 @@
                       " " + t("min") + who;
   }
 
+  function renderDelayControls() {
+    var readOnly = !canEdit();
+    $$("[data-delay]").forEach(function (button) {
+      var minutes = Number(button.dataset.delay);
+      button.disabled = readOnly;
+      button.setAttribute("aria-label", minutes === 0 ? t("reset_time") :
+        t(minutes < 0 ? "advance" : "postpone") + " " + Math.abs(minutes) + " " + t("min"));
+    });
+    var display = (delay > 0 ? "+" : "") + delay;
+    $("#delayVal").textContent = display;
+    $("#quickDelayVal").textContent = display + " " + t("min");
+    var hint = t(readOnly ? "delay_readonly" : syncOn() ? "delay_shared" : "delay_local");
+    if (readOnly && delayMeta && delayMeta.by) {
+      hint += " " + t("last_change") + " " + delayMeta.by +
+        (delayMeta.at ? " " + agoTxt(delayMeta.at) : "") + ".";
+    }
+    $("#delayHint").textContent = hint;
+  }
+
   function applyDelay(mins, push, meta) {
     delay = mins; set("delay", String(mins));
     if (meta) { delayMeta = meta; set("delayMeta", JSON.stringify(meta)); }
-    $("#delayVal").textContent = (mins > 0 ? "+" : "") + mins;
-    var bar = $("#delaybar");
-    if (mins) {
-      bar.hidden = false;
-      var who = "";
-      if (syncOn() && delayMeta && delayMeta.by) {
-        who = " · " + delayMeta.by + (delayMeta.at ? " " + agoTxt(delayMeta.at) : "");
-      }
-      bar.textContent = t("delay_on") + " " + (mins > 0 ? "+" : "") + mins +
-                        " " + t("min") + who;
-    } else bar.hidden = true;
+    renderDelayControls();
+    renderDelayBar();
     render();
     if (push) syncPush();
   }
@@ -325,15 +358,15 @@
   function agoTxt(ms) {
     if (!ms) return "";
     var m = Math.round((Date.now() - ms) / 60000);
-    if (m < 1) return "just now";
+    if (m < 1) return t("just_now");
     if (m < 60) return m + " min " + t("ago");
     return Math.floor(m / 60) + "h " + (m % 60) + "m " + t("ago");
   }
 
   function syncPull() {
     if (!syncOn()) {
-      pill("off", "Local only");
-      $("#syncPill").title = "Saved on this device. Cross-device sync requires a separate backend.";
+      pill("off", t("local_only"));
+      $("#syncPill").title = t("local_status");
       return;
     }
     if (!navigator.onLine) { pill("off", t("offline")); return; }
@@ -408,6 +441,14 @@
       if (ev.target.closest("[data-close]")) { $("#sheet").hidden = true; return; }
     });
 
+    $("#languageSel").addEventListener("change", function (e) {
+      lang = e.target.value;
+      set("language", lang);
+      buildStatic();
+      renderDelayBar();
+      render();
+      syncPull();
+    });
     $("#deptSel").addEventListener("change", function (e) { setDept(e.target.value); });
     $("#myDept").addEventListener("change", function (e) { setDept(e.target.value); });
     $("#blockSel").addEventListener("change", function (e) { state.block = e.target.value; render(); });
@@ -437,20 +478,7 @@
     });
 
     $("#setBtn").addEventListener("click", function () {
-      $("#delayVal").textContent = (delay > 0 ? "+" : "") + delay;
-      var ro = !canEdit();
-      $$("[data-delay]").forEach(function (b) {
-        b.disabled = ro;
-        b.setAttribute("aria-disabled", String(ro));
-      });
-      $("#delayctl").classList.toggle("readonly", ro);
-      $("#delayHint").textContent = ro
-        ? ("Set by coordination — your app follows it automatically." +
-           (delayMeta && delayMeta.by ? " Last change by " + delayMeta.by +
-            (delayMeta.at ? " " + agoTxt(delayMeta.at) : "") + "." : ""))
-        : (syncOn()
-            ? "Shifts the schedule for everyone. Agree it before you change it."
-            : "Shifts every displayed time on this phone only.");
+      renderDelayControls();
       $("#sheet").hidden = false;
     });
 
@@ -470,7 +498,7 @@
     window.addEventListener("beforeinstallprompt", function (e) {
       e.preventDefault();
       var b = $("#installBtn");
-      b.textContent = "Add to home screen";
+      b.textContent = t("install");
       b.hidden = false;
       b.onclick = function () { b.hidden = true; e.prompt(); };
     });
