@@ -3,8 +3,8 @@
   "short_name": "TOP 2090",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#f7f8fa",
-  "theme_color": "#f7f8fa",
+  "background_color": "#e9ebef",
+  "theme_color": "#e9ebef",
   "icons": [
     {
       "src": "icons/eagle-192.png",

@@ -16,7 +16,7 @@
   var delay = parseInt(get("delay", "0"), 10) || 0;
   var delayMeta = null;
   try { delayMeta = JSON.parse(get("delayMeta", "null")); } catch (e) { delayMeta = null; }
-  var state = { day: "all", block: "all", secs: [], q: "" };
+  var state = { day: "all", block: "all" };
   var nowTimer = null;
 
   function get(k, d) { try { var v = localStorage.getItem(LS + k); return v === null ? d : v; } catch (e) { return d; } }
@@ -59,7 +59,7 @@
   }
 
   /* ---------- boot ---------- */
-  fetch("data/rundown.json?v=11", { cache: "no-cache" })
+  fetch("data/rundown.json?v=12", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (j) { D = j; init(); })
     .catch(function (e) {
@@ -71,7 +71,7 @@
   function init() {
     document.body.dataset.theme = theme;
     $("#nightBtn").setAttribute("aria-pressed", theme === "night");
-    document.querySelector('meta[name="theme-color"]').setAttribute("content", theme === "night" ? "#11151a" : "#f7f8fa");
+    document.querySelector('meta[name="theme-color"]').setAttribute("content", theme === "night" ? "#101318" : "#e9ebef");
     buildStatic();
     render();
     renderDelayBar();
@@ -99,7 +99,6 @@
       var button = $(selector);
       button.title = button.getAttribute("aria-label");
     });
-    $("#q").placeholder = t("search");
     $("#sheetTitle").textContent = t("settings");
     $("#lblMyDept").textContent = t("mydept");
     $("#lblDelay").textContent = t("delay");
@@ -122,12 +121,6 @@
       return '<button type="button" class="chip day" data-day="' + day + '" aria-pressed="' +
         String(state.day === day) + '" aria-label="' + esc(allDays ? t("all_days") : dayLabel(day)) +
         '">' + (allDays ? "ALL" : "D" + day) + "</button>";
-    }).join("");
-
-    var sr = $("#secRow");
-    sr.innerHTML = Object.keys(D.sections).map(function (k) {
-      return '<button class="chip sec" data-sec="' + esc(k) + '" aria-pressed="' +
-        String(state.secs.indexOf(k) >= 0) + '">' + esc(sectionName(k)) + "</button>";
     }).join("");
 
     var opts = '<option value="all">' + esc(t("all_depts")) + "</option>";
@@ -175,14 +168,6 @@
     if (state.day !== "all" && String(c.day) !== state.day) return false;
     if (onlyMine && myDept !== "all" && !mine(c)) return false;
     if (state.block !== "all" && c.en.block !== state.block) return false;
-    if (state.secs.length && state.secs.indexOf(c.section) < 0) return false;
-    if (state.q) {
-      var fields = ["activity", "lead", "direction", "outcome", "block", "flag"];
-      var hay = fields.flatMap(function (field) { return [cueText(c, field), c.en[field]]; })
-        .concat(sectionName(c.section), c.en.section, c.ref, Object.values(c.tasks),
-          Object.values(cueText(c, "tasks") || {})).join(" ").toLowerCase();
-      if (hay.indexOf(state.q) < 0) return false;
-    }
     return true;
   }
 
@@ -434,14 +419,6 @@
         $$(".chip.day").forEach(function (o) { o.setAttribute("aria-pressed", String(o === chip)); });
         state.day = chip.dataset.day; fillBlocks(); render(); return;
       }
-      var sc = ev.target.closest(".chip.sec");
-      if (sc) {
-        var on = sc.getAttribute("aria-pressed") === "true";
-        sc.setAttribute("aria-pressed", String(!on));
-        var k = sc.dataset.sec, i = state.secs.indexOf(k);
-        if (on) { if (i >= 0) state.secs.splice(i, 1); } else if (i < 0) state.secs.push(k);
-        render(); return;
-      }
       var md = ev.target.closest("#modeAll,#modeMine");
       if (md) { onlyMine = (md.id === "modeMine"); set("onlyMine", onlyMine ? "1" : "0"); render(); return; }
       var tick = ev.target.closest(".tick");
@@ -484,7 +461,6 @@
     $("#deptSel").addEventListener("change", function (e) { setDept(e.target.value); });
     $("#myDept").addEventListener("change", function (e) { setDept(e.target.value); });
     $("#blockSel").addEventListener("change", function (e) { state.block = e.target.value; render(); });
-    $("#q").addEventListener("input", function (e) { state.q = e.target.value.toLowerCase().trim(); render(); });
     $("#nowBtn").addEventListener("click", jumpNow);
     $("#quickNowBtn").addEventListener("click", jumpNow);
     $("#sidebarSetBtn").addEventListener("click", function () { $("#setBtn").click(); });
@@ -493,10 +469,8 @@
     });
 
     $("#resetBtn").addEventListener("click", function () {
-      state = { day: "all", block: "all", secs: [], q: "" };
+      state = { day: "all", block: "all" };
       $$(".chip.day").forEach(function (o) { o.setAttribute("aria-pressed", String(o.dataset.day === "all")); });
-      $$(".chip.sec").forEach(function (o) { o.setAttribute("aria-pressed", "false"); });
-      $("#q").value = "";
       fillBlocks(); render();
     });
 
@@ -505,7 +479,7 @@
       document.body.dataset.theme = theme;
       this.setAttribute("aria-pressed", String(theme === "night"));
       document.querySelector('meta[name="theme-color"]')
-        .setAttribute("content", theme === "night" ? "#11151a" : "#f7f8fa");
+        .setAttribute("content", theme === "night" ? "#101318" : "#e9ebef");
     });
 
     $("#setBtn").addEventListener("click", function () {
