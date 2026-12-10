@@ -290,35 +290,35 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Preparar o credenciamento de servidores e viajantes e reunir a equipe",
+        "activity": "Preparar o credenciamento de servidores e senderistas e reunir a equipe",
         "block": "Preparação e abertura para os servidores",
         "lead": "ADM — Logística — Hakunas",
         "direction": "Logística, Administração e Hakunas",
-        "outcome": "Configure o registro para receber Viajantes e Servidores",
+        "outcome": "Configure o registro para receber Senderistas e Servidores",
         "tasks": {
           "LOG": "Ajude a equipe ADM com as barracas, pendure as bandeiras",
           "ADM": "Preparar o controle na área",
           "KIT": "Aguarde na área dos servidores",
           "INT": "Certifique-se de que todos são registrados em primeiro lugar para suportar a equipe ADM",
           "WOR": "Reúna servidores em adoração e pratique as músicas a serem tocadas no TOP",
-          "HAK": "Configure o registro para receber Viajantes e Servidores",
+          "HAK": "Configure o registro para receber Senderistas e Servidores",
           "TRB": "Aguarde na área dos servidores",
           "VOZ": "Ajuda a manter a ordem"
         }
       },
       "es": {
-        "activity": "Preparar el registro de servidores y viajeros y reunir al equipo",
+        "activity": "Preparar el registro de servidores y senderistas y reunir al equipo",
         "block": "Preparación y apertura para los servidores",
         "lead": "ADM — Logística — Hakunas",
         "direction": "Logística, Administración y Hakunas",
-        "outcome": "Configurar el registro para recibir viajeros y servidores",
+        "outcome": "Configurar el registro para recibir senderistas y servidores",
         "tasks": {
           "LOG": "Ayuda al equipo ADM con las tiendas, colgar las banderas",
           "ADM": "Preparar el cheque en el área",
           "KIT": "Espera en el área de servidores",
           "INT": "Asegúrate de que todo el mundo se registre primero para suplantar al equipo de ADM",
           "WOR": "Reunir servidores en la adoración y practicar las canciones que se reproducirán en el TOP",
-          "HAK": "Configurar el registro para recibir viajeros y servidores",
+          "HAK": "Configurar el registro para recibir senderistas y servidores",
           "TRB": "Espera en el área de servidores",
           "VOZ": "Ayuda a mantener orden"
         }
@@ -441,11 +441,11 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Preparar a recepção dos viajantes e orientar o trânsito para o credenciamento",
+        "activity": "Preparar a recepção dos senderistas e orientar o trânsito para o credenciamento",
         "block": "Preparação e abertura para os servidores",
         "lead": "Logística/ADM",
         "direction": "Logística, Administração e Hakunas",
-        "outcome": "Preparar o credenciamento dos viajantes",
+        "outcome": "Preparar o credenciamento dos senderistas",
         "tasks": {
           "LOG": "Mantenha-se afastado da área de verificação (a menos que configure alguma coisa)",
           "ADM": "Assegure-se de que os formulários estão fora, etiquetas de trás, assinar em folha e pessoa designada para os $ 10 está em posição. Equipe de Intercessão de Trem.",
@@ -458,11 +458,11 @@
         }
       },
       "es": {
-        "activity": "Preparar la recepción de los viajeros y dirigir el tránsito para el registro",
+        "activity": "Preparar la recepción de los senderistas y dirigir el tránsito para el registro",
         "block": "Preparación y apertura para los servidores",
         "lead": "Logística/ADM",
         "direction": "Logística, Administración y Hakunas",
-        "outcome": "Preparar el registro de los viajeros",
+        "outcome": "Preparar el registro de los senderistas",
         "tasks": {
           "LOG": "Manténgase alejado del check in area (Independientemente de configurar algo arriba)",
           "ADM": "Asegurar que los formularios estén fuera, las etiquetas de paquete posterior, firmar en la hoja y la persona designada para los $10 está en posición. Equipo de intercesión de trenes.",
@@ -516,37 +516,37 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Credenciamento dos viajantes",
-        "block": "Credenciamento dos viajantes e tribos",
+        "activity": "Credenciamento dos senderistas",
+        "block": "Credenciamento dos senderistas e tribos",
         "lead": "ADM / intercessão / hakuna",
         "direction": "Logística, Administração e Hakunas",
-        "outcome": "Receba os Viajantes e dirija-os para a área designada",
+        "outcome": "Receba os Senderistas e dirija-os para a área designada",
         "tasks": {
           "LOG": "Apoie Hakunas e certifique-se de infra-estrutura é adequada, ajudar a dirigir carros — Descartes e Estacionamento",
-          "ADM": "Receber os viajantes, apoiar o credenciamento e encaminhá-los à área indicada.",
+          "ADM": "Receber os senderistas, apoiar o credenciamento e encaminhá-los à área indicada.",
           "KIT": "Mantenha-se afastado da área de controle",
-          "INT": "Apoiar o credenciamento e a recepção dos viajantes.",
+          "INT": "Apoiar o credenciamento e a recepção dos senderistas.",
           "WOR": "Mantenha-se afastado da área de controle",
-          "HAK": "Receba os Viajantes e direcione-os para a área designada.",
+          "HAK": "Receba os Senderistas e direcione-os para a área designada.",
           "TRB": "Mantenha-se afastado da área de controle",
-          "VOZ": "Viajantes diretos para a área designada para exercícios"
+          "VOZ": "Senderistas diretos para a área designada para exercícios"
         }
       },
       "es": {
-        "activity": "Registro de los viajeros",
-        "block": "Registro de los viajeros y tribus",
+        "activity": "Registro de los senderistas",
+        "block": "Registro de los senderistas y tribus",
         "lead": "ADM / intercesión / hakuna",
         "direction": "Logística, Administración y Hakunas",
-        "outcome": "Recibe a los Viajeros y diríjalos a la zona designada",
+        "outcome": "Recibe a los Senderistas y diríjalos a la zona designada",
         "tasks": {
           "LOG": "Soporta Hakunas y asegúrate de que la infraestructura sea adecuada, ayuda a los coches directos — Suelte los apagados y el estacionamiento",
-          "ADM": "Recibir a los viajeros, apoyar el registro y dirigirlos a la zona designada.",
+          "ADM": "Recibir a los senderistas, apoyar el registro y dirigirlos a la zona designada.",
           "KIT": "Manténgase alejado del check in area",
-          "INT": "Apoyar el registro y la recepción de los viajeros.",
+          "INT": "Apoyar el registro y la recepción de los senderistas.",
           "WOR": "Manténgase alejado del check in area",
-          "HAK": "Recibir Viajeros y dirigirlos a la zona designada.",
+          "HAK": "Recibir Senderistas y dirigirlos a la zona designada.",
           "TRB": "Manténgase alejado del check in area",
-          "VOZ": "Viajeros directos al área designada para ejercicios"
+          "VOZ": "Senderistas directos al área designada para ejercicios"
         }
       }
     },
@@ -592,35 +592,35 @@
       },
       "pt-BR": {
         "activity": "Organização das tribos",
-        "block": "Credenciamento dos viajantes e tribos",
+        "block": "Credenciamento dos senderistas e tribos",
         "lead": "Vozes",
         "direction": "Vozes",
         "outcome": "Organizar e atribuir um capitão e vice-capitão para cada tribo",
         "tasks": {
           "LOG": "Baixe a verificação na área, certifique-se de que a área está pronta para ser devolvida",
-          "ADM": "Baixe o cheque no set up e prepare-se para o jantar dos viajantes",
+          "ADM": "Baixe o cheque no set up e prepare-se para o jantar dos senderistas",
           "KIT": "Ir ao TOP",
-          "INT": "Prepare-se para rezar pelos exercícios",
+          "INT": "Prepare-se para orar pelos exercícios",
           "WOR": "Junte-se à Intercessão",
           "HAK": "Preparar-se para apoiar a primeira revista",
-          "TRB": "Junte-se aos viajantes",
+          "TRB": "Junte-se aos senderistas",
           "VOZ": "Organizar e atribuir um capitão e vice-capitão para cada tribo"
         }
       },
       "es": {
         "activity": "Organización de las tribus",
-        "block": "Registro de los viajeros y tribus",
+        "block": "Registro de los senderistas y tribus",
         "lead": "Voces",
         "direction": "Voces",
         "outcome": "Organizar y asignar un capitán y vice-capítulo para cada tribu",
         "tasks": {
           "LOG": "Apague el cheque en el área, asegúrese de que el área está listo para ser devuelto",
-          "ADM": "Apaga el check in set up y prepárate para conseguir la cena de viajeros",
+          "ADM": "Apaga el check in set up y prepárate para conseguir la cena de senderistas",
           "KIT": "Ir al TOP",
           "INT": "Prepárate para orar por los ejercicios",
           "WOR": "Únete a Intercesión",
           "HAK": "Prepararse para apoyar la primera revisión",
-          "TRB": "Únete a los viajeros",
+          "TRB": "Únete a los senderistas",
           "VOZ": "Organizar y asignar un capitán y vice-capítulo para cada tribu"
         }
       }
@@ -667,7 +667,7 @@
       },
       "pt-BR": {
         "activity": "Reunir todas as tribos, iniciar os exercícios e distribuir água",
-        "block": "Credenciamento dos viajantes e tribos",
+        "block": "Credenciamento dos senderistas e tribos",
         "lead": "Vozes",
         "direction": "Vozes/logística",
         "outcome": "Todas as equipes alinhadas em posição",
@@ -675,16 +675,16 @@
           "LOG": "Distribuir água e apoiar a formação da tribo.",
           "ADM": "Traga os sacos, fechos zip, e marcadores para a primeira pesquisa",
           "KIT": "Ir ao TOP",
-          "INT": "Ore pela segurança dos viajantes durante os exercícios",
+          "INT": "Ore pela segurança dos senderistas durante os exercícios",
           "WOR": "Junte-se à Intercessão",
           "HAK": "Fique atento para quaisquer lesões durante os exercícios",
-          "TRB": "Junte-se aos viajantes",
+          "TRB": "Junte-se aos senderistas",
           "VOZ": "Formem as tribos e comecem os exercícios."
         }
       },
       "es": {
         "activity": "Reunir a todas las tribus, iniciar los ejercicios y distribuir agua",
-        "block": "Registro de los viajeros y tribus",
+        "block": "Registro de los senderistas y tribus",
         "lead": "Voces",
         "direction": "Voces/logística",
         "outcome": "Todos los equipos alineados en posición",
@@ -692,10 +692,10 @@
           "LOG": "Distribuir el agua y apoyar la formación de tribus.",
           "ADM": "Traiga las bolsas de duffle, cierres de cremallera y marcadores para la primera búsqueda",
           "KIT": "Ir al TOP",
-          "INT": "Reza por la seguridad de los viajeros durante los ejercicios",
+          "INT": "Ora por la seguridad de los senderistas durante los ejercicios",
           "WOR": "Únete a Intercesión",
           "HAK": "Manténgase atento para cualquier lesión durante los ejercicios",
-          "TRB": "Únete a los viajeros",
+          "TRB": "Únete a los senderistas",
           "VOZ": "Forma las Tribus y comienza los ejercicios."
         }
       }
@@ -769,7 +769,7 @@
           "LOG": "Asegúrese de que el área para la búsqueda está lista",
           "ADM": "Facilitar bolsas de viaje, bolsas con cierre y marcadores",
           "KIT": "Ir al TOP",
-          "INT": "Reza por seguridad en la primera búsqueda",
+          "INT": "Ora por seguridad en la primera búsqueda",
           "WOR": "Únete a Intercesión",
           "HAK": "Soporte si es necesario con elementos prohibetos",
           "TRB": "Resposible para la búsqueda",
@@ -825,14 +825,14 @@
         "direction": "Dêem as boas-vindas",
         "outcome": "Assegurem-se de que compreendem a essência",
         "tasks": {
-          "LOG": "Junte-se aos viajantes",
-          "ADM": "Junte-se aos viajantes",
+          "LOG": "Junte-se aos senderistas",
+          "ADM": "Junte-se aos senderistas",
           "KIT": "Ir ao TOP",
-          "INT": "Junte-se aos viajantes",
-          "WOR": "Junte-se aos viajantes",
-          "HAK": "Junte-se aos viajantes",
-          "TRB": "Estar com os Viajantes",
-          "VOZ": "Reúna Viajantes para o ensino"
+          "INT": "Junte-se aos senderistas",
+          "WOR": "Junte-se aos senderistas",
+          "HAK": "Junte-se aos senderistas",
+          "TRB": "Estar com os Senderistas",
+          "VOZ": "Reúna Senderistas para o ensino"
         }
       },
       "es": {
@@ -842,14 +842,14 @@
         "direction": "Da la bienvenida.",
         "outcome": "Asegurarse de que comprendan la esencia",
         "tasks": {
-          "LOG": "Únete a los viajeros",
-          "ADM": "Únete a los viajeros",
+          "LOG": "Únete a los senderistas",
+          "ADM": "Únete a los senderistas",
           "KIT": "Ir al TOP",
-          "INT": "Únete a los viajeros",
-          "WOR": "Únete a los viajeros",
-          "HAK": "Únete a los viajeros",
-          "TRB": "Sea con los Viajeros",
-          "VOZ": "Reúne a los viajeros para la enseñanza"
+          "INT": "Únete a los senderistas",
+          "WOR": "Únete a los senderistas",
+          "HAK": "Únete a los senderistas",
+          "TRB": "Sea con los Senderistas",
+          "VOZ": "Reúne a los senderistas para la enseñanza"
         }
       }
     },
@@ -894,7 +894,7 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Jantar dos viajantes",
+        "activity": "Jantar dos senderistas",
         "block": "Segurança, boas-vindas e jantar",
         "lead": "ADM",
         "direction": "ADM — pegar pintinho-fil-A / jatorade / chips",
@@ -906,12 +906,12 @@
           "INT": "Ore sobre a comida",
           "WOR": "Junte-se à Intercessão",
           "HAK": "Aguardem.",
-          "TRB": "Junte-se aos viajantes",
+          "TRB": "Junte-se aos senderistas",
           "VOZ": "Ajuda a manter a ordem"
         }
       },
       "es": {
-        "activity": "Cena de los viajeros",
+        "activity": "Cena de los senderistas",
         "block": "Seguridad, bienvenida y cena",
         "lead": "ADM",
         "direction": "ADM — pick UP garbanzo-fil-A / gatorade / chips",
@@ -920,10 +920,10 @@
           "LOG": "Ayuda a organizar las líneas",
           "ADM": "ADM — pick UP garbanzo-fil-A / gatorade / chips",
           "KIT": "Ir al TOP",
-          "INT": "Reza por la comida",
+          "INT": "Ora por la comida",
           "WOR": "Únete a Intercesión",
           "HAK": "Aguarde",
-          "TRB": "Únete a los viajeros",
+          "TRB": "Únete a los senderistas",
           "VOZ": "Ayuda a mantener orden"
         }
       }
@@ -979,11 +979,11 @@
           "LOG": "Deixar a área limpa",
           "ADM": "Ir ao TOP",
           "KIT": "Ir ao TOP",
-          "INT": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van.",
+          "INT": "Dividir a equipe: ir ao TOP, acompanhar os senderistas no ônibus ou na van e dirigir atrás do ônibus ou da van.",
           "WOR": "Ir ao TOP",
-          "HAK": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van.",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Ajude a dirigir os viajantes"
+          "HAK": "Dividir a equipe: ir ao TOP, acompanhar os senderistas no ônibus ou na van e dirigir atrás do ônibus ou da van.",
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Ajude a dirigir os senderistas"
         }
       },
       "es": {
@@ -997,11 +997,11 @@
           "LOG": "Deja el área limpia",
           "ADM": "Ir al TOP",
           "KIT": "Ir al TOP",
-          "INT": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
+          "INT": "Dividir el equipo: ir al TOP, acompañar a los senderistas en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
           "WOR": "Ir al TOP",
-          "HAK": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Ayuda a dirigir a los viajeros"
+          "HAK": "Dividir el equipo: ir al TOP, acompañar a los senderistas en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Ayuda a dirigir a los senderistas"
         }
       }
     },
@@ -1056,9 +1056,9 @@
           "LOG": "Ir ao TOP",
           "ADM": "Ir ao TOP",
           "KIT": "Ir ao TOP",
-          "INT": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van.",
+          "INT": "Dividir a equipe: ir ao TOP, acompanhar os senderistas no ônibus ou na van e dirigir atrás do ônibus ou da van.",
           "WOR": "Ir ao TOP",
-          "HAK": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van.",
+          "HAK": "Dividir a equipe: ir ao TOP, acompanhar os senderistas no ônibus ou na van e dirigir atrás do ônibus ou da van.",
           "TRB": "Eventos coordenam as tribos nos ônibus; vozes ajudam na organização",
           "VOZ": "Ajude a organizar as Tribos para embarque em ônibus ordenado."
         }
@@ -1073,9 +1073,9 @@
           "LOG": "Ir al TOP",
           "ADM": "Ir al TOP",
           "KIT": "Ir al TOP",
-          "INT": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
+          "INT": "Dividir el equipo: ir al TOP, acompañar a los senderistas en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
           "WOR": "Ir al TOP",
-          "HAK": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
+          "HAK": "Dividir el equipo: ir al TOP, acompañar a los senderistas en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
           "TRB": "Los eventos coordinan las tribus en los autobuses; las voces ayudan con la organización",
           "VOZ": "Ayuda a organizar las Tribus para el embarque de autobuses ordenado."
         }
@@ -1134,9 +1134,9 @@
           "KIT": "No acampamento",
           "INT": "No acampamento",
           "WOR": "No acampamento",
-          "HAK": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van.",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van."
+          "HAK": "Dividir a equipe: ir ao TOP, acompanhar os senderistas no ônibus ou na van e dirigir atrás do ônibus ou da van.",
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Dividir a equipe: ir ao TOP, acompanhar os senderistas no ônibus ou na van e dirigir atrás do ônibus ou da van."
         }
       },
       "es": {
@@ -1151,9 +1151,9 @@
           "KIT": "En el campamento",
           "INT": "En el campamento",
           "WOR": "En el campamento",
-          "HAK": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta."
+          "HAK": "Dividir el equipo: ir al TOP, acompañar a los senderistas en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Dividir el equipo: ir al TOP, acompañar a los senderistas en el autobús o la camioneta y conducir detrás del autobús o la camioneta."
         }
       }
     },
@@ -1207,8 +1207,8 @@
           "LOG": "Ajudar a liberar a área de desembarque, mantendo os veículos afastados.",
           "ADM": "Ajudar a liberar a área de desembarque, mantendo os veículos afastados.",
           "KIT": "No acampamento",
-          "INT": "Receber os viajantes no ponto de desembarque no TOP.",
-          "WOR": "Receber os viajantes no ponto de desembarque no TOP.",
+          "INT": "Receber os senderistas no ponto de desembarque no TOP.",
+          "WOR": "Receber os senderistas no ponto de desembarque no TOP.",
           "HAK": "Prepare-se para suportar a segunda revista",
           "TRB": "Formar e manter cada tribo juntos depois de sair dos ônibus.",
           "VOZ": "Verificar limpeza do autocarro"
@@ -1224,8 +1224,8 @@
           "LOG": "Ayudar a despejar la zona de descenso, manteniendo los vehículos alejados.",
           "ADM": "Ayudar a despejar la zona de descenso, manteniendo los vehículos alejados.",
           "KIT": "En el campamento",
-          "INT": "Recibir a los viajeros en el punto de descenso en el TOP.",
-          "WOR": "Recibir a los viajeros en el punto de descenso en el TOP.",
+          "INT": "Recibir a los senderistas en el punto de descenso en el TOP.",
+          "WOR": "Recibir a los senderistas en el punto de descenso en el TOP.",
           "HAK": "Prepárate para apoyar la segunda búsqueda",
           "TRB": "Formen y mantengan cada Tribu juntos después de salir de los autobuses.",
           "VOZ": "Comprueba la limpieza del autobús"
@@ -1286,7 +1286,7 @@
           "INT": "Ore sobre a segunda área de pesquisa",
           "WOR": "Ore sobre a segunda área de pesquisa",
           "HAK": "Prepare a área em torno da segunda busca",
-          "TRB": "Junte-se aos viajantes",
+          "TRB": "Junte-se aos senderistas",
           "VOZ": "Mantenha as Tribos organizadas e guie o uso ordeiro do banheiro."
         }
       },
@@ -1300,10 +1300,10 @@
           "LOG": "Preparar el área alrededor de la segunda búsqueda",
           "ADM": "Ayudar a despejar la zona de descenso, manteniendo los vehículos alejados.",
           "KIT": "En el campamento",
-          "INT": "Rezar sobre el segundo área de búsqueda",
-          "WOR": "Rezar sobre el segundo área de búsqueda",
+          "INT": "Orar sobre el segundo área de búsqueda",
+          "WOR": "Orar sobre el segundo área de búsqueda",
           "HAK": "Preparar el área alrededor de la segunda búsqueda",
-          "TRB": "Únete a los viajeros",
+          "TRB": "Únete a los senderistas",
           "VOZ": "Mantenga las Tribus organizadas y guíe el uso ordenado de cuarto de baño."
         }
       }
@@ -1377,8 +1377,8 @@
           "LOG": "Gire las luces para la segunda búsqueda",
           "ADM": "Traiga las bolsas de duffle, cierres de cremallera y marcadores para la primera búsqueda",
           "KIT": "En el campamento",
-          "INT": "Rezar sobre el segundo área de búsqueda",
-          "WOR": "Rezar sobre el segundo área de búsqueda",
+          "INT": "Orar sobre el segundo área de búsqueda",
+          "WOR": "Orar sobre el segundo área de búsqueda",
           "HAK": "No eliminar medicamentos; No eliminar las horquillas o cucharas; eliminar sólo cuchillos de plástico",
           "TRB": "No eliminar medicamentos; No eliminar las horquillas o cucharas; eliminar sólo cuchillos de plástico",
           "VOZ": "Ayuda a mantener orden"
@@ -1452,8 +1452,8 @@
           "LOG": "Coordinar la entrega de bolsas con admin, líderes de tribus y hakunas",
           "ADM": "Coordinar la entrega de bolsas con admin, líderes de tribus y hakunas",
           "KIT": "En el campamento",
-          "INT": "Reza por seguridad en la segunda búsqueda",
-          "WOR": "Reza por seguridad en la segunda búsqueda",
+          "INT": "Ora por seguridad en la segunda búsqueda",
+          "WOR": "Ora por seguridad en la segunda búsqueda",
           "HAK": "Coordinar la entrega de bolsas con admin, líderes de tribus y hakunas",
           "TRB": "Coordinar la entrega de bolsas con los líderes de administración y Trbe",
           "VOZ": "Enseñanza — tu transformación"
@@ -1528,8 +1528,8 @@
           "LOG": "Distribuir MREs, palas, agua y estufas; proporcionar instrucciones de uso.",
           "ADM": "Recoger las pertenencias y traer a una zona segura",
           "KIT": "En el campamento",
-          "INT": "Reza por el MRE",
-          "WOR": "Reza por el MRE",
+          "INT": "Ora por el MRE",
+          "WOR": "Ora por el MRE",
           "HAK": "Próximamente.",
           "TRB": "Ayuda a distribuir MRE",
           "VOZ": "Ayuda a mantener orden"
@@ -1588,10 +1588,10 @@
           "LOG": "Prepare o Cemitério",
           "ADM": "No acampamento",
           "KIT": "No acampamento",
-          "INT": "Rezai por uma caminhada segura durante a noite",
-          "WOR": "Rezai por uma caminhada segura durante a noite",
+          "INT": "Orai por uma caminhada segura durante a noite",
+          "WOR": "Orai por uma caminhada segura durante a noite",
           "HAK": "Aguardar",
-          "TRB": "Junte-se aos viajantes",
+          "TRB": "Junte-se aos senderistas",
           "VOZ": "Mantenham todos a andar em fila até ao cemitério."
         }
       },
@@ -1605,10 +1605,10 @@
           "LOG": "Preparar el Cemiterio",
           "ADM": "En el campamento",
           "KIT": "En el campamento",
-          "INT": "Rezar por el senderismo seguro durante la noche",
-          "WOR": "Rezar por el senderismo seguro durante la noche",
+          "INT": "Orar por el senderismo seguro durante la noche",
+          "WOR": "Orar por el senderismo seguro durante la noche",
           "HAK": "Próximamente.",
-          "TRB": "Únete a los viajeros",
+          "TRB": "Únete a los senderistas",
           "VOZ": "Mantenga a todos caminando en una línea al cementerio."
         }
       }
@@ -1666,8 +1666,8 @@
           "INT": "Ore sobre o orador",
           "WOR": "Ore sobre o orador",
           "HAK": "Aguardar",
-          "TRB": "Estar com os Viajantes",
-          "VOZ": "Reúna Viajantes para o ensino"
+          "TRB": "Estar com os Senderistas",
+          "VOZ": "Reúna Senderistas para o ensino"
         }
       },
       "es": {
@@ -1680,11 +1680,11 @@
           "LOG": "Enciende las velas",
           "ADM": "En el campamento",
           "KIT": "En el campamento",
-          "INT": "Reza por el altavoz",
-          "WOR": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
+          "WOR": "Ora por el altavoz",
           "HAK": "Próximamente.",
-          "TRB": "Sea con los Viajeros",
-          "VOZ": "Reúne a los viajeros para la enseñanza"
+          "TRB": "Sea con los Senderistas",
+          "VOZ": "Reúne a los senderistas para la enseñanza"
         }
       }
     },
@@ -1741,11 +1741,11 @@
           "LOG": "No acampamento",
           "ADM": "No acampamento",
           "KIT": "No acampamento",
-          "INT": "Rezai por uma caminhada segura durante a noite",
-          "WOR": "Rezai por uma caminhada segura durante a noite",
+          "INT": "Orai por uma caminhada segura durante a noite",
+          "WOR": "Orai por uma caminhada segura durante a noite",
           "HAK": "Apoie o movimento da tribo e a ordem durante a caminhada.",
           "TRB": "Mantenha a tribo unida e movendo-se em linha durante a caminhada.",
-          "VOZ": "Dirige os viajantes para a trilha"
+          "VOZ": "Dirige os senderistas para a trilha"
         }
       },
       "es": {
@@ -1758,11 +1758,11 @@
           "LOG": "En el campamento",
           "ADM": "En el campamento",
           "KIT": "En el campamento",
-          "INT": "Rezar por el senderismo seguro durante la noche",
-          "WOR": "Rezar por el senderismo seguro durante la noche",
+          "INT": "Orar por el senderismo seguro durante la noche",
+          "WOR": "Orar por el senderismo seguro durante la noche",
           "HAK": "Apoyar el movimiento de la tribu y el orden durante el paseo.",
           "TRB": "Mantenga la Tribu juntos y moviéndose en línea durante el paseo.",
-          "VOZ": "Dirige a los viajeros en el sendero"
+          "VOZ": "Dirige a los senderistas en el sendero"
         }
       }
     },
@@ -1819,8 +1819,8 @@
           "INT": "Ore sobre o orador",
           "WOR": "Ore sobre o orador",
           "HAK": "Aguardar",
-          "TRB": "Estar com os Viajantes",
-          "VOZ": "Reúna Viajantes para o ensino"
+          "TRB": "Estar com os Senderistas",
+          "VOZ": "Reúna Senderistas para o ensino"
         }
       },
       "es": {
@@ -1833,11 +1833,11 @@
           "LOG": "En el campamento",
           "ADM": "En el campamento",
           "KIT": "En el campamento",
-          "INT": "Reza por el altavoz",
-          "WOR": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
+          "WOR": "Ora por el altavoz",
           "HAK": "Próximamente.",
-          "TRB": "Sea con los Viajeros",
-          "VOZ": "Reúne a los viajeros para la enseñanza"
+          "TRB": "Sea con los Senderistas",
+          "VOZ": "Reúne a los senderistas para la enseñanza"
         }
       }
     },
@@ -1894,11 +1894,11 @@
           "LOG": "No acampamento",
           "ADM": "No acampamento",
           "KIT": "No acampamento",
-          "INT": "Rezai por uma caminhada segura durante a noite",
-          "WOR": "Rezai por uma caminhada segura durante a noite",
+          "INT": "Orai por uma caminhada segura durante a noite",
+          "WOR": "Orai por uma caminhada segura durante a noite",
           "HAK": "Apoie o movimento da tribo e a ordem durante a caminhada.",
           "TRB": "Mantenha a tribo unida até ao fim da caminhada.",
-          "VOZ": "Dirige os viajantes para a trilha"
+          "VOZ": "Dirige os senderistas para a trilha"
         }
       },
       "es": {
@@ -1911,11 +1911,11 @@
           "LOG": "En el campamento",
           "ADM": "En el campamento",
           "KIT": "En el campamento",
-          "INT": "Rezar por el senderismo seguro durante la noche",
-          "WOR": "Rezar por el senderismo seguro durante la noche",
+          "INT": "Orar por el senderismo seguro durante la noche",
+          "WOR": "Orar por el senderismo seguro durante la noche",
           "HAK": "Apoyar el movimiento de la tribu y el orden durante el paseo.",
           "TRB": "Mantenga la Tribu juntos a través del final de la caminata.",
-          "VOZ": "Dirige a los viajeros en el sendero"
+          "VOZ": "Dirige a los senderistas en el sendero"
         }
       }
     },
@@ -1972,8 +1972,8 @@
           "INT": "Ore sobre o orador",
           "WOR": "Ore sobre o orador",
           "HAK": "Aguardar",
-          "TRB": "Estar com os Viajantes",
-          "VOZ": "Reúna Viajantes para o ensino"
+          "TRB": "Estar com os Senderistas",
+          "VOZ": "Reúna Senderistas para o ensino"
         }
       },
       "es": {
@@ -1986,11 +1986,11 @@
           "LOG": "En el campamento",
           "ADM": "En el campamento",
           "KIT": "En el campamento",
-          "INT": "Reza por el altavoz",
-          "WOR": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
+          "WOR": "Ora por el altavoz",
           "HAK": "Próximamente.",
-          "TRB": "Sea con los Viajeros",
-          "VOZ": "Reúne a los viajeros para la enseñanza"
+          "TRB": "Sea con los Senderistas",
+          "VOZ": "Reúne a los senderistas para la enseñanza"
         }
       }
     },
@@ -2049,7 +2049,7 @@
           "WOR": "Ore sobre a área de acampamento",
           "HAK": "Verifique a área de acampamento para qualquer perigo potencial",
           "TRB": "Montar as barracas por tribo.",
-          "VOZ": "Dirige os viajantes para a área de acampamento."
+          "VOZ": "Dirige os senderistas para a área de acampamento."
         }
       },
       "es": {
@@ -2062,11 +2062,11 @@
           "LOG": "En el campamento",
           "ADM": "En el campamento",
           "KIT": "En el campamento",
-          "INT": "Reza por la zona de camping",
-          "WOR": "Reza por la zona de camping",
+          "INT": "Ora por la zona de camping",
+          "WOR": "Ora por la zona de camping",
           "HAK": "Compruebe la zona de camping para cualquier peligro potencial",
           "TRB": "Montar las tiendas por tribu.",
-          "VOZ": "Dirige a los viajeros a la zona de camping."
+          "VOZ": "Dirige a los senderistas a la zona de camping."
         }
       }
     },
@@ -2114,34 +2114,34 @@
         "activity": "SILÊNCIO GERAL",
         "block": "Primeiro acampamento",
         "lead": "Vozes",
-        "outcome": "Deixe os viajantes descansarem.",
-        "flag": "Vai até às 07:00, mas os viajantes são acordados às 06:30 no Dia 2. Há 30 minutos de sobreposição.",
+        "outcome": "Deixe os senderistas descansarem.",
+        "flag": "Vai até às 07:00, mas os senderistas são acordados às 06:30 no Dia 2. Há 30 minutos de sobreposição.",
         "tasks": {
           "LOG": "No acampamento",
           "ADM": "No acampamento",
           "KIT": "No acampamento",
-          "INT": "Reza para descansar antes de os acordarmos, e vai para o acampamento.",
-          "WOR": "Reza para descansar antes de os acordarmos.",
-          "HAK": "Dividido: — Observe os Viajantes — Volte para o acampamento",
-          "TRB": "Deixe os viajantes para o dia",
-          "VOZ": "Mantenha o silêncio geral para que os Viajantes possam descansar e voltar para o acampamento."
+          "INT": "Ora para descansar antes de os acordarmos, e vai para o acampamento.",
+          "WOR": "Ora para descansar antes de os acordarmos.",
+          "HAK": "Dividido: — Observe os Senderistas — Volte para o acampamento",
+          "TRB": "Deixe os senderistas para o dia",
+          "VOZ": "Mantenha o silêncio geral para que os Senderistas possam descansar e voltar para o acampamento."
         }
       },
       "es": {
         "activity": "SILENCIO GENERAL",
         "block": "Primer campamento",
         "lead": "Voces",
-        "outcome": "Permitir que los viajeros descansen",
-        "flag": "Se extiende hasta las 07:00, pero los viajeros se despiertan a las 06:30 el Día 2. Hay 30 minutos de superposición.",
+        "outcome": "Permitir que los senderistas descansen",
+        "flag": "Se extiende hasta las 07:00, pero los senderistas se despiertan a las 06:30 el Día 2. Hay 30 minutos de superposición.",
         "tasks": {
           "LOG": "En el campamento",
           "ADM": "En el campamento",
           "KIT": "En el campamento",
-          "INT": "Reza por un descanso antes de despertarlos, diríjase al campamento.",
-          "WOR": "Reza por un descanso antes de despertarlos",
-          "HAK": "Split: — Mira a los viajeros — Vuelve al campamento",
-          "TRB": "Deja a los viajeros para el día",
-          "VOZ": "Mantener el silencio general para que los viajeros puedan descansar y regresar al campamento."
+          "INT": "Ora por un descanso antes de despertarlos, diríjase al campamento.",
+          "WOR": "Ora por un descanso antes de despertarlos",
+          "HAK": "Split: — Mira a los senderistas — Vuelve al campamento",
+          "TRB": "Deja a los senderistas para el día",
+          "VOZ": "Mantener el silencio general para que los senderistas puedan descansar y regresar al campamento."
         }
       }
     },
@@ -2191,7 +2191,7 @@
         "lead": "Pastor Toninho",
         "direction": "Encoraje e ore pela equipe",
         "outcome": "Levantai os seus espiristas e ensinai que o nosso alimento vem de Deus.",
-        "flag": "Tem o número 26 no original, assim como a próxima atividade. Ocorre 45 minutos antes de acordar os viajantes e coincide com o Silêncio Geral do Dia 1. Apenas servidores.",
+        "flag": "Tem o número 26 no original, assim como a próxima atividade. Ocorre 45 minutos antes de acordar os senderistas e coincide com o Silêncio Geral do Dia 1. Apenas servidores.",
         "tasks": {
           "LOG": "Assistir à oração matinal",
           "ADM": "Assistir à oração matinal",
@@ -2209,7 +2209,7 @@
         "lead": "Pastor Toninho",
         "direction": "Alentar y orar por el equipo",
         "outcome": "Levanten sus inspiradores y enseñen que nuestro desnudo viene de Dios",
-        "flag": "Lleva el número 26 en el original, al igual que la actividad siguiente. Se realiza 45 minutos antes de despertar a los viajeros y coincide con el Silencio General del Día 1. Solo para servidores.",
+        "flag": "Lleva el número 26 en el original, al igual que la actividad siguiente. Se realiza 45 minutos antes de despertar a los senderistas y coincide con el Silencio General del Día 1. Solo para servidores.",
         "tasks": {
           "LOG": "Asistir a la oración de la mañana",
           "ADM": "Asistir a la oración de la mañana",
@@ -2270,7 +2270,7 @@
         "outcome": "Todo o acampamento deve estar limpo.",
         "flag": "Também aparece como número 26 no original, repetindo o número da atividade anterior.",
         "tasks": {
-          "LOG": "Ajuda vozes a acordar os viajantes",
+          "LOG": "Ajuda vozes a acordar os senderistas",
           "ADM": "Prepare o pão para a equipe de intercessão",
           "KIT": "Ajude ADM com a preparação. Certifique-se de ter cestas prontas (limpa)",
           "INT": "Ore sobre o pão",
@@ -2288,11 +2288,11 @@
         "outcome": "Todo el camping debe estar limpio",
         "flag": "También aparece con el número 26 en el original y repite el número de la actividad anterior.",
         "tasks": {
-          "LOG": "Ayuda a las voces para despertar a los viajeros",
+          "LOG": "Ayuda a las voces para despertar a los senderistas",
           "ADM": "Prepare el pan para el equipo de intercesión",
           "KIT": "Ayuda ADM con la preparación. Asegúrese de tener cestas listas (limpiadas)",
-          "INT": "Rezad por el pan",
-          "WOR": "Rezad por el pan",
+          "INT": "Orad por el pan",
+          "WOR": "Orad por el pan",
           "HAK": "Prepárate para ir a la",
           "TRB": "Despierta a la trompeta / ve a la ubicación de nuestro pan diario",
           "VOZ": "Despierta a la trompeta / ve a la ubicación de nuestro pan diario"
@@ -2349,10 +2349,10 @@
           "LOG": "Afasta-te.",
           "ADM": "Traga as cestas e prepare-se para passar pão ao redor",
           "KIT": "Vá para a área e junte-se ao pão de cada dia",
-          "INT": "Ore sobre os viajantes e o dia que vem",
-          "WOR": "Ore sobre os viajantes e o dia que vem",
+          "INT": "Ore sobre os senderistas e o dia que vem",
+          "WOR": "Ore sobre os senderistas e o dia que vem",
           "HAK": "Fiquem alertas para quem precisar de ajuda.",
-          "TRB": "Fique longe do local do acampamento, não se aproxime dos viajantes até que eles estejam fora das barracas",
+          "TRB": "Fique longe do local do acampamento, não se aproxime dos senderistas até que eles estejam fora das barracas",
           "VOZ": "Acorde para o chifre / vá para o nosso local de pão diário"
         }
       },
@@ -2366,10 +2366,10 @@
           "LOG": "¡Atrás!",
           "ADM": "Trae las cestas y prepárate para pasar el pan alrededor",
           "KIT": "Diríjase a la zona y únase al pan diario",
-          "INT": "Rezad por los viajeros y el día por delante",
-          "WOR": "Rezad por los viajeros y el día por delante",
+          "INT": "Orad por los senderistas y el día por delante",
+          "WOR": "Orad por los senderistas y el día por delante",
           "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
-          "TRB": "Mantente alejado del sitio del campamento, no te acerques a los viajeros hasta que estén fuera de las tiendas",
+          "TRB": "Mantente alejado del sitio del campamento, no te acerques a los senderistas hasta que estén fuera de las tiendas",
           "VOZ": "Despierta al cuerno / ve a la ubicación de nuestro pan diario"
         }
       }
@@ -2421,14 +2421,14 @@
         "direction": "Logística para fornecer uma cesta com pão / Equipe de Adoração",
         "outcome": "Aprenda a ser grato pelo nosso pão de cada dia",
         "tasks": {
-          "LOG": "Junte-se aos viajantes para o pão diário",
+          "LOG": "Junte-se aos senderistas para o pão diário",
           "ADM": "Providenciar a cesta de pão para O Pão Nosso de Cada Dia com apoio da equipe Secreto.",
           "KIT": "Forneça a cesta com pão para o nosso pão diário.",
           "INT": "Ore sobre o orador",
           "WOR": "Cante: Pai Nosso",
-          "HAK": "Junte-se aos viajantes para o pão diário",
-          "TRB": "Junte-se aos viajantes para o pão diário",
-          "VOZ": "Reúna Viajantes para o ensino"
+          "HAK": "Junte-se aos senderistas para o pão diário",
+          "TRB": "Junte-se aos senderistas para o pão diário",
+          "VOZ": "Reúna Senderistas para o ensino"
         }
       },
       "es": {
@@ -2438,14 +2438,14 @@
         "direction": "Logística para proporcionar una cesta con pan / equipo de adoración",
         "outcome": "Aprende a estar agradecido por nuestro pan diario",
         "tasks": {
-          "LOG": "Únete a los viajeros para el pan diario",
+          "LOG": "Únete a los senderistas para el pan diario",
           "ADM": "Preparar la cesta de pan para El Pan Nuestro de Cada Día con apoyo del equipo Secreto.",
           "KIT": "Proporcione la canasta con el pan para nuestro pan diario.",
-          "INT": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
           "WOR": "Sing: Nuestro Padre",
-          "HAK": "Únete a los viajeros para el pan diario",
-          "TRB": "Únete a los viajeros para el pan diario",
-          "VOZ": "Reúne a los viajeros para la enseñanza"
+          "HAK": "Únete a los senderistas para el pan diario",
+          "TRB": "Únete a los senderistas para el pan diario",
+          "VOZ": "Reúne a los senderistas para la enseñanza"
         }
       }
     },
@@ -2498,14 +2498,14 @@
         "direction": "Diretor de Eventos",
         "outcome": "Caminhe até a área de jogos",
         "tasks": {
-          "LOG": "Reúna os Viajantes de volta para movê-lo para o próximo acampamento.",
+          "LOG": "Reúna os Senderistas de volta para movê-lo para o próximo acampamento.",
           "ADM": "Levar as cestas de volta à equipe Secreto",
           "KIT": "Levar as cestas de volta à equipe Secreto",
           "INT": "Ore sobre a segurança durante os jogos",
           "WOR": "Ore sobre a segurança durante os jogos",
           "HAK": "Fiquem alertas para quem precisar de ajuda.",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Dirigir os viajantes para a área de jogos / regras"
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Dirigir os senderistas para a área de jogos / regras"
         }
       },
       "es": {
@@ -2515,14 +2515,14 @@
         "direction": "Director de Eventos",
         "outcome": "Camina por la Zona de Juegos",
         "tasks": {
-          "LOG": "Reunir Viajeros Retrocede para moverlo al siguiente campamento.",
+          "LOG": "Reunir Senderistas Retrocede para moverlo al siguiente campamento.",
           "ADM": "Llevar las cestas de vuelta al equipo Secreto",
           "KIT": "Llevar las cestas de vuelta al equipo Secreto",
-          "INT": "Rezar sobre la seguridad durante los juegos",
-          "WOR": "Rezar sobre la seguridad durante los juegos",
+          "INT": "Orar sobre la seguridad durante los juegos",
+          "WOR": "Orar sobre la seguridad durante los juegos",
           "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Dirige a los viajeros a la zona de juegos/reglas"
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Dirige a los senderistas a la zona de juegos/reglas"
         }
       }
     },
@@ -2581,8 +2581,8 @@
           "INT": "Ore sobre a segurança durante os jogos",
           "WOR": "Ore sobre a segurança durante os jogos",
           "HAK": "Fiquem alertas para quem precisar de ajuda.",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Dirigir os viajantes para a área de jogos / regras"
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Dirigir os senderistas para a área de jogos / regras"
         }
       },
       "es": {
@@ -2595,11 +2595,11 @@
           "LOG": "Ayuda a configurar cualquier cosa que los juegos puedan requerir, asegúrese de que el cuerno esté disponible y con batería",
           "ADM": "En el campamento",
           "KIT": "En el campamento",
-          "INT": "Rezar sobre la seguridad durante los juegos",
-          "WOR": "Rezar sobre la seguridad durante los juegos",
+          "INT": "Orar sobre la seguridad durante los juegos",
+          "WOR": "Orar sobre la seguridad durante los juegos",
           "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Dirige a los viajeros a la zona de juegos/reglas"
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Dirige a los senderistas a la zona de juegos/reglas"
         }
       }
     },
@@ -2658,8 +2658,8 @@
           "INT": "Ore sobre o caminho que leva ao lago eo lago cruzando",
           "WOR": "Ore sobre o caminho que leva ao lago eo lago cruzando",
           "HAK": "Fiquem alertas para quem precisar de ajuda.",
-          "TRB": "Junte-se aos viajantes , ajudar a orientá-los para o lago cruzando",
-          "VOZ": "Dirige os viajantes para o caminho para o cruzamento do lago"
+          "TRB": "Junte-se aos senderistas , ajudar a orientá-los para o lago cruzando",
+          "VOZ": "Dirige os senderistas para o caminho para o cruzamento do lago"
         }
       },
       "es": {
@@ -2672,11 +2672,11 @@
           "LOG": "Ve a comprobar el cruce del río.",
           "ADM": "En el campamento",
           "KIT": "Preparar el almuerzo",
-          "INT": "Reza por el camino que conduce al lago y el cruce del lago",
-          "WOR": "Reza por el camino que conduce al lago y el cruce del lago",
+          "INT": "Ora por el camino que conduce al lago y el cruce del lago",
+          "WOR": "Ora por el camino que conduce al lago y el cruce del lago",
           "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
-          "TRB": "Únete a los viajeros , ayuda a dirigirlos al cruce del lago",
-          "VOZ": "Dirigir a los viajeros al camino hacia el cruce del lago"
+          "TRB": "Únete a los senderistas , ayuda a dirigirlos al cruce del lago",
+          "VOZ": "Dirigir a los senderistas al camino hacia el cruce del lago"
         }
       }
     },
@@ -2724,7 +2724,7 @@
         "activity": "Enviar os pastores e Hakunas à frente na travessia",
         "block": "Travessia do lago e Pureza Radical",
         "lead": "Intercessão",
-        "direction": "Vá em frente preparando o caminho para os viajantes",
+        "direction": "Vá em frente preparando o caminho para os senderistas",
         "outcome": "Prepara-os para atravessar o lago.",
         "tasks": {
           "LOG": "Vai verificar a travessia do rio.",
@@ -2732,26 +2732,26 @@
           "KIT": "Prepare o almoço",
           "INT": "Ore sobre o caminho que leva ao lago eo lago cruzando",
           "WOR": "Ore sobre o caminho que leva ao lago eo lago cruzando",
-          "HAK": "Prepare-se para ajudar os viajantes com a travessia",
-          "TRB": "Junte-se aos viajantes , ajudar a orientá-los para o lago cruzando",
-          "VOZ": "Dirige os viajantes para o caminho para o cruzamento do lago"
+          "HAK": "Prepare-se para ajudar os senderistas com a travessia",
+          "TRB": "Junte-se aos senderistas , ajudar a orientá-los para o lago cruzando",
+          "VOZ": "Dirige os senderistas para o caminho para o cruzamento do lago"
         }
       },
       "es": {
         "activity": "Enviar a los pastores y Hakunas por delante en el cruce",
         "block": "Cruce del lago y Pureza Radical",
         "lead": "Intercesión",
-        "direction": "Go Ahead preparando el camino para los viajeros",
+        "direction": "Go Ahead preparando el camino para los senderistas",
         "outcome": "Prepárense para cruzar el lago",
         "tasks": {
           "LOG": "Ve a comprobar el cruce del río.",
           "ADM": "En el campamento",
           "KIT": "Preparar el almuerzo",
-          "INT": "Reza por el camino que conduce al lago y el cruce del lago",
-          "WOR": "Reza por el camino que conduce al lago y el cruce del lago",
-          "HAK": "Prepárate para ayudar a los viajeros con el cruce",
-          "TRB": "Únete a los viajeros , ayuda a dirigirlos al cruce del lago",
-          "VOZ": "Dirigir a los viajeros al camino hacia el cruce del lago"
+          "INT": "Ora por el camino que conduce al lago y el cruce del lago",
+          "WOR": "Ora por el camino que conduce al lago y el cruce del lago",
+          "HAK": "Prepárate para ayudar a los senderistas con el cruce",
+          "TRB": "Únete a los senderistas , ayuda a dirigirlos al cruce del lago",
+          "VOZ": "Dirigir a los senderistas al camino hacia el cruce del lago"
         }
       }
     },
@@ -2809,8 +2809,8 @@
           "INT": "Ore sobre o orador",
           "WOR": "Ore sobre o orador",
           "HAK": "Supervisionar a travessia",
-          "TRB": "Viajantes diretos para o cruzamento do lago",
-          "VOZ": "Viajantes diretos para o cruzamento do lago"
+          "TRB": "Senderistas diretos para o cruzamento do lago",
+          "VOZ": "Senderistas diretos para o cruzamento do lago"
         }
       },
       "es": {
@@ -2824,11 +2824,11 @@
           "LOG": "Tener la cuerda lista para el cruce",
           "ADM": "En el campamento",
           "KIT": "Preparar el almuerzo",
-          "INT": "Reza por el altavoz",
-          "WOR": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
+          "WOR": "Ora por el altavoz",
           "HAK": "Supervisar el cruce",
-          "TRB": "Viajeros directos al cruce del lago",
-          "VOZ": "Viajeros directos al cruce del lago"
+          "TRB": "Senderistas directos al cruce del lago",
+          "VOZ": "Senderistas directos al cruce del lago"
         }
       }
     },
@@ -2883,11 +2883,11 @@
           "LOG": "Transfira sacos de viagem para o segundo local de acampamento",
           "ADM": "No acampamento",
           "KIT": "Prepare o almoço",
-          "INT": "Reze para cruzar e ajudar a guiar os viajantes com segurança",
+          "INT": "Ore para cruzar e ajudar a guiar os senderistas com segurança",
           "WOR": "Cantar: À esquerda no rio",
           "HAK": "Apoiar a travessia",
-          "TRB": "Ajuda Viajantes diretos no cruzamento",
-          "VOZ": "Ajuda Viajantes diretos no cruzamento"
+          "TRB": "Ajuda Senderistas diretos no cruzamento",
+          "VOZ": "Ajuda Senderistas diretos no cruzamento"
         }
       },
       "es": {
@@ -2898,14 +2898,14 @@
         "outcome": "Prepárense para que sean limpiados.",
         "flag": "Lleva el número 33 en el original, al igual que la actividad siguiente.",
         "tasks": {
-          "LOG": "Trasladar bolsas de viajeros al segundo sitio del campamento",
+          "LOG": "Trasladar bolsas de senderistas al segundo sitio del campamento",
           "ADM": "En el campamento",
           "KIT": "Preparar el almuerzo",
-          "INT": "Rezar para cruzar seguro y ayudar a guiar a los viajeros",
+          "INT": "Orar para cruzar seguro y ayudar a guiar a los senderistas",
           "WOR": "Cante: Izquierda en el río",
           "HAK": "Apoyar el cruce",
-          "TRB": "Ayuda Viajeros directos en el cruce",
-          "VOZ": "Ayuda Viajeros directos en el cruce"
+          "TRB": "Ayuda Senderistas directos en el cruce",
+          "VOZ": "Ayuda Senderistas directos en el cruce"
         }
       }
     },
@@ -2964,8 +2964,8 @@
           "INT": "Ore sobre o caminho para o próximo ensinamento",
           "WOR": "Ore sobre o caminho para o próximo ensinamento",
           "HAK": "Fiquem alertas para quem precisar de ajuda.",
-          "TRB": "Junte-se aos viajantes , ajudar a orientá-los para o próximo ensino",
-          "VOZ": "Guiar os viajantes para o próximo ensino"
+          "TRB": "Junte-se aos senderistas , ajudar a orientá-los para o próximo ensino",
+          "VOZ": "Guiar os senderistas para o próximo ensino"
         }
       },
       "es": {
@@ -2979,11 +2979,11 @@
           "LOG": "Reunir todas las imágenes utilizadas en el cruce",
           "ADM": "En el campamento",
           "KIT": "Obtener el almuerzo para los servidores listos para ser servidos",
-          "INT": "Rezad por el camino hacia la siguiente enseñanza",
-          "WOR": "Rezad por el camino hacia la siguiente enseñanza",
+          "INT": "Orad por el camino hacia la siguiente enseñanza",
+          "WOR": "Orad por el camino hacia la siguiente enseñanza",
           "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
-          "TRB": "Únete a los viajeros , ayuda a dirigirlos a la siguiente enseñanza",
-          "VOZ": "Guía a los viajeros a la siguiente enseñanza"
+          "TRB": "Únete a los senderistas , ayuda a dirigirlos a la siguiente enseñanza",
+          "VOZ": "Guía a los senderistas a la siguiente enseñanza"
         }
       }
     },
@@ -3040,7 +3040,7 @@
           "INT": "Ore sobre o orador",
           "WOR": "Ore sobre o orador",
           "HAK": "Verificar os Servidores se alguma assistência é necessária",
-          "TRB": "Tenha um rápido almoço e comunicação aberta com os viajantes",
+          "TRB": "Tenha um rápido almoço e comunicação aberta com os senderistas",
           "VOZ": "Ensinar — escolha seu caminho"
         }
       },
@@ -3054,10 +3054,10 @@
           "LOG": "Envuelve el área anterior y dirígete a la casa abandonada",
           "ADM": "En el campamento",
           "KIT": "Traiga almuerzo a los servidores",
-          "INT": "Reza por el altavoz",
-          "WOR": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
+          "WOR": "Ora por el altavoz",
           "HAK": "Comprobar Servidores si se necesita alguna ayuda",
-          "TRB": "Comida rápida y comunicación abierta con los viajeros",
+          "TRB": "Comida rápida y comunicación abierta con los senderistas",
           "VOZ": "Enseñanza — elija su camino"
         }
       }
@@ -3192,7 +3192,7 @@
           "INT": "Ore sobre o caminho que conduz à casa e sobre a casa abandonada",
           "WOR": "Ore sobre o caminho que conduz à casa e sobre a casa abandonada",
           "HAK": "Verifique o caminho para a casa abandonada para riscos de segurança",
-          "TRB": "Junte-se aos viajantes",
+          "TRB": "Junte-se aos senderistas",
           "VOZ": "Guiar todos para a casa abandonada"
         }
       },
@@ -3206,10 +3206,10 @@
           "LOG": "Preparar la casa abandonada",
           "ADM": "Prepárate para recoger los pollos y las gaviotas para los juegos de hambre",
           "KIT": "En el campamento para preparar la cena para los servidores",
-          "INT": "Rezad por el camino que conduce a la casa y sobre la casa abandonada",
-          "WOR": "Rezad por el camino que conduce a la casa y sobre la casa abandonada",
+          "INT": "Orad por el camino que conduce a la casa y sobre la casa abandonada",
+          "WOR": "Orad por el camino que conduce a la casa y sobre la casa abandonada",
           "HAK": "Compruebe el camino a la casa abandonada para los peligros de seguridad",
-          "TRB": "Únete a los viajeros",
+          "TRB": "Únete a los senderistas",
           "VOZ": "Guía a todos la casa abandonada"
         }
       }
@@ -3267,8 +3267,8 @@
           "INT": "Ore sobre o orador",
           "WOR": "Ore sobre o orador",
           "HAK": "Fique alerta e verifique se alguém precisa de ajuda.",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Reúna Viajantes para o ensino"
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Reúna Senderistas para o ensino"
         }
       },
       "es": {
@@ -3281,11 +3281,11 @@
           "LOG": "Asegúrate de que la casa esté lista, trae la caja de sonido con la grabación",
           "ADM": "Prepárate para recoger los pollos y las gaviotas para los juegos de hambre",
           "KIT": "En el campamento para preparar la cena para los servidores",
-          "INT": "Reza por el altavoz",
-          "WOR": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
+          "WOR": "Ora por el altavoz",
           "HAK": "Mantente alerta y mira si alguien necesita ayuda",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Reúne a los viajeros para la enseñanza"
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Reúne a los senderistas para la enseñanza"
         }
       }
     },
@@ -3338,12 +3338,12 @@
         "outcome": "Todas as tribos juntas",
         "tasks": {
           "LOG": "Limpar a área na casa abandonada e reunir equipementos, ir para Naaman",
-          "ADM": "Cabeça para pegar as galinhas para os viajantes, não se esqueça jatorades e fios",
+          "ADM": "Cabeça para pegar as galinhas para os senderistas, não se esqueça jatorades e fios",
           "KIT": "No acampamento para preparar o jantar para os servidores",
-          "INT": "Rezar sobre o caminho para Namaan e obter o lago pronto para o 7 mergulhos",
-          "WOR": "Rezar sobre o caminho para Namaan e obter o lago pronto para o 7 mergulhos",
+          "INT": "Orar sobre o caminho para Namaan e obter o lago pronto para o 7 mergulhos",
+          "WOR": "Orar sobre o caminho para Namaan e obter o lago pronto para o 7 mergulhos",
           "HAK": "Verifique ao redor para garantir a segurança de todos e fique alerta",
-          "TRB": "Junte-se aos viajantes",
+          "TRB": "Junte-se aos senderistas",
           "VOZ": "Guiar todos para o lago"
         }
       },
@@ -3355,12 +3355,12 @@
         "outcome": "Todas las tribus juntas",
         "tasks": {
           "LOG": "Despejar el área en la casa abandonada y recoger el equipo, dirigirse a Naaman",
-          "ADM": "Cabeza para recoger los pollos para los viajeros, no te olvides de los cocodrilos e hilos",
+          "ADM": "Cabeza para recoger los pollos para los senderistas, no te olvides de los cocodrilos e hilos",
           "KIT": "En el campamento para preparar la cena para los servidores",
-          "INT": "Reza por el camino a Namaan y prepara el lago para los 7 dips",
-          "WOR": "Reza por el camino a Namaan y prepara el lago para los 7 dips",
+          "INT": "Ora por el camino a Namaan y prepara el lago para los 7 dips",
+          "WOR": "Ora por el camino a Namaan y prepara el lago para los 7 dips",
           "HAK": "Revise alrededor para garantizar la seguridad de todos y mantenerse alerta",
-          "TRB": "Únete a los viajeros",
+          "TRB": "Únete a los senderistas",
           "VOZ": "Guía a todo el mundo al lago"
         }
       }
@@ -3413,14 +3413,14 @@
         "direction": "Todos juntos para este ensino.",
         "outcome": "Limpe todos de todas as pestelências",
         "tasks": {
-          "LOG": "Junte-se aos viajantes",
-          "ADM": "Junte-se aos viajantes",
+          "LOG": "Junte-se aos senderistas",
+          "ADM": "Junte-se aos senderistas",
           "KIT": "No acampamento para preparar o jantar para os servidores",
           "INT": "Ore sobre o orador",
           "WOR": "Cante: Pai Nosso",
-          "HAK": "Fique alerta certifique-se de que nenhum viajante está tendo problemas na água",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Reúna Viajantes para o ensino"
+          "HAK": "Fique alerta certifique-se de que nenhum senderista está tendo problemas na água",
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Reúna Senderistas para o ensino"
         }
       },
       "es": {
@@ -3430,14 +3430,14 @@
         "direction": "Todos juntos por esta enseñanza.",
         "outcome": "Limpia a todo el mundo de todas las pestelencias",
         "tasks": {
-          "LOG": "Únete a los viajeros",
-          "ADM": "Únete a los viajeros",
+          "LOG": "Únete a los senderistas",
+          "ADM": "Únete a los senderistas",
           "KIT": "En el campamento para preparar la cena para los servidores",
-          "INT": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
           "WOR": "Sing: Nuestro Padre",
-          "HAK": "Manténgase alerta asegúrese de que ningún viajero está teniendo problemas en el agua",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Reúne a los viajeros para la enseñanza"
+          "HAK": "Manténgase alerta asegúrese de que ningún senderista está teniendo problemas en el agua",
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Reúne a los senderistas para la enseñanza"
         }
       }
     },
@@ -3491,11 +3491,11 @@
           "LOG": "Prepare a área para os jogos (Traga o chifre). Traga o microfone e o alto-falante.",
           "ADM": "Entregar os frangos",
           "KIT": "No acampamento para preparar o jantar para os servidores",
-          "INT": "Reze para ver a área de jogos",
-          "WOR": "Reze para ver a área de jogos",
+          "INT": "Ore para ver a área de jogos",
+          "WOR": "Ore para ver a área de jogos",
           "HAK": "Fiquem alertas para quem precisar de ajuda.",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Dirigir os viajantes para a área de jogos / regras"
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Dirigir os senderistas para a área de jogos / regras"
         }
       },
       "es": {
@@ -3511,8 +3511,8 @@
           "INT": "Pray ver la zona de juegos",
           "WOR": "Pray ver la zona de juegos",
           "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Dirige a los viajeros a la zona de juegos/reglas"
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Dirige a los senderistas a la zona de juegos/reglas"
         }
       }
     },
@@ -3563,14 +3563,14 @@
         "direction": "Logística e ADM prontos com prêmios e cordas Todas as equipes de apoio",
         "outcome": "Acordai o bom caçador",
         "tasks": {
-          "LOG": "Junte-se aos viajantes. Traga o microfone e o alto-falante.",
-          "ADM": "Junte-se aos viajantes",
+          "LOG": "Junte-se aos senderistas. Traga o microfone e o alto-falante.",
+          "ADM": "Junte-se aos senderistas",
           "KIT": "No acampamento para preparar o jantar para os servidores",
           "INT": "Ore sobre o orador",
           "WOR": "Ore sobre o orador",
           "HAK": "Fiquem alertas para quem precisar de ajuda.",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Reúna Viajantes para o ensino"
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Reúna Senderistas para o ensino"
         }
       },
       "es": {
@@ -3580,14 +3580,14 @@
         "direction": "Logística y ADM listos con premios y cuerdas Todos los equipos que apoyan",
         "outcome": "Despertar al buen cazador",
         "tasks": {
-          "LOG": "Únete a los viajeros. Trae el micrófono y el altavoz.",
-          "ADM": "Únete a los viajeros",
+          "LOG": "Únete a los senderistas. Trae el micrófono y el altavoz.",
+          "ADM": "Únete a los senderistas",
           "KIT": "En el campamento para preparar la cena para los servidores",
-          "INT": "Reza por el altavoz",
-          "WOR": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
+          "WOR": "Ora por el altavoz",
           "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Reúne a los viajeros para la enseñanza"
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Reúne a los senderistas para la enseñanza"
         }
       }
     },
@@ -3636,15 +3636,15 @@
         "block": "Jogos Vorazes",
         "lead": "Vozes",
         "direction": "Liderado por vozes; ADM PARA SER pronto com frango assado",
-        "outcome": "Mostre aos viajantes que eles têm energia para lutar.",
+        "outcome": "Mostre aos senderistas que eles têm energia para lutar.",
         "tasks": {
           "LOG": "Ajuda as vozes, traz o microfone e o alto-falante.",
           "ADM": "Entregue prêmios para vozes e defina a área para os fios",
           "KIT": "No acampamento para preparar o jantar para os servidores",
-          "INT": "Rezar sobre os jogos",
-          "WOR": "Rezar sobre os jogos",
+          "INT": "Orar sobre os jogos",
+          "WOR": "Orar sobre os jogos",
           "HAK": "Fiquem alertas para quem precisar de ajuda.",
-          "TRB": "Junte-se aos viajantes",
+          "TRB": "Junte-se aos senderistas",
           "VOZ": "Jogos de fome"
         }
       },
@@ -3653,15 +3653,15 @@
         "block": "Juegos del Hambre",
         "lead": "Voces",
         "direction": "Dirigido por voces; ADM estar listo con pollo asado",
-        "outcome": "Mostrar a los viajeros que tienen energía para luchar.",
+        "outcome": "Mostrar a los senderistas que tienen energía para luchar.",
         "tasks": {
           "LOG": "Trae el micrófono y el altavoz.",
           "ADM": "Entrega premios a las voces y establece el área para los hilos",
           "KIT": "En el campamento para preparar la cena para los servidores",
-          "INT": "Reza sobre los juegos",
-          "WOR": "Reza sobre los juegos",
+          "INT": "Ora sobre los juegos",
+          "WOR": "Ora sobre los juegos",
           "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
-          "TRB": "Únete a los viajeros",
+          "TRB": "Únete a los senderistas",
           "VOZ": "Hambre juegos"
         }
       }
@@ -3720,8 +3720,8 @@
           "INT": "Ore sobre o orador",
           "WOR": "Ore sobre o orador",
           "HAK": "Fiquem alertas para quem precisar de ajuda.",
-          "TRB": "Dar um tópico a cada viajante",
-          "VOZ": "Reúna Viajantes para o ensino"
+          "TRB": "Dar um tópico a cada senderista",
+          "VOZ": "Reúna Senderistas para o ensino"
         }
       },
       "es": {
@@ -3734,11 +3734,11 @@
           "LOG": "Empieza a trabajar en los Torches Tikki para la Ventilación",
           "ADM": "Entrega los hilos a los plomos de la tribu",
           "KIT": "En el campamento para preparar la cena para los servidores",
-          "INT": "Reza por el altavoz",
-          "WOR": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
+          "WOR": "Ora por el altavoz",
           "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
-          "TRB": "Dale a cada viajero un hilo",
-          "VOZ": "Reúne a los viajeros para la enseñanza"
+          "TRB": "Dale a cada senderista un hilo",
+          "VOZ": "Reúne a los senderistas para la enseñanza"
         }
       }
     },
@@ -3795,8 +3795,8 @@
           "INT": "Que abram os corações e partilhem os seus testemunhos",
           "WOR": "Ore sobre o orador",
           "HAK": "Fiquem alertas para quem precisar de ajuda.",
-          "TRB": "Acordar os viajantes e trazer para o fogo",
-          "VOZ": "Acordar os viajantes e trazer para o fogo"
+          "TRB": "Acordar os senderistas e trazer para o fogo",
+          "VOZ": "Acordar os senderistas e trazer para o fogo"
         }
       },
       "es": {
@@ -3810,10 +3810,10 @@
           "ADM": "Vuelve al Campamento.",
           "KIT": "En el campamento para preparar la cena para los servidores",
           "INT": "Que abran sus corazones y compartan sus testimonios",
-          "WOR": "Reza por el altavoz",
+          "WOR": "Ora por el altavoz",
           "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
-          "TRB": "Desperta a los viajeros y trae al fuego",
-          "VOZ": "Desperta a los viajeros y trae al fuego"
+          "TRB": "Desperta a los senderistas y trae al fuego",
+          "VOZ": "Desperta a los senderistas y trae al fuego"
         }
       }
     },
@@ -3884,7 +3884,7 @@
           "LOG": "Regrese al campamento de servidores",
           "ADM": "Regrese al campamento de servidores",
           "KIT": "Prepárate para servir la cena a los servidores",
-          "INT": "Rezar por la zona de la cena",
+          "INT": "Orar por la zona de la cena",
           "WOR": "Regrese al campamento de servidores",
           "HAK": "El resto del equipo vuelve al campamento.",
           "TRB": "Regrese al campamento de servidores",
@@ -3962,7 +3962,7 @@
           "LOG": "Regrese al campamento de servidores",
           "ADM": "Regrese al campamento de servidores",
           "KIT": "Regrese al campamento de servidores",
-          "INT": "Rezar sobre los Servidores",
+          "INT": "Orar sobre los Servidores",
           "WOR": "Regrese al campamento de servidores",
           "HAK": "Regrese al campamento de servidores",
           "TRB": "Regrese al campamento de servidores",
@@ -4101,7 +4101,7 @@
           "WOR": "Preparar o teclado e o microfone do Louvor (playlist da fogueira).",
           "HAK": "Estar no fogo",
           "TRB": "Estar no fogo",
-          "VOZ": "Reúna Viajantes para o ensino"
+          "VOZ": "Reúna Senderistas para o ensino"
         }
       },
       "es": {
@@ -4118,7 +4118,7 @@
           "WOR": "Preparar el teclado y el micrófono de Alabanza (lista de la fogata).",
           "HAK": "Sea en el Fuego",
           "TRB": "Sea en el Fuego",
-          "VOZ": "Reúne a los viajeros para la enseñanza"
+          "VOZ": "Reúne a los senderistas para la enseñanza"
         }
       }
     },
@@ -4164,10 +4164,10 @@
         "flag": "Legendaries sleep until 06:30, but the Day 3 Alignment Meeting starts at 06:00. Overlaps by 30 minutes."
       },
       "pt-BR": {
-        "activity": "Os Legendários vão dormir e deixam os viajantes",
+        "activity": "Os Legendários vão dormir e deixam os senderistas",
         "block": "Vigília dos servidores e oração da meia-noite",
         "lead": "Todos.",
-        "direction": "Viajantes podem ficar perto da fogueira o tempo que quiserem",
+        "direction": "Senderistas podem ficar perto da fogueira o tempo que quiserem",
         "outcome": "Silêncio Geral",
         "flag": "Os Legendários dormem até 06:30, mas a reunião de alinhamento do Dia 3 começa às 06:00. Há 30 minutos de sobreposição.",
         "tasks": {
@@ -4182,10 +4182,10 @@
         }
       },
       "es": {
-        "activity": "Los Legendarios se van a dormir y dejan a los viajeros",
+        "activity": "Los Legendarios se van a dormir y dejan a los senderistas",
         "block": "Vigilia de los servidores y oración de medianoche",
         "lead": "Todo el mundo",
-        "direction": "Los viajeros pueden permanecer junto a la fogata mientras quieran",
+        "direction": "Los senderistas pueden permanecer junto a la fogata mientras quieran",
         "outcome": "Silencio general",
         "flag": "Los Legendarios duermen hasta las 06:30, pero la reunión de coordinación del Día 3 empieza a las 06:00. Hay 30 minutos de superposición.",
         "tasks": {
@@ -4318,35 +4318,35 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Acordar os viajantes com música e limpar a área",
+        "activity": "Acordar os senderistas com música e limpar a área",
         "block": "Alvorada, premiação dos tênis e ensinamentos",
         "lead": "Voz e Eventos",
         "direction": "Acorda com ordem e amor",
         "outcome": "Não atrasar a partida",
         "tasks": {
-          "LOG": "Escondam-se no acampamento de viajantes",
-          "ADM": "Escondam-se no acampamento de viajantes",
+          "LOG": "Escondam-se no acampamento de senderistas",
+          "ADM": "Escondam-se no acampamento de senderistas",
           "KIT": "Limpar área de café da manhã",
-          "INT": "Vai para o acampamento e começa a rezar.",
+          "INT": "Vai para o acampamento e começa a orar.",
           "WOR": "Louvor — playlist da fogueira",
-          "HAK": "Junte-se à equipe no acampamento de viajantes",
+          "HAK": "Junte-se à equipe no acampamento de senderistas",
           "TRB": "Acorda com ordem e amor",
           "VOZ": "Acorda com ordem e amor"
         }
       },
       "es": {
-        "activity": "Despertar a los viajeros con música y limpiar la zona",
+        "activity": "Despertar a los senderistas con música y limpiar la zona",
         "block": "Toque de diana, premiación de zapatillas y enseñanzas",
         "lead": "Voz y eventos",
         "direction": "Despertarse con orden y amor",
         "outcome": "No retrasar la salida",
         "tasks": {
-          "LOG": "Hed al campamento de viajeros",
-          "ADM": "Hed al campamento de viajeros",
+          "LOG": "Hed al campamento de senderistas",
+          "ADM": "Hed al campamento de senderistas",
           "KIT": "Área de Desayuno Limpio",
-          "INT": "Vayan al campamento y empiecen a rezar.",
+          "INT": "Vayan al campamento y empiecen a orar.",
           "WOR": "Alabanza — lista de la fogata",
-          "HAK": "Únete al equipo en el campamento de viajeros",
+          "HAK": "Únete al equipo en el campamento de senderistas",
           "TRB": "Despertarse con orden y amor",
           "VOZ": "Despertarse con orden y amor"
         }
@@ -4402,12 +4402,12 @@
         "tasks": {
           "LOG": "Preparar Mic e Caixa",
           "ADM": "Traga os tênis, Gatorade e letras",
-          "KIT": "Escondam-se no acampamento de viajantes",
-          "INT": "Vai para o acampamento e começa a rezar.",
+          "KIT": "Escondam-se no acampamento de senderistas",
+          "INT": "Vai para o acampamento e começa a orar.",
           "WOR": "Louvor — playlist da fogueira",
-          "HAK": "Junte-se à equipe no acampamento de viajantes",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Dirige os viajantes para a área de prêmios"
+          "HAK": "Junte-se à equipe no acampamento de senderistas",
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Dirige os senderistas para a área de prêmios"
         }
       },
       "es": {
@@ -4419,12 +4419,12 @@
         "tasks": {
           "LOG": "Preparar Mic y Box",
           "ADM": "Trae a los Sneakers, Gatorade y Letras",
-          "KIT": "Hed al campamento de viajeros",
-          "INT": "Vayan al campamento y empiecen a rezar.",
+          "KIT": "Hed al campamento de senderistas",
+          "INT": "Vayan al campamento y empiecen a orar.",
           "WOR": "Alabanza — lista de la fogata",
-          "HAK": "Únete al equipo en el campamento de viajeros",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Dirige a los viajeros a la zona de premios"
+          "HAK": "Únete al equipo en el campamento de senderistas",
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Dirige a los senderistas a la zona de premios"
         }
       }
     },
@@ -4478,12 +4478,12 @@
         "tasks": {
           "LOG": "Apoiar os Testemunhos",
           "ADM": "Forneça os itens conforme necessário pela equipe",
-          "KIT": "Fique com os viajantes.",
-          "INT": "Rezai pelos testemunhos",
-          "WOR": "Fique com os viajantes.",
-          "HAK": "Fique com os viajantes. Verifique se alguém precisa de ajuda",
-          "TRB": "Fique com os viajantes.",
-          "VOZ": "Fique com os viajantes."
+          "KIT": "Fique com os senderistas.",
+          "INT": "Orai pelos testemunhos",
+          "WOR": "Fique com os senderistas.",
+          "HAK": "Fique com os senderistas. Verifique se alguém precisa de ajuda",
+          "TRB": "Fique com os senderistas.",
+          "VOZ": "Fique com os senderistas."
         }
       },
       "es": {
@@ -4495,12 +4495,12 @@
         "tasks": {
           "LOG": "Apoyar los Testimonios",
           "ADM": "Proveer los elementos según sea necesario por el equipo",
-          "KIT": "Manténgase con los viajeros",
-          "INT": "Rezad por los testimonios",
-          "WOR": "Manténgase con los viajeros",
-          "HAK": "Quédese con los viajeros. Compruebe si alguien necesita ayuda",
-          "TRB": "Manténgase con los viajeros",
-          "VOZ": "Manténgase con los viajeros"
+          "KIT": "Manténgase con los senderistas",
+          "INT": "Orad por los testimonios",
+          "WOR": "Manténgase con los senderistas",
+          "HAK": "Quédese con los senderistas. Compruebe si alguien necesita ayuda",
+          "TRB": "Manténgase con los senderistas",
+          "VOZ": "Manténgase con los senderistas"
         }
       }
     },
@@ -4551,14 +4551,14 @@
         "direction": "Todas as equipes de apoio",
         "outcome": "Evitadores de responsabilidade.",
         "tasks": {
-          "LOG": "Fique com os viajantes.",
+          "LOG": "Fique com os senderistas.",
           "ADM": "De volta ao acampamento para preparar camisas",
-          "KIT": "Fique com os viajantes.",
+          "KIT": "Fique com os senderistas.",
           "INT": "Ore pelo orador",
-          "WOR": "Fique com os viajantes.",
-          "HAK": "Fique com os viajantes.",
-          "TRB": "Fique com os viajantes.",
-          "VOZ": "Fique com os viajantes."
+          "WOR": "Fique com os senderistas.",
+          "HAK": "Fique com os senderistas.",
+          "TRB": "Fique com os senderistas.",
+          "VOZ": "Fique com os senderistas."
         }
       },
       "es": {
@@ -4568,14 +4568,14 @@
         "direction": "Todos los equipos que prestan apoyo",
         "outcome": "Evitadores de responsabilidad.",
         "tasks": {
-          "LOG": "Manténgase con los viajeros",
+          "LOG": "Manténgase con los senderistas",
           "ADM": "Volver al campamento para preparar camisas",
-          "KIT": "Manténgase con los viajeros",
-          "INT": "Reza por el altavoz",
-          "WOR": "Manténgase con los viajeros",
-          "HAK": "Manténgase con los viajeros",
-          "TRB": "Manténgase con los viajeros",
-          "VOZ": "Manténgase con los viajeros"
+          "KIT": "Manténgase con los senderistas",
+          "INT": "Ora por el altavoz",
+          "WOR": "Manténgase con los senderistas",
+          "HAK": "Manténgase con los senderistas",
+          "TRB": "Manténgase con los senderistas",
+          "VOZ": "Manténgase con los senderistas"
         }
       }
     },
@@ -4627,13 +4627,13 @@
         "outcome": "Vá para a próxima pregação",
         "flag": "Tem o número 55 no original, assim como a próxima atividade. Ambas começam às 10:00. Esta caminhada vai das 10:00 às 10:30, Dá-me Este Monte vai das 10:00 às 10:15 e Caminhada 2.0 começa às 10:15. Confirme a ordem e os horários.",
         "tasks": {
-          "LOG": "Obter a área do acampamento limpo e mover o acampamento de viajantes",
+          "LOG": "Obter a área do acampamento limpo e mover o acampamento de senderistas",
           "ADM": "De volta ao acampamento para preparar camisas",
           "KIT": "Volta para o acampamento.",
-          "INT": "Rezar sobre o caminho e a montanha",
-          "WOR": "Rezar sobre o caminho e a montanha",
+          "INT": "Orar sobre o caminho e a montanha",
+          "WOR": "Orar sobre o caminho e a montanha",
           "HAK": "Entre no caminho para o próximo lugar e fique alerta",
-          "TRB": "Fique com os Viajantes",
+          "TRB": "Fique com os Senderistas",
           "VOZ": "Guiá-los para o próximo caminho"
         }
       },
@@ -4645,13 +4645,13 @@
         "outcome": "Llegar a la siguiente predicación",
         "flag": "Lleva el número 55 en el original, al igual que la actividad siguiente. Ambas empiezan a las 10:00. Esta caminata va de 10:00 a 10:30, Dame Este Monte va de 10:00 a 10:15 y Caminata 2.0 empieza a las 10:15. Confirma el orden y los horarios.",
         "tasks": {
-          "LOG": "Obtener la zona del campamento despejado y mover el campamento de viajeros",
+          "LOG": "Obtener la zona del campamento despejado y mover el campamento de senderistas",
           "ADM": "Volver al campamento para preparar camisas",
           "KIT": "Vuelve al campamento.",
-          "INT": "Reza por el camino y la montaña",
-          "WOR": "Reza por el camino y la montaña",
+          "INT": "Ora por el camino y la montaña",
+          "WOR": "Ora por el camino y la montaña",
           "HAK": "Sube al camino al siguiente lugar y mantén la alerta",
-          "TRB": "Quédate con los viajeros",
+          "TRB": "Quédate con los senderistas",
           "VOZ": "Guíalos al siguiente camino"
         }
       }
@@ -4709,8 +4709,8 @@
           "KIT": "Preparar o Jantar",
           "INT": "Ore pelo orador",
           "WOR": "Ore pelo orador",
-          "HAK": "Verifique os viajantes",
-          "TRB": "Fique com os viajantes.",
+          "HAK": "Verifique os senderistas",
+          "TRB": "Fique com os senderistas.",
           "VOZ": "Reúna-os para o preching"
         }
       },
@@ -4725,10 +4725,10 @@
           "LOG": "Mueva el campamento hasta el último lugar",
           "ADM": "Volver al campamento para preparar camisas",
           "KIT": "Preparar la cena",
-          "INT": "Reza por el altavoz",
-          "WOR": "Reza por el altavoz",
-          "HAK": "Verifica a los viajeros",
-          "TRB": "Manténgase con los viajeros",
+          "INT": "Ora por el altavoz",
+          "WOR": "Ora por el altavoz",
+          "HAK": "Verifica a los senderistas",
+          "TRB": "Manténgase con los senderistas",
           "VOZ": "Reúnanlos para el preching"
         }
       }
@@ -4783,14 +4783,14 @@
         "direction": "Diretor de Eventos e Diretor Assistente.",
         "outcome": "Vá para a próxima pregação",
         "tasks": {
-          "LOG": "Termine de mover os pertences do viajante",
+          "LOG": "Termine de mover os pertences do senderista",
           "ADM": "Trazer a Bússola para a Intercessão",
           "KIT": "Preparar o Jantar",
           "INT": "Ore sobre a área de ventilação",
-          "WOR": "Ore sobre os viajantes",
-          "HAK": "Caminhe com os Viajantes",
-          "TRB": "Fique com os Viajantes",
-          "VOZ": "Guiar os viajantes para a área de ventilação"
+          "WOR": "Ore sobre os senderistas",
+          "HAK": "Caminhe com os Senderistas",
+          "TRB": "Fique com os Senderistas",
+          "VOZ": "Guiar os senderistas para a área de ventilação"
         }
       },
       "es": {
@@ -4800,14 +4800,14 @@
         "direction": "Director de Eventos y Director Adjunto.",
         "outcome": "Llegar a la siguiente predicación",
         "tasks": {
-          "LOG": "Terminar las pertenencias de viajero en movimiento",
+          "LOG": "Terminar las pertenencias de senderista en movimiento",
           "ADM": "Traiga la brújula a la intercesión",
           "KIT": "Preparar la cena",
-          "INT": "Reza por el área de Ventilación",
-          "WOR": "Reza por los viajeros",
-          "HAK": "Camina con los viajeros",
-          "TRB": "Quédate con los viajeros",
-          "VOZ": "Guía a los viajeros del área de ventilación"
+          "INT": "Ora por el área de Ventilación",
+          "WOR": "Ora por los senderistas",
+          "HAK": "Camina con los senderistas",
+          "TRB": "Quédate con los senderistas",
+          "VOZ": "Guía a los senderistas del área de ventilación"
         }
       }
     },
@@ -4856,16 +4856,16 @@
         "block": "Caminhada 2.0 e a bússola",
         "lead": "Intercessores",
         "direction": "Cada Pastor responsável pela sua tribo acompanha a sessão de ventilação",
-        "outcome": "Ajude os viajantes a permanecerem corretamente orientados",
+        "outcome": "Ajude os senderistas a permanecerem corretamente orientados",
         "tasks": {
-          "LOG": "Termine de mover os pertences do viajante",
+          "LOG": "Termine de mover os pertences do senderista",
           "ADM": "Entregar Bússola à Intercessão",
           "KIT": "Preparar o Jantar",
-          "INT": "Ensine a Bússola aos viajantes",
+          "INT": "Ensine a Bússola aos senderistas",
           "WOR": "Cante: Canções de Fogo",
-          "HAK": "Verifique os viajantes",
-          "TRB": "Fica com os viajantes.",
-          "VOZ": "Leve os viajantes para as áreas de ventilação"
+          "HAK": "Verifique os senderistas",
+          "TRB": "Fica com os senderistas.",
+          "VOZ": "Leve os senderistas para as áreas de ventilação"
         }
       },
       "es": {
@@ -4873,16 +4873,16 @@
         "block": "Caminata 2.0 y la brújula",
         "lead": "Intercesores",
         "direction": "Cada Pastor responsable de su Tribu acompaña la sesión de ventilación",
-        "outcome": "Ayuda a los viajeros a mantenerse correctamente orientados",
+        "outcome": "Ayuda a los senderistas a mantenerse correctamente orientados",
         "tasks": {
-          "LOG": "Terminar las pertenencias de viajero en movimiento",
+          "LOG": "Terminar las pertenencias de senderista en movimiento",
           "ADM": "Entregar Compass a Intercession",
           "KIT": "Preparar la cena",
-          "INT": "Enséñale al Compass a los viajeros",
+          "INT": "Enséñale al Compass a los senderistas",
           "WOR": "Canciones: Canciones de fuego",
-          "HAK": "Verifica a los viajeros",
-          "TRB": "Quédate con los viajeros",
-          "VOZ": "Lleve a los viajeros a las áreas de ventilación"
+          "HAK": "Verifica a los senderistas",
+          "TRB": "Quédate con los senderistas",
+          "VOZ": "Lleve a los senderistas a las áreas de ventilación"
         }
       }
     },
@@ -4932,7 +4932,7 @@
         "block": "Caminhada 2.0 e a bússola",
         "lead": "Eventos e Hakunas",
         "direction": "Junta-os com as suas famílias.",
-        "outcome": "Alimente os viajantes",
+        "outcome": "Alimente os senderistas",
         "tasks": {
           "LOG": "Ir à área do batismo",
           "ADM": "Ir à área do batismo",
@@ -4940,8 +4940,8 @@
           "INT": "Ir à área do batismo",
           "WOR": "Ir à área do batismo",
           "HAK": "Almoço antes da caminhada / Caminhe até o batismo",
-          "TRB": "Fique com os Viajantes",
-          "VOZ": "Guiar os viajantes para a área do Batismo"
+          "TRB": "Fique com os Senderistas",
+          "VOZ": "Guiar os senderistas para a área do Batismo"
         }
       },
       "es": {
@@ -4949,7 +4949,7 @@
         "block": "Caminata 2.0 y la brújula",
         "lead": "Eventos y Hakunas",
         "direction": "Pónganlos juntos con sus familias",
-        "outcome": "Alimentar a los viajeros",
+        "outcome": "Alimentar a los senderistas",
         "tasks": {
           "LOG": "Ir a la zona del bautismo",
           "ADM": "Ir a la zona del bautismo",
@@ -4957,8 +4957,8 @@
           "INT": "Ir a la zona del bautismo",
           "WOR": "Ir a la zona del bautismo",
           "HAK": "Almuerzo antes de caminar / Camina al bautismo",
-          "TRB": "Quédate con los viajeros",
-          "VOZ": "Guía a los viajeros del área del bautismo"
+          "TRB": "Quédate con los senderistas",
+          "VOZ": "Guía a los senderistas del área del bautismo"
         }
       }
     },
@@ -5009,13 +5009,13 @@
         "direction": "Pastores alinhados na água, prontos para o batismo; toda a equipe orando e intercedendo",
         "outcome": "Baptiza aqueles que decidem dizer sim",
         "tasks": {
-          "LOG": "Fique com os viajantes.",
-          "ADM": "Fique com os viajantes.",
-          "KIT": "Fique com os viajantes.",
-          "INT": "Ore sobre os viajantes",
+          "LOG": "Fique com os senderistas.",
+          "ADM": "Fique com os senderistas.",
+          "KIT": "Fique com os senderistas.",
+          "INT": "Ore sobre os senderistas",
           "WOR": "Cante: Músicas de Batismo",
-          "HAK": "Fique com os viajantes.",
-          "TRB": "Fique com os viajantes.",
+          "HAK": "Fique com os senderistas.",
+          "TRB": "Fique com os senderistas.",
           "VOZ": "Guia-los para as linhas do Batismo"
         }
       },
@@ -5026,13 +5026,13 @@
         "direction": "Pastores alineados en el agua, listos para el bautismo; todo el equipo orando e intercediendo",
         "outcome": "Bautiza a los que deciden decir que sí",
         "tasks": {
-          "LOG": "Manténgase con los viajeros",
-          "ADM": "Manténgase con los viajeros",
-          "KIT": "Manténgase con los viajeros",
-          "INT": "Reza por los viajeros",
+          "LOG": "Manténgase con los senderistas",
+          "ADM": "Manténgase con los senderistas",
+          "KIT": "Manténgase con los senderistas",
+          "INT": "Ora por los senderistas",
           "WOR": "Canciones: Bautismo Canciones",
-          "HAK": "Manténgase con los viajeros",
-          "TRB": "Manténgase con los viajeros",
+          "HAK": "Manténgase con los senderistas",
+          "TRB": "Manténgase con los senderistas",
           "VOZ": "Guía de ellos a las líneas del bautismo"
         }
       }
@@ -5084,14 +5084,14 @@
         "direction": "Manda-os para as águas.",
         "outcome": "Baptiza-os.",
         "tasks": {
-          "LOG": "Fica com os viajantes.",
-          "ADM": "Fica com os viajantes.",
-          "KIT": "Fica com os viajantes.",
-          "INT": "Fica com os viajantes.",
-          "WOR": "Fica com os viajantes.",
-          "HAK": "Fica com os viajantes.",
-          "TRB": "Fica com os viajantes.",
-          "VOZ": "Fica com os viajantes."
+          "LOG": "Fica com os senderistas.",
+          "ADM": "Fica com os senderistas.",
+          "KIT": "Fica com os senderistas.",
+          "INT": "Fica com os senderistas.",
+          "WOR": "Fica com os senderistas.",
+          "HAK": "Fica com os senderistas.",
+          "TRB": "Fica com os senderistas.",
+          "VOZ": "Fica com os senderistas."
         }
       },
       "es": {
@@ -5101,14 +5101,14 @@
         "direction": "Envíalos a las aguas",
         "outcome": "Consigue que bauticen",
         "tasks": {
-          "LOG": "Quédate con los viajeros",
-          "ADM": "Quédate con los viajeros",
-          "KIT": "Quédate con los viajeros",
-          "INT": "Quédate con los viajeros",
-          "WOR": "Quédate con los viajeros",
-          "HAK": "Quédate con los viajeros",
-          "TRB": "Quédate con los viajeros",
-          "VOZ": "Quédate con los viajeros"
+          "LOG": "Quédate con los senderistas",
+          "ADM": "Quédate con los senderistas",
+          "KIT": "Quédate con los senderistas",
+          "INT": "Quédate con los senderistas",
+          "WOR": "Quédate con los senderistas",
+          "HAK": "Quédate con los senderistas",
+          "TRB": "Quédate con los senderistas",
+          "VOZ": "Quédate con los senderistas"
         }
       }
     },
@@ -5162,11 +5162,11 @@
           "LOG": "Prepare a Milha Extra",
           "ADM": "Voltem para o acampamento.",
           "KIT": "Preparar o Jantar",
-          "INT": "Rezai pela segurança de todos",
-          "WOR": "Rezai pela segurança de todos",
+          "INT": "Orai pela segurança de todos",
+          "WOR": "Orai pela segurança de todos",
           "HAK": "Mantenha-se alerta para quaisquer lesões de um possível confronto",
-          "TRB": "Fique com os viajantes.",
-          "VOZ": "Pu os viajantes em formação para o ensino"
+          "TRB": "Fique com os senderistas.",
+          "VOZ": "Pu os senderistas em formação para o ensino"
         }
       },
       "es": {
@@ -5179,11 +5179,11 @@
           "LOG": "Preparar la Milla Extra",
           "ADM": "Vuelve al campamento.",
           "KIT": "Preparar la cena",
-          "INT": "Reza sobre la seguridad de todos",
-          "WOR": "Reza sobre la seguridad de todos",
+          "INT": "Ora sobre la seguridad de todos",
+          "WOR": "Ora sobre la seguridad de todos",
           "HAK": "Manténgase alerta por cualquier lesión de una posible confrontación",
-          "TRB": "Manténgase con los viajeros",
-          "VOZ": "Pu los viajeros en formación para la enseñanza"
+          "TRB": "Manténgase con los senderistas",
+          "VOZ": "Pu los senderistas en formación para la enseñanza"
         }
       }
     },
@@ -5238,11 +5238,11 @@
           "LOG": "Prepare a Milha Extra",
           "ADM": "Fica no acampamento.",
           "KIT": "Preparar o Jantar",
-          "INT": "Ore sobre os viajantes para a restauração",
-          "WOR": "Ore sobre os viajantes para a restauração",
+          "INT": "Ore sobre os senderistas para a restauração",
+          "WOR": "Ore sobre os senderistas para a restauração",
           "HAK": "Verifique a hidração e traga eletrólitos, se necessário",
-          "TRB": "Fica com os viajantes.",
-          "VOZ": "Guiar os viajantes para a área de descanso"
+          "TRB": "Fica com os senderistas.",
+          "VOZ": "Guiar os senderistas para a área de descanso"
         }
       },
       "es": {
@@ -5255,11 +5255,11 @@
           "LOG": "Preparar la Milla Extra",
           "ADM": "Quédese en el campamento",
           "KIT": "Preparar la cena",
-          "INT": "Reza por los viajeros para la restauración",
-          "WOR": "Reza por los viajeros para la restauración",
+          "INT": "Ora por los senderistas para la restauración",
+          "WOR": "Ora por los senderistas para la restauración",
           "HAK": "Verifique la hidratación y traiga Electrolitos si es necesario",
-          "TRB": "Quédate con los viajeros",
-          "VOZ": "Guía a los viajeros de la zona de descanso"
+          "TRB": "Quédate con los senderistas",
+          "VOZ": "Guía a los senderistas de la zona de descanso"
         }
       }
     },
@@ -5317,8 +5317,8 @@
           "INT": "Ore ao longo do curso",
           "WOR": "Ore ao longo do curso",
           "HAK": "Mantenha um olho para possíveis lesões",
-          "TRB": "Fica com os viajantes.",
-          "VOZ": "Guiar os viajantes"
+          "TRB": "Fica com os senderistas.",
+          "VOZ": "Guiar os senderistas"
         }
       },
       "es": {
@@ -5331,11 +5331,11 @@
           "LOG": "Preparar la Milla Extra",
           "ADM": "Quédese en el campamento",
           "KIT": "Preparar la cena",
-          "INT": "Reza por el curso",
-          "WOR": "Reza por el curso",
+          "INT": "Ora por el curso",
+          "WOR": "Ora por el curso",
           "HAK": "Mantener un ojo para posibles lesiones",
-          "TRB": "Quédate con los viajeros",
-          "VOZ": "Guía a los viajeros"
+          "TRB": "Quédate con los senderistas",
+          "VOZ": "Guía a los senderistas"
         }
       }
     },
@@ -5389,10 +5389,10 @@
           "LOG": "Prepare o poço de lama",
           "ADM": "Fica no acampamento.",
           "KIT": "Preparar o Jantar",
-          "INT": "Rezar sobre a segurança dos viajantes",
-          "WOR": "Rezar sobre a segurança dos viajantes",
+          "INT": "Orar sobre a segurança dos senderistas",
+          "WOR": "Orar sobre a segurança dos senderistas",
           "HAK": "Mantenha um olho para possíveis lesões",
-          "TRB": "Fica com os viajantes.",
+          "TRB": "Fica com os senderistas.",
           "VOZ": "Ensino de milha extra"
         }
       },
@@ -5406,10 +5406,10 @@
           "LOG": "Preparar el lodo Pit",
           "ADM": "Quédese en el campamento",
           "KIT": "Preparar la cena",
-          "INT": "Reza por la seguridad de los viajeros",
-          "WOR": "Reza por la seguridad de los viajeros",
+          "INT": "Ora por la seguridad de los senderistas",
+          "WOR": "Ora por la seguridad de los senderistas",
           "HAK": "Mantener un ojo para posibles lesiones",
-          "TRB": "Quédate con los viajeros",
+          "TRB": "Quédate con los senderistas",
           "VOZ": "Enseñanza extra de milla"
         }
       }
@@ -5464,11 +5464,11 @@
           "LOG": "Prepare o poço de lama",
           "ADM": "Fica no acampamento.",
           "KIT": "Preparar o Jantar",
-          "INT": "Rezar sobre a segurança dos viajantes",
-          "WOR": "Rezar sobre a segurança dos viajantes",
+          "INT": "Orar sobre a segurança dos senderistas",
+          "WOR": "Orar sobre a segurança dos senderistas",
           "HAK": "Mantenha um olho para possíveis lesões",
-          "TRB": "Fica com os viajantes.",
-          "VOZ": "Certifique-se de que os viajantes são exausted"
+          "TRB": "Fica com os senderistas.",
+          "VOZ": "Certifique-se de que os senderistas são exausted"
         }
       },
       "es": {
@@ -5481,11 +5481,11 @@
           "LOG": "Preparar el lodo Pit",
           "ADM": "Quédese en el campamento",
           "KIT": "Preparar la cena",
-          "INT": "Reza por la seguridad de los viajeros",
-          "WOR": "Reza por la seguridad de los viajeros",
+          "INT": "Ora por la seguridad de los senderistas",
+          "WOR": "Ora por la seguridad de los senderistas",
           "HAK": "Mantener un ojo para posibles lesiones",
-          "TRB": "Quédate con los viajeros",
-          "VOZ": "Asegúrese de que los viajeros son exausted"
+          "TRB": "Quédate con los senderistas",
+          "VOZ": "Asegúrese de que los senderistas son exausted"
         }
       }
     },
@@ -5542,8 +5542,8 @@
           "INT": "Ore sobre o orador",
           "WOR": "Ore sobre o orador",
           "HAK": "Mantenha um olho para possíveis lesões",
-          "TRB": "Fica com os viajantes.",
-          "VOZ": "Reúna os viajantes em formação"
+          "TRB": "Fica com os senderistas.",
+          "VOZ": "Reúna os senderistas em formação"
         }
       },
       "es": {
@@ -5556,11 +5556,11 @@
           "LOG": "Preparar el lodo Pit",
           "ADM": "Viajes a Mud Pit",
           "KIT": "Preparar la cena",
-          "INT": "Reza por el altavoz",
-          "WOR": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
+          "WOR": "Ora por el altavoz",
           "HAK": "Mantener un ojo para posibles lesiones",
-          "TRB": "Quédate con los viajeros",
-          "VOZ": "Reunir a los viajeros en formación"
+          "TRB": "Quédate con los senderistas",
+          "VOZ": "Reunir a los senderistas en formación"
         }
       }
     },
@@ -5609,7 +5609,7 @@
         "block": "Melhor Serem Dois do que Um e luta na lama",
         "lead": "Voz",
         "direction": "Vá para o poço de lama",
-        "outcome": "Leve os viajantes para dentro do poço de lama",
+        "outcome": "Leve os senderistas para dentro do poço de lama",
         "tasks": {
           "LOG": "Prepare o poço de lama",
           "ADM": "Viajar ao Poço da Lama",
@@ -5617,7 +5617,7 @@
           "INT": "Ore sobre o poço de lama",
           "WOR": "Ore sobre o poço de lama",
           "HAK": "Mantenha um olho para possíveis lesões",
-          "TRB": "Fica com os viajantes.",
+          "TRB": "Fica com os senderistas.",
           "VOZ": "Caminhe para a batalha"
         }
       },
@@ -5626,15 +5626,15 @@
         "block": "Mejor Son Dos que Uno y lucha en el barro",
         "lead": "Voz",
         "direction": "Cabeza a la fosa de barro",
-        "outcome": "Consigue viajeros dentro de la fosa de barro",
+        "outcome": "Consigue senderistas dentro de la fosa de barro",
         "tasks": {
           "LOG": "Preparar el lodo Pit",
           "ADM": "Viajes a Mud Pit",
           "KIT": "Preparar la cena",
-          "INT": "Reza por el Pit Mud",
-          "WOR": "Reza por el Pit Mud",
+          "INT": "Ora por el Pit Mud",
+          "WOR": "Ora por el Pit Mud",
           "HAK": "Mantener un ojo para posibles lesiones",
-          "TRB": "Quédate con los viajeros",
+          "TRB": "Quédate con los senderistas",
           "VOZ": "Camina hacia la batalla"
         }
       }
@@ -5688,14 +5688,14 @@
         "direction": "Diretor de Eventos e Diretor Assistente.",
         "outcome": "Aprenda a lutar",
         "tasks": {
-          "LOG": "Junte-se aos viajantes",
-          "ADM": "Junte-se aos viajantes",
+          "LOG": "Junte-se aos senderistas",
+          "ADM": "Junte-se aos senderistas",
           "KIT": "Preparar o Jantar",
-          "INT": "Ore pela segurança dos viajantes",
-          "WOR": "Ore pela segurança dos viajantes",
-          "HAK": "Junte-se aos viajantes",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Junte-se aos viajantes"
+          "INT": "Ore pela segurança dos senderistas",
+          "WOR": "Ore pela segurança dos senderistas",
+          "HAK": "Junte-se aos senderistas",
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Junte-se aos senderistas"
         }
       },
       "es": {
@@ -5705,14 +5705,14 @@
         "direction": "Director de Eventos y Director Adjunto.",
         "outcome": "Aprender a luchar",
         "tasks": {
-          "LOG": "Únete a los viajeros",
-          "ADM": "Únete a los viajeros",
+          "LOG": "Únete a los senderistas",
+          "ADM": "Únete a los senderistas",
           "KIT": "Preparar la cena",
-          "INT": "Reza por la seguridad de los viajeros",
-          "WOR": "Reza por la seguridad de los viajeros",
-          "HAK": "Únete a los viajeros",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Únete a los viajeros"
+          "INT": "Ora por la seguridad de los senderistas",
+          "WOR": "Ora por la seguridad de los senderistas",
+          "HAK": "Únete a los senderistas",
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Únete a los senderistas"
         }
       }
     },
@@ -5758,37 +5758,37 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "LAVAR OS VIAJANTES",
+        "activity": "LAVAR OS SENDERISTAS",
         "block": "Melhor Serem Dois do que Um e luta na lama",
         "lead": "Logística",
         "direction": "Certifiquem-se de que todos podem lavar a lama da batalha.",
-        "outcome": "Limpem os viajantes novamente.",
+        "outcome": "Limpem os senderistas novamente.",
         "tasks": {
           "LOG": "Certifiquem-se de que todos podem lavar a lama da batalha.",
           "ADM": "Voltem para o acampamento.",
           "KIT": "Preparar o Jantar",
-          "INT": "Ore sobre a água que vai lavar os viajantes",
-          "WOR": "Ore sobre a água que vai lavar os viajantes",
-          "HAK": "Junte-se aos viajantes",
-          "TRB": "Viajantes diretos para a estação de lavagem",
-          "VOZ": "Reúna os viajantes em formação"
+          "INT": "Ore sobre a água que vai lavar os senderistas",
+          "WOR": "Ore sobre a água que vai lavar os senderistas",
+          "HAK": "Junte-se aos senderistas",
+          "TRB": "Senderistas diretos para a estação de lavagem",
+          "VOZ": "Reúna os senderistas em formação"
         }
       },
       "es": {
-        "activity": "LAVAR A LOS VIAJEROS",
+        "activity": "LAVAR A LOS SENDERISTAS",
         "block": "Mejor Son Dos que Uno y lucha en el barro",
         "lead": "Logística",
         "direction": "Asegúrese de que todo el mundo puede lavar el barro de la batalla",
-        "outcome": "Limpiar a los viajeros de nuevo",
+        "outcome": "Limpiar a los senderistas de nuevo",
         "tasks": {
           "LOG": "Asegúrese de que todo el mundo puede lavar el barro de la batalla",
           "ADM": "Vuelve al campamento.",
           "KIT": "Preparar la cena",
-          "INT": "Reza sobre el agua que lavará a los viajeros",
-          "WOR": "Reza sobre el agua que lavará a los viajeros",
-          "HAK": "Únete a los viajeros",
-          "TRB": "Viajeros directos a la estación de lavado",
-          "VOZ": "Reunir a los viajeros en formación"
+          "INT": "Ora sobre el agua que lavará a los senderistas",
+          "WOR": "Ora sobre el agua que lavará a los senderistas",
+          "HAK": "Únete a los senderistas",
+          "TRB": "Senderistas directos a la estación de lavado",
+          "VOZ": "Reunir a los senderistas en formación"
         }
       }
     },
@@ -5837,34 +5837,34 @@
         "activity": "Caminhada até Simão de Cirene",
         "block": "Simão de Cirene e a cruz",
         "lead": "Todos.",
-        "direction": "Prepare os Viajantes para receber o ensino",
-        "outcome": "Tenha viajantes em formação para ouvir",
+        "direction": "Prepare os Senderistas para receber o ensino",
+        "outcome": "Tenha senderistas em formação para ouvir",
         "tasks": {
           "LOG": "Preparar os troncos",
           "ADM": "Voltem para o acampamento.",
           "KIT": "Preparar o Jantar",
           "INT": "Ore sobre o caminho para os logs",
           "WOR": "Ore sobre o caminho para os logs",
-          "HAK": "Junte-se aos viajantes",
+          "HAK": "Junte-se aos senderistas",
           "TRB": "Caminhe até o caminho de registro para recitar Isaías",
-          "VOZ": "Reúna os viajantes em formação"
+          "VOZ": "Reúna os senderistas em formação"
         }
       },
       "es": {
         "activity": "Caminata hasta Simón de Cirene",
         "block": "Simón de Cirene y la cruz",
         "lead": "Todo el mundo",
-        "direction": "Preparar a los viajeros para recibir la enseñanza",
-        "outcome": "Tener viajeros en formación para escuchar",
+        "direction": "Preparar a los senderistas para recibir la enseñanza",
+        "outcome": "Tener senderistas en formación para escuchar",
         "tasks": {
           "LOG": "Preparar los registros",
           "ADM": "Vuelve al campamento.",
           "KIT": "Preparar la cena",
-          "INT": "Reza por el camino a los troncos",
-          "WOR": "Reza por el camino a los troncos",
-          "HAK": "Únete a los viajeros",
+          "INT": "Ora por el camino a los troncos",
+          "WOR": "Ora por el camino a los troncos",
+          "HAK": "Únete a los senderistas",
           "TRB": "Camina hacia el camino de registro para recitar Isaías",
-          "VOZ": "Reunir a los viajeros en formación"
+          "VOZ": "Reunir a los senderistas en formación"
         }
       }
     },
@@ -5918,8 +5918,8 @@
           "LOG": "Preparar os troncos",
           "ADM": "Fica no acampamento.",
           "KIT": "Preparar o Jantar",
-          "INT": "Rezar sobre os troncos",
-          "WOR": "Rezar sobre os troncos",
+          "INT": "Orar sobre os troncos",
+          "WOR": "Orar sobre os troncos",
           "HAK": "Mantenha um olho para possíveis lesões",
           "TRB": "Recite Isaías",
           "VOZ": "Dirige-os para o caminho"
@@ -5935,8 +5935,8 @@
           "LOG": "Preparar los registros",
           "ADM": "Quédese en el campamento",
           "KIT": "Preparar la cena",
-          "INT": "Rezar sobre los registros",
-          "WOR": "Rezar sobre los registros",
+          "INT": "Orar sobre los registros",
+          "WOR": "Orar sobre los registros",
           "HAK": "Mantener un ojo para posibles lesiones",
           "TRB": "Recite Isaías",
           "VOZ": "Diríjanlos al camino"
@@ -5984,7 +5984,7 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Entregar as toras aos viajantes",
+        "activity": "Entregar as toras aos senderistas",
         "block": "Simão de Cirene e a cruz",
         "lead": "Logística",
         "direction": "Por tribo, um por vez",
@@ -5993,15 +5993,15 @@
           "LOG": "Forneça os logs. Certifique-se de que está livre de qualquer animal (principalmente cobras)",
           "ADM": "Fica no acampamento.",
           "KIT": "Preparar o Jantar",
-          "INT": "Rezai sobre o caminho da cruz",
-          "WOR": "Rezai sobre o caminho da cruz",
+          "INT": "Orai sobre o caminho da cruz",
+          "WOR": "Orai sobre o caminho da cruz",
           "HAK": "Mantenha um olho para possíveis lesões",
           "TRB": "Recite Isaías",
-          "VOZ": "Viajantes diretos"
+          "VOZ": "Senderistas diretos"
         }
       },
       "es": {
-        "activity": "Entregar los troncos a los viajeros",
+        "activity": "Entregar los troncos a los senderistas",
         "block": "Simón de Cirene y la cruz",
         "lead": "Logística",
         "direction": "Por tribu, uno a la vez",
@@ -6010,11 +6010,11 @@
           "LOG": "Proporcione los registros. Asegúrese de que está libre de cualquier animal (Mainly Snakes)",
           "ADM": "Quédese en el campamento",
           "KIT": "Preparar la cena",
-          "INT": "Rezad por el camino hacia la cruz",
-          "WOR": "Rezad por el camino hacia la cruz",
+          "INT": "Orad por el camino hacia la cruz",
+          "WOR": "Orad por el camino hacia la cruz",
           "HAK": "Mantener un ojo para posibles lesiones",
           "TRB": "Recite Isaías",
-          "VOZ": "Viajeros directos"
+          "VOZ": "Senderistas directos"
         }
       }
     },
@@ -6066,14 +6066,14 @@
         "direction": "Líderes da tribo lendo Isaías 53:3-12",
         "outcome": "Lembrai-vos de quem é aquele que livra do sofrimento",
         "tasks": {
-          "LOG": "Viajantes de mão os logs",
+          "LOG": "Senderistas de mão os logs",
           "ADM": "Fica no acampamento.",
           "KIT": "Preparar o Jantar",
-          "INT": "Rezai sobre o caminho da cruz",
-          "WOR": "Rezai sobre o caminho da cruz",
+          "INT": "Orai sobre o caminho da cruz",
+          "WOR": "Orai sobre o caminho da cruz",
           "HAK": "Mantenha um olho para possíveis lesões",
           "TRB": "Recite Isaías",
-          "VOZ": "Viajantes diretos"
+          "VOZ": "Senderistas diretos"
         }
       },
       "es": {
@@ -6086,11 +6086,11 @@
           "LOG": "Maneje los troncos",
           "ADM": "Quédese en el campamento",
           "KIT": "Preparar la cena",
-          "INT": "Rezad por el camino hacia la cruz",
-          "WOR": "Rezad por el camino hacia la cruz",
+          "INT": "Orad por el camino hacia la cruz",
+          "WOR": "Orad por el camino hacia la cruz",
           "HAK": "Mantener un ojo para posibles lesiones",
           "TRB": "Recite Isaías",
-          "VOZ": "Viajeros directos"
+          "VOZ": "Senderistas directos"
         }
       }
     },
@@ -6136,7 +6136,7 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Descarregar as toras e alinhar os viajantes perto da cruz",
+        "activity": "Descarregar as toras e alinhar os senderistas perto da cruz",
         "block": "Simão de Cirene e a cruz",
         "lead": "Logística / Diretores / Pastores",
         "direction": "Com grande amor e respeito neste momento. Reflexão sobre o tempo em que Cristo foi crucificado",
@@ -6145,15 +6145,15 @@
           "LOG": "Recuperar os registros",
           "ADM": "Fica no acampamento.",
           "KIT": "Preparar o Jantar",
-          "INT": "Rezar na cruz para receber viajantes",
+          "INT": "Orar na cruz para receber senderistas",
           "WOR": "Iniciar a Adoração",
           "HAK": "Mantenha um olho para possíveis lesões",
           "TRB": "Recite Isaías",
-          "VOZ": "Viajantes diretos"
+          "VOZ": "Senderistas diretos"
         }
       },
       "es": {
-        "activity": "Descargar los troncos y alinear a los viajeros cerca de la cruz",
+        "activity": "Descargar los troncos y alinear a los senderistas cerca de la cruz",
         "block": "Simón de Cirene y la cruz",
         "lead": "Logística / Directores / Pastores",
         "direction": "Con gran amor y respeto en este momento. Reflexión en el tiempo en que Cristo fue crucificado",
@@ -6162,11 +6162,11 @@
           "LOG": "Recuperar los registros",
           "ADM": "Quédese en el campamento",
           "KIT": "Preparar la cena",
-          "INT": "Reza en la cruz para recibir viajeros",
+          "INT": "Ora en la cruz para recibir senderistas",
           "WOR": "Comienzo de la adoración",
           "HAK": "Mantener un ojo para posibles lesiones",
           "TRB": "Recite Isaías",
-          "VOZ": "Viajeros directos"
+          "VOZ": "Senderistas directos"
         }
       }
     },
@@ -6223,8 +6223,8 @@
           "INT": "Ore sobre o orador",
           "WOR": "Cante: Fire Play List",
           "HAK": "Mantenha um olho para possíveis lesões",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Reúna os viajantes em volta do fogo"
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Reúna os senderistas em volta do fogo"
         }
       },
       "es": {
@@ -6237,11 +6237,11 @@
           "LOG": "Preparar el área de graduación",
           "ADM": "Quédese en el campamento",
           "KIT": "Preparar la cena",
-          "INT": "Reza por el altavoz",
+          "INT": "Ora por el altavoz",
           "WOR": "Cante: Lista de juegos de fuego",
           "HAK": "Mantener un ojo para posibles lesiones",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Reúne a los viajeros alrededor del fuego"
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Reúne a los senderistas alrededor del fuego"
         }
       }
     },
@@ -6295,11 +6295,11 @@
           "LOG": "Prepare a área de graduação",
           "ADM": "Dirigir-se para a área de graduação",
           "KIT": "Preparar o Jantar",
-          "INT": "Ore sobre os viajantes",
+          "INT": "Ore sobre os senderistas",
           "WOR": "Cante: Fire Play List",
           "HAK": "Mantenha um olho para possíveis lesões",
-          "TRB": "Junte-se aos viajantes",
-          "VOZ": "Reúna os viajantes em volta do fogo"
+          "TRB": "Junte-se aos senderistas",
+          "VOZ": "Reúna os senderistas em volta do fogo"
         }
       },
       "es": {
@@ -6312,11 +6312,11 @@
           "LOG": "Preparar el área de graduación",
           "ADM": "Diríjase a la zona de graduación",
           "KIT": "Preparar la cena",
-          "INT": "Reza por los viajeros",
+          "INT": "Ora por los senderistas",
           "WOR": "Cante: Lista de juegos de fuego",
           "HAK": "Mantener un ojo para posibles lesiones",
-          "TRB": "Únete a los viajeros",
-          "VOZ": "Reúne a los viajeros alrededor del fuego"
+          "TRB": "Únete a los senderistas",
+          "VOZ": "Reúne a los senderistas alrededor del fuego"
         }
       }
     },
@@ -6371,9 +6371,9 @@
           "LOG": "Prepare a área de graduação",
           "ADM": "Traga as camisas para a área de entrega",
           "KIT": "Preparar o Jantar",
-          "INT": "Rezar sobre as camisas",
-          "WOR": "Rezar sobre as camisas",
-          "HAK": "Junte-se aos viajantes",
+          "INT": "Orar sobre as camisas",
+          "WOR": "Orar sobre as camisas",
+          "HAK": "Junte-se aos senderistas",
           "TRB": "Acenda as Tochas Tikki",
           "VOZ": "Caminhe junto com lanternas fora (Voz andando para trás com luzes brilhando em direção aos novos LGNDs)"
         }
@@ -6388,9 +6388,9 @@
           "LOG": "Preparar el área de graduación",
           "ADM": "Traiga las camisas al área de entrega",
           "KIT": "Preparar la cena",
-          "INT": "Rezad sobre las camisas",
-          "WOR": "Rezad sobre las camisas",
-          "HAK": "Únete a los viajeros",
+          "INT": "Orad sobre las camisas",
+          "WOR": "Orad sobre las camisas",
+          "HAK": "Únete a los senderistas",
           "TRB": "Enciende los Torches Tikki",
           "VOZ": "Camina junto con las linternas apagadas (Voice caminando hacia atrás con luces que brillan hacia los nuevos LGNDs)"
         }
@@ -6667,7 +6667,7 @@
         "activity": "Banquete do Rei",
         "block": "A Cena do Rei e registro",
         "lead": "Secreto",
-        "direction": "Estejam prontos antes que os Viajantes cheguem.",
+        "direction": "Estejam prontos antes que os Senderistas cheguem.",
         "outcome": "Não atrase o jantar.",
         "tasks": {
           "LOG": "Janta com todos.",
@@ -6684,7 +6684,7 @@
         "activity": "Banquete del Rey",
         "block": "La Escena del Rey y registro",
         "lead": "Secreto",
-        "direction": "Prepárate antes de que lleguen los Viajeros",
+        "direction": "Prepárate antes de que lleguen los Senderistas",
         "outcome": "No demore la cena",
         "tasks": {
           "LOG": "Cena con todos.",
@@ -6821,7 +6821,7 @@
         "activity": "Entrega de bonés, broches e distintivos e registro oficial dos novos Legendários",
         "block": "A Cena do Rei e registro",
         "lead": "ADM",
-        "direction": "Registre todos os viajantes no livro com seu número Legendário",
+        "direction": "Registre todos os senderistas no livro com seu número Legendário",
         "outcome": "Registre-se pela família",
         "tasks": {
           "LOG": "Ajuda Admin configurar a área para entregar chapéus",
@@ -6838,7 +6838,7 @@
         "activity": "Entrega de gorras, pines y parches y registro oficial de los nuevos Legendarios",
         "block": "La Escena del Rey y registro",
         "lead": "ADM",
-        "direction": "Registrar a todos los viajeros en el libro con su número Legendario",
+        "direction": "Registrar a todos los senderistas en el libro con su número Legendario",
         "outcome": "Registro de la familia",
         "tasks": {
           "LOG": "Ayuda Admin establecer el área para entregar sombreros",
@@ -7664,7 +7664,7 @@
           "WOR": "Entra na igreja.",
           "HAK": "Entra na igreja.",
           "TRB": "Reunir os testemunhos e enviar ao Director",
-          "VOZ": "Fique com os viajantes, prepare-os para entrar na igreja"
+          "VOZ": "Fique com os senderistas, prepare-os para entrar na igreja"
         }
       },
       "es": {
@@ -7680,7 +7680,7 @@
           "WOR": "Entra en la iglesia",
           "HAK": "Entra en la iglesia",
           "TRB": "Reunir testimonios y enviar al Director",
-          "VOZ": "Quédate con los viajeros, prepárate para entrar en la iglesia"
+          "VOZ": "Quédate con los senderistas, prepárate para entrar en la iglesia"
         }
       }
     },

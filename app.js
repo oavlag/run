@@ -59,7 +59,7 @@
   }
 
   /* ---------- boot ---------- */
-  fetch("data/rundown.json?v=13", { cache: "no-cache" })
+  fetch("data/rundown.json?v=14", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (j) { D = j; init(); })
     .catch(function (e) {
@@ -461,15 +461,8 @@
     $("#blockSel").addEventListener("change", function (e) { state.block = e.target.value; render(); });
     $("#nowBtn").addEventListener("click", jumpNow);
     $("#quickNowBtn").addEventListener("click", jumpNow);
-    $("#sidebarSetBtn").addEventListener("click", function () { $("#setBtn").click(); });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape") $("#sheet").hidden = true;
-    });
-
-    $("#resetBtn").addEventListener("click", function () {
-      state = { day: "all", block: "all" };
-      $$(".chip.day").forEach(function (o) { o.setAttribute("aria-pressed", String(o.dataset.day === "all")); });
-      fillBlocks(); render();
     });
 
     $("#nightBtn").addEventListener("click", function () {
@@ -480,7 +473,7 @@
         .setAttribute("content", theme === "night" ? "#101318" : "#e9ebef");
     });
 
-    $("#setBtn").addEventListener("click", function () {
+    $("#sidebarSetBtn").addEventListener("click", function () {
       renderDelayControls();
       $("#sheet").hidden = false;
     });
