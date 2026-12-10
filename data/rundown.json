@@ -290,10 +290,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Preparar o credenciamento de servidores e viajantes e reunir a equipe"
+        "activity": "Preparar o credenciamento de servidores e viajantes e reunir a equipe",
+        "block": "Preparação e abertura para os servidores",
+        "lead": "ADM — Logística — Hakunas",
+        "direction": "Logística, Administração e Hakunas",
+        "outcome": "Configure o registro para receber Viajantes e Servidores",
+        "tasks": {
+          "LOG": "Ajude a equipe ADM com as barracas, pendure as bandeiras",
+          "ADM": "Preparar o controle na área",
+          "KIT": "Aguarde na área dos servidores",
+          "INT": "Certifique-se de que todos são registrados em primeiro lugar para suportar a equipe ADM",
+          "WOR": "Reúna servidores em adoração e pratique as músicas a serem tocadas no TOP",
+          "HAK": "Configure o registro para receber Viajantes e Servidores",
+          "TRB": "Aguarde na área dos servidores",
+          "VOZ": "Ajuda a manter a ordem"
+        }
       },
       "es": {
-        "activity": "Preparar el registro de servidores y viajeros y reunir al equipo"
+        "activity": "Preparar el registro de servidores y viajeros y reunir al equipo",
+        "block": "Preparación y apertura para los servidores",
+        "lead": "ADM — Logística — Hakunas",
+        "direction": "Logística, Administración y Hakunas",
+        "outcome": "Configurar el registro para recibir viajeros y servidores",
+        "tasks": {
+          "LOG": "Ayuda al equipo ADM con las tiendas, colgar las banderas",
+          "ADM": "Preparar el cheque en el área",
+          "KIT": "Espera en el área de servidores",
+          "INT": "Asegúrate de que todo el mundo se registre primero para suplantar al equipo de ADM",
+          "WOR": "Reunir servidores en la adoración y practicar las canciones que se reproducirán en el TOP",
+          "HAK": "Configurar el registro para recibir viajeros y servidores",
+          "TRB": "Espera en el área de servidores",
+          "VOZ": "Ayuda a mantener orden"
+        }
       }
     },
     {
@@ -338,10 +366,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "(Obrigatório) Boas-vindas aos servidores e abertura oficial do TOP"
+        "activity": "(Obrigatório) Boas-vindas aos servidores e abertura oficial do TOP",
+        "block": "Preparação e abertura para os servidores",
+        "lead": "Pastor Napoleao / Elias",
+        "direction": "Liderança, apoio do administrador, comunhão",
+        "outcome": "Abra o TOP e prepare os servidores para o TOP",
+        "tasks": {
+          "LOG": "Participe da reunião de abertura",
+          "ADM": "Participe da reunião de abertura",
+          "KIT": "Participe da reunião de abertura",
+          "INT": "Participe da reunião de abertura",
+          "WOR": "Participe da reunião de abertura — cante: Eu me rendo a tudo, despejo meu coração",
+          "HAK": "Participe da reunião de abertura",
+          "TRB": "Participe da reunião de abertura",
+          "VOZ": "Participe da reunião de abertura"
+        }
       },
       "es": {
-        "activity": "(Obligatorio) Bienvenida a los servidores y apertura oficial del TOP"
+        "activity": "(Obligatorio) Bienvenida a los servidores y apertura oficial del TOP",
+        "block": "Preparación y apertura para los servidores",
+        "lead": "Pastor Napoleao / Elias",
+        "direction": "Liderazgo, apoyo de admin, comunión",
+        "outcome": "Abra el TOP y prepare los Servidores al TOP",
+        "tasks": {
+          "LOG": "Asistir a la Reunión de Apertura",
+          "ADM": "Asistir a la Reunión de Apertura",
+          "KIT": "Asistir a la Reunión de Apertura",
+          "INT": "Asistir a la Reunión de Apertura",
+          "WOR": "Asistir a la reunión de apertura — cantar: Me desperté a todos, derramar mi corazón",
+          "HAK": "Asistir a la Reunión de Apertura",
+          "TRB": "Asistir a la Reunión de Apertura",
+          "VOZ": "Asistir a la Reunión de Apertura"
+        }
       }
     },
     {
@@ -385,10 +441,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Preparar a recepção dos viajantes e orientar o trânsito para o credenciamento"
+        "activity": "Preparar a recepção dos viajantes e orientar o trânsito para o credenciamento",
+        "block": "Preparação e abertura para os servidores",
+        "lead": "Logística/ADM",
+        "direction": "Logística, Administração e Hakunas",
+        "outcome": "Preparar o credenciamento dos viajantes",
+        "tasks": {
+          "LOG": "Mantenha-se afastado da área de verificação (a menos que configure alguma coisa)",
+          "ADM": "Assegure-se de que os formulários estão fora, etiquetas de trás, assinar em folha e pessoa designada para os $ 10 está em posição. Equipe de Intercessão de Trem.",
+          "KIT": "Mantenha-se afastado da área de controle",
+          "INT": "Apoiar a equipe de Administração e receber treinamento.",
+          "WOR": "Reúna servidores em adoração e pratique as músicas a serem tocadas no TOP",
+          "HAK": "Mantenha-se afastado da área de controle",
+          "TRB": "Mantenha-se afastado da área de controle",
+          "VOZ": "Mantenha-se afastado da área de controle"
+        }
       },
       "es": {
-        "activity": "Preparar la recepción de los viajeros y dirigir el tránsito para el registro"
+        "activity": "Preparar la recepción de los viajeros y dirigir el tránsito para el registro",
+        "block": "Preparación y apertura para los servidores",
+        "lead": "Logística/ADM",
+        "direction": "Logística, Administración y Hakunas",
+        "outcome": "Preparar el registro de los viajeros",
+        "tasks": {
+          "LOG": "Manténgase alejado del check in area (Independientemente de configurar algo arriba)",
+          "ADM": "Asegurar que los formularios estén fuera, las etiquetas de paquete posterior, firmar en la hoja y la persona designada para los $10 está en posición. Equipo de intercesión de trenes.",
+          "KIT": "Manténgase alejado del check in area",
+          "INT": "Apoyar al equipo de Administración y recibir capacitación.",
+          "WOR": "Reunir servidores en la adoración y practicar las canciones que se reproducirán en el TOP",
+          "HAK": "Manténgase alejado del check in area",
+          "TRB": "Manténgase alejado del check in area",
+          "VOZ": "Manténgase alejado del check in area"
+        }
       }
     },
     {
@@ -432,10 +516,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Credenciamento dos viajantes"
+        "activity": "Credenciamento dos viajantes",
+        "block": "Credenciamento dos viajantes e tribos",
+        "lead": "ADM / intercessão / hakuna",
+        "direction": "Logística, Administração e Hakunas",
+        "outcome": "Receba os Viajantes e dirija-os para a área designada",
+        "tasks": {
+          "LOG": "Apoie Hakunas e certifique-se de infra-estrutura é adequada, ajudar a dirigir carros — Descartes e Estacionamento",
+          "ADM": "Receber os viajantes, apoiar o credenciamento e encaminhá-los à área indicada.",
+          "KIT": "Mantenha-se afastado da área de controle",
+          "INT": "Apoiar o credenciamento e a recepção dos viajantes.",
+          "WOR": "Mantenha-se afastado da área de controle",
+          "HAK": "Receba os Viajantes e direcione-os para a área designada.",
+          "TRB": "Mantenha-se afastado da área de controle",
+          "VOZ": "Viajantes diretos para a área designada para exercícios"
+        }
       },
       "es": {
-        "activity": "Registro de los viajeros"
+        "activity": "Registro de los viajeros",
+        "block": "Registro de los viajeros y tribus",
+        "lead": "ADM / intercesión / hakuna",
+        "direction": "Logística, Administración y Hakunas",
+        "outcome": "Recibe a los Viajeros y diríjalos a la zona designada",
+        "tasks": {
+          "LOG": "Soporta Hakunas y asegúrate de que la infraestructura sea adecuada, ayuda a los coches directos — Suelte los apagados y el estacionamiento",
+          "ADM": "Recibir a los viajeros, apoyar el registro y dirigirlos a la zona designada.",
+          "KIT": "Manténgase alejado del check in area",
+          "INT": "Apoyar el registro y la recepción de los viajeros.",
+          "WOR": "Manténgase alejado del check in area",
+          "HAK": "Recibir Viajeros y dirigirlos a la zona designada.",
+          "TRB": "Manténgase alejado del check in area",
+          "VOZ": "Viajeros directos al área designada para ejercicios"
+        }
       }
     },
     {
@@ -479,10 +591,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Organização das tribos"
+        "activity": "Organização das tribos",
+        "block": "Credenciamento dos viajantes e tribos",
+        "lead": "Vozes",
+        "direction": "Vozes",
+        "outcome": "Organizar e atribuir um capitão e vice-capitão para cada tribo",
+        "tasks": {
+          "LOG": "Baixe a verificação na área, certifique-se de que a área está pronta para ser devolvida",
+          "ADM": "Baixe o cheque no set up e prepare-se para o jantar dos viajantes",
+          "KIT": "Ir ao TOP",
+          "INT": "Prepare-se para rezar pelos exercícios",
+          "WOR": "Junte-se à Intercessão",
+          "HAK": "Preparar-se para apoiar a primeira revista",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Organizar e atribuir um capitão e vice-capitão para cada tribo"
+        }
       },
       "es": {
-        "activity": "Organización de las tribus"
+        "activity": "Organización de las tribus",
+        "block": "Registro de los viajeros y tribus",
+        "lead": "Voces",
+        "direction": "Voces",
+        "outcome": "Organizar y asignar un capitán y vice-capítulo para cada tribu",
+        "tasks": {
+          "LOG": "Apague el cheque en el área, asegúrese de que el área está listo para ser devuelto",
+          "ADM": "Apaga el check in set up y prepárate para conseguir la cena de viajeros",
+          "KIT": "Ir al TOP",
+          "INT": "Prepárate para orar por los ejercicios",
+          "WOR": "Únete a Intercesión",
+          "HAK": "Prepararse para apoyar la primera revisión",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Organizar y asignar un capitán y vice-capítulo para cada tribu"
+        }
       }
     },
     {
@@ -526,10 +666,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Reunir todas as tribos, iniciar os exercícios e distribuir água"
+        "activity": "Reunir todas as tribos, iniciar os exercícios e distribuir água",
+        "block": "Credenciamento dos viajantes e tribos",
+        "lead": "Vozes",
+        "direction": "Vozes/logística",
+        "outcome": "Todas as equipes alinhadas em posição",
+        "tasks": {
+          "LOG": "Distribuir água e apoiar a formação da tribo.",
+          "ADM": "Traga os sacos, fechos zip, e marcadores para a primeira pesquisa",
+          "KIT": "Ir ao TOP",
+          "INT": "Ore pela segurança dos viajantes durante os exercícios",
+          "WOR": "Junte-se à Intercessão",
+          "HAK": "Fique atento para quaisquer lesões durante os exercícios",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Formem as tribos e comecem os exercícios."
+        }
       },
       "es": {
-        "activity": "Reunir a todas las tribus, iniciar los ejercicios y distribuir agua"
+        "activity": "Reunir a todas las tribus, iniciar los ejercicios y distribuir agua",
+        "block": "Registro de los viajeros y tribus",
+        "lead": "Voces",
+        "direction": "Voces/logística",
+        "outcome": "Todos los equipos alineados en posición",
+        "tasks": {
+          "LOG": "Distribuir el agua y apoyar la formación de tribus.",
+          "ADM": "Traiga las bolsas de duffle, cierres de cremallera y marcadores para la primera búsqueda",
+          "KIT": "Ir al TOP",
+          "INT": "Reza por la seguridad de los viajeros durante los ejercicios",
+          "WOR": "Únete a Intercesión",
+          "HAK": "Manténgase atento para cualquier lesión durante los ejercicios",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Forma las Tribus y comienza los ejercicios."
+        }
       }
     },
     {
@@ -575,10 +743,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Medidas de segurança: retirar relógios e eletrônicos — 1ª REVISTA"
+        "activity": "Medidas de segurança: retirar relógios e eletrônicos — 1ª REVISTA",
+        "block": "Segurança, boas-vindas e jantar",
+        "lead": "Sanders",
+        "direction": "Diretor de Eventos",
+        "outcome": "Informação geral sobre segurança pessoal",
+        "tasks": {
+          "LOG": "Certifique-se de que a área para a busca está pronta",
+          "ADM": "Disponibilizar bolsas de viagem, sacos com fecho e marcadores",
+          "KIT": "Ir ao TOP",
+          "INT": "Ore por segurança na primeira busca",
+          "WOR": "Junte-se à Intercessão",
+          "HAK": "Suporte, se necessário, com itens proibidos",
+          "TRB": "Respossível para a pesquisa",
+          "VOZ": "Ajuda a manter a ordem"
+        }
       },
       "es": {
-        "activity": "Medidas de seguridad: retirar relojes y dispositivos electrónicos — 1.ª REVISIÓN"
+        "activity": "Medidas de seguridad: retirar relojes y dispositivos electrónicos — 1.ª REVISIÓN",
+        "block": "Seguridad, bienvenida y cena",
+        "lead": "Sanders",
+        "direction": "Director de Eventos",
+        "outcome": "Información general sobre seguridad personal",
+        "tasks": {
+          "LOG": "Asegúrese de que el área para la búsqueda está lista",
+          "ADM": "Facilitar bolsas de viaje, bolsas con cierre y marcadores",
+          "KIT": "Ir al TOP",
+          "INT": "Reza por seguridad en la primera búsqueda",
+          "WOR": "Únete a Intercesión",
+          "HAK": "Soporte si es necesario con elementos prohibetos",
+          "TRB": "Resposible para la búsqueda",
+          "VOZ": "Ayuda a mantener orden"
+        }
       }
     },
     {
@@ -623,10 +819,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "DISCURSO DE BOAS-VINDAS"
+        "activity": "DISCURSO DE BOAS-VINDAS",
+        "block": "Segurança, boas-vindas e jantar",
+        "lead": "Pr. Raph",
+        "direction": "Dêem as boas-vindas",
+        "outcome": "Assegurem-se de que compreendem a essência",
+        "tasks": {
+          "LOG": "Junte-se aos viajantes",
+          "ADM": "Junte-se aos viajantes",
+          "KIT": "Ir ao TOP",
+          "INT": "Junte-se aos viajantes",
+          "WOR": "Junte-se aos viajantes",
+          "HAK": "Junte-se aos viajantes",
+          "TRB": "Estar com os Viajantes",
+          "VOZ": "Reúna Viajantes para o ensino"
+        }
       },
       "es": {
-        "activity": "DISCURSO DE BIENVENIDA"
+        "activity": "DISCURSO DE BIENVENIDA",
+        "block": "Seguridad, bienvenida y cena",
+        "lead": "Pastor Raph",
+        "direction": "Da la bienvenida.",
+        "outcome": "Asegurarse de que comprendan la esencia",
+        "tasks": {
+          "LOG": "Únete a los viajeros",
+          "ADM": "Únete a los viajeros",
+          "KIT": "Ir al TOP",
+          "INT": "Únete a los viajeros",
+          "WOR": "Únete a los viajeros",
+          "HAK": "Únete a los viajeros",
+          "TRB": "Sea con los Viajeros",
+          "VOZ": "Reúne a los viajeros para la enseñanza"
+        }
       }
     },
     {
@@ -670,10 +894,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Jantar dos viajantes"
+        "activity": "Jantar dos viajantes",
+        "block": "Segurança, boas-vindas e jantar",
+        "lead": "ADM",
+        "direction": "ADM — pegar pintinho-fil-A / jatorade / chips",
+        "outcome": "Chick-fil-A, batatas chips e Gatorade",
+        "tasks": {
+          "LOG": "Ajuda a organizar as linhas",
+          "ADM": "ADM — pegar pintinho-fil-A / jatorade / chips",
+          "KIT": "Ir ao TOP",
+          "INT": "Ore sobre a comida",
+          "WOR": "Junte-se à Intercessão",
+          "HAK": "Aguardem.",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Ajuda a manter a ordem"
+        }
       },
       "es": {
-        "activity": "Cena de los viajeros"
+        "activity": "Cena de los viajeros",
+        "block": "Seguridad, bienvenida y cena",
+        "lead": "ADM",
+        "direction": "ADM — pick UP garbanzo-fil-A / gatorade / chips",
+        "outcome": "Chick-fil-A, papas fritas y Gatorade",
+        "tasks": {
+          "LOG": "Ayuda a organizar las líneas",
+          "ADM": "ADM — pick UP garbanzo-fil-A / gatorade / chips",
+          "KIT": "Ir al TOP",
+          "INT": "Reza por la comida",
+          "WOR": "Únete a Intercesión",
+          "HAK": "Aguarde",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Ayuda a mantener orden"
+        }
       }
     },
     {
@@ -717,10 +969,40 @@
         "flag": "70 minutes allowed to clear the area — considerably longer than the equivalent cue in the previous TOP. Confirm this is a deliberate buffer."
       },
       "pt-BR": {
-        "activity": "Deixar a área limpa"
+        "activity": "Deixar a área limpa",
+        "block": "Segurança, boas-vindas e jantar",
+        "lead": "Logística",
+        "direction": "Logística",
+        "outcome": "Deixar a área limpa",
+        "flag": "70 minutos para liberar a área, bem mais do que na atividade equivalente do TOP anterior. Confirme se essa margem é intencional.",
+        "tasks": {
+          "LOG": "Deixar a área limpa",
+          "ADM": "Ir ao TOP",
+          "KIT": "Ir ao TOP",
+          "INT": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van.",
+          "WOR": "Ir ao TOP",
+          "HAK": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van.",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Ajude a dirigir os viajantes"
+        }
       },
       "es": {
-        "activity": "Dejar limpia la zona"
+        "activity": "Dejar limpia la zona",
+        "block": "Seguridad, bienvenida y cena",
+        "lead": "Logística",
+        "direction": "Logística",
+        "outcome": "Deja el área limpia",
+        "flag": "Se asignan 70 minutos para despejar la zona, bastante más que en la actividad equivalente del TOP anterior. Confirma si ese margen es intencional.",
+        "tasks": {
+          "LOG": "Deja el área limpia",
+          "ADM": "Ir al TOP",
+          "KIT": "Ir al TOP",
+          "INT": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
+          "WOR": "Ir al TOP",
+          "HAK": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Ayuda a dirigir a los viajeros"
+        }
       }
     },
     {
@@ -765,10 +1047,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "EMBARCAR NOS ÔNIBUS"
+        "activity": "EMBARCAR NOS ÔNIBUS",
+        "block": "Transporte até o início da trilha",
+        "lead": "ADM",
+        "direction": "Eventos coordenam as tribos nos ônibus; vozes ajudam na organização",
+        "outcome": "Embarque nos ônibus de forma ordenada",
+        "tasks": {
+          "LOG": "Ir ao TOP",
+          "ADM": "Ir ao TOP",
+          "KIT": "Ir ao TOP",
+          "INT": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van.",
+          "WOR": "Ir ao TOP",
+          "HAK": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van.",
+          "TRB": "Eventos coordenam as tribos nos ônibus; vozes ajudam na organização",
+          "VOZ": "Ajude a organizar as Tribos para embarque em ônibus ordenado."
+        }
       },
       "es": {
-        "activity": "SUBIR A LOS AUTOBUSES"
+        "activity": "SUBIR A LOS AUTOBUSES",
+        "block": "Transporte al inicio del sendero",
+        "lead": "ADM",
+        "direction": "Los eventos coordinan las tribus en los autobuses; las voces ayudan con la organización",
+        "outcome": "Junta los autobuses de una manera ordenada",
+        "tasks": {
+          "LOG": "Ir al TOP",
+          "ADM": "Ir al TOP",
+          "KIT": "Ir al TOP",
+          "INT": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
+          "WOR": "Ir al TOP",
+          "HAK": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
+          "TRB": "Los eventos coordinan las tribus en los autobuses; las voces ayudan con la organización",
+          "VOZ": "Ayuda a organizar las Tribus para el embarque de autobuses ordenado."
+        }
       }
     },
     {
@@ -813,10 +1123,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Deslocamento ao ponto de desembarque. Salmo 91."
+        "activity": "Deslocamento ao ponto de desembarque. Salmo 91.",
+        "block": "Transporte até o início da trilha",
+        "lead": "Eventos",
+        "direction": "Eventos É responsável pelo embarque de ônibus",
+        "outcome": "Leia Salmo 91",
+        "tasks": {
+          "LOG": "No acampamento",
+          "ADM": "No acampamento",
+          "KIT": "No acampamento",
+          "INT": "No acampamento",
+          "WOR": "No acampamento",
+          "HAK": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van.",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Dividir a equipe: ir ao TOP, acompanhar os viajantes no ônibus ou na van e dirigir atrás do ônibus ou da van."
+        }
       },
       "es": {
-        "activity": "Traslado al punto de descenso. Salmo 91."
+        "activity": "Traslado al punto de descenso. Salmo 91.",
+        "block": "Transporte al inicio del sendero",
+        "lead": "Eventos",
+        "direction": "Eventos ES responsable del embarque de autobuses",
+        "outcome": "Lea el Salmo 91",
+        "tasks": {
+          "LOG": "En el campamento",
+          "ADM": "En el campamento",
+          "KIT": "En el campamento",
+          "INT": "En el campamento",
+          "WOR": "En el campamento",
+          "HAK": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta.",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Dividir el equipo: ir al TOP, acompañar a los viajeros en el autobús o la camioneta y conducir detrás del autobús o la camioneta."
+        }
       }
     },
     {
@@ -860,10 +1198,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "DESEMBARCAR DOS ÔNIBUS E FORMAR POR TRIBOS"
+        "activity": "DESEMBARCAR DOS ÔNIBUS E FORMAR POR TRIBOS",
+        "block": "Transporte até o início da trilha",
+        "lead": "Vozes",
+        "direction": "Líder de tribo",
+        "outcome": "Verificar limpeza do autocarro",
+        "tasks": {
+          "LOG": "Ajudar a liberar a área de desembarque, mantendo os veículos afastados.",
+          "ADM": "Ajudar a liberar a área de desembarque, mantendo os veículos afastados.",
+          "KIT": "No acampamento",
+          "INT": "Receber os viajantes no ponto de desembarque no TOP.",
+          "WOR": "Receber os viajantes no ponto de desembarque no TOP.",
+          "HAK": "Prepare-se para suportar a segunda revista",
+          "TRB": "Formar e manter cada tribo juntos depois de sair dos ônibus.",
+          "VOZ": "Verificar limpeza do autocarro"
+        }
       },
       "es": {
-        "activity": "BAJAR DE LOS AUTOBUSES Y FORMAR POR TRIBUS"
+        "activity": "BAJAR DE LOS AUTOBUSES Y FORMAR POR TRIBUS",
+        "block": "Transporte al inicio del sendero",
+        "lead": "Voces",
+        "direction": "Líder de tribu",
+        "outcome": "Comprueba la limpieza del autobús",
+        "tasks": {
+          "LOG": "Ayudar a despejar la zona de descenso, manteniendo los vehículos alejados.",
+          "ADM": "Ayudar a despejar la zona de descenso, manteniendo los vehículos alejados.",
+          "KIT": "En el campamento",
+          "INT": "Recibir a los viajeros en el punto de descenso en el TOP.",
+          "WOR": "Recibir a los viajeros en el punto de descenso en el TOP.",
+          "HAK": "Prepárate para apoyar la segunda búsqueda",
+          "TRB": "Formen y mantengan cada Tribu juntos después de salir de los autobuses.",
+          "VOZ": "Comprueba la limpieza del autobús"
+        }
       }
     },
     {
@@ -908,10 +1274,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Reunir todos por tribos e preparar a ida à área da segunda revista"
+        "activity": "Reunir todos por tribos e preparar a ida à área da segunda revista",
+        "block": "Transporte até o início da trilha",
+        "lead": "Eventos e vozes",
+        "direction": "Permanecer em fila até receber a orientação para seguir à área da segunda revista.",
+        "outcome": "Manter a área limpa",
+        "tasks": {
+          "LOG": "Prepare a área em torno da segunda busca",
+          "ADM": "Ajudar a liberar a área de desembarque, mantendo os veículos afastados.",
+          "KIT": "No acampamento",
+          "INT": "Ore sobre a segunda área de pesquisa",
+          "WOR": "Ore sobre a segunda área de pesquisa",
+          "HAK": "Prepare a área em torno da segunda busca",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Mantenha as Tribos organizadas e guie o uso ordeiro do banheiro."
+        }
       },
       "es": {
-        "activity": "Reunir a todos por tribus y preparar el traslado a la zona de la segunda revisión"
+        "activity": "Reunir a todos por tribus y preparar el traslado a la zona de la segunda revisión",
+        "block": "Transporte al inicio del sendero",
+        "lead": "Eventos y voces",
+        "direction": "Permanecer en fila hasta que indiquen ir a la zona de la segunda revisión.",
+        "outcome": "Mantenga el área limpia",
+        "tasks": {
+          "LOG": "Preparar el área alrededor de la segunda búsqueda",
+          "ADM": "Ayudar a despejar la zona de descenso, manteniendo los vehículos alejados.",
+          "KIT": "En el campamento",
+          "INT": "Rezar sobre el segundo área de búsqueda",
+          "WOR": "Rezar sobre el segundo área de búsqueda",
+          "HAK": "Preparar el área alrededor de la segunda búsqueda",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Mantenga las Tribus organizadas y guíe el uso ordenado de cuarto de baño."
+        }
       }
     },
     {
@@ -957,10 +1351,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "SEGUNDA REVISTA"
+        "activity": "SEGUNDA REVISTA",
+        "block": "Segunda revista e O Quarto Escuro",
+        "lead": "Diretor de eventos — líder da tribo — hakunas",
+        "direction": "Não remova medicamentos; não remova garfos ou colheres; remova apenas facas de plástico",
+        "outcome": "Remova possíveis lâminas/armas e dispositivos eletrônicos",
+        "tasks": {
+          "LOG": "Acenda as luzes para a segunda busca",
+          "ADM": "Traga os sacos, fechos zip, e marcadores para a primeira pesquisa",
+          "KIT": "No acampamento",
+          "INT": "Ore sobre a segunda área de pesquisa",
+          "WOR": "Ore sobre a segunda área de pesquisa",
+          "HAK": "Não remova medicamentos; não remova garfos ou colheres; remova apenas facas de plástico",
+          "TRB": "Não remova medicamentos; não remova garfos ou colheres; remova apenas facas de plástico",
+          "VOZ": "Ajuda a manter a ordem"
+        }
       },
       "es": {
-        "activity": "SEGUNDA REVISIÓN"
+        "activity": "SEGUNDA REVISIÓN",
+        "block": "Segunda revisión y El Cuarto Oscuro",
+        "lead": "Director de eventos — jefe de tribu — hakunas",
+        "direction": "No eliminar medicamentos; No eliminar las horquillas o cucharas; eliminar sólo cuchillos de plástico",
+        "outcome": "Eliminar posibles cuchillas/armas y dispositivos electrónicos",
+        "tasks": {
+          "LOG": "Gire las luces para la segunda búsqueda",
+          "ADM": "Traiga las bolsas de duffle, cierres de cremallera y marcadores para la primera búsqueda",
+          "KIT": "En el campamento",
+          "INT": "Rezar sobre el segundo área de búsqueda",
+          "WOR": "Rezar sobre el segundo área de búsqueda",
+          "HAK": "No eliminar medicamentos; No eliminar las horquillas o cucharas; eliminar sólo cuchillos de plástico",
+          "TRB": "No eliminar medicamentos; No eliminar las horquillas o cucharas; eliminar sólo cuchillos de plástico",
+          "VOZ": "Ayuda a mantener orden"
+        }
       }
     },
     {
@@ -1004,10 +1426,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "O Quarto Escuro"
+        "activity": "O Quarto Escuro",
+        "block": "Segunda revista e O Quarto Escuro",
+        "lead": "Voz (Rob)",
+        "direction": "Transforme itens escondidos, tais como drogas AS, etc.",
+        "outcome": "Ensinar — sua transformação",
+        "tasks": {
+          "LOG": "Coordene a entrega de sacos com administrador, Líderes da tribo e Hakunas",
+          "ADM": "Coordene a entrega de sacos com administrador, Líderes da tribo e Hakunas",
+          "KIT": "No acampamento",
+          "INT": "Ore por segurança na segunda busca",
+          "WOR": "Ore por segurança na segunda busca",
+          "HAK": "Coordene a entrega de sacos com administrador, Líderes da tribo e Hakunas",
+          "TRB": "Coordenar a entrega de sacos com administradores e líderes Trbe",
+          "VOZ": "Ensinar — sua transformação"
+        }
       },
       "es": {
-        "activity": "El Cuarto Oscuro"
+        "activity": "El Cuarto Oscuro",
+        "block": "Segunda revisión y El Cuarto Oscuro",
+        "lead": "Voz (Rob)",
+        "direction": "Gire en artículos ocultos tales medicamentos AS, etc.",
+        "outcome": "Enseñanza — tu transformación",
+        "tasks": {
+          "LOG": "Coordinar la entrega de bolsas con admin, líderes de tribus y hakunas",
+          "ADM": "Coordinar la entrega de bolsas con admin, líderes de tribus y hakunas",
+          "KIT": "En el campamento",
+          "INT": "Reza por seguridad en la segunda búsqueda",
+          "WOR": "Reza por seguridad en la segunda búsqueda",
+          "HAK": "Coordinar la entrega de bolsas con admin, líderes de tribus y hakunas",
+          "TRB": "Coordinar la entrega de bolsas con los líderes de administración y Trbe",
+          "VOZ": "Enseñanza — tu transformación"
+        }
       }
     },
     {
@@ -1052,10 +1502,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Distribuição de rações MRE, pá, água e fogareiro"
+        "activity": "Distribuição de rações MRE, pá, água e fogareiro",
+        "block": "Segunda revista e O Quarto Escuro",
+        "lead": "Logística",
+        "direction": "Diretor de Logística e Diretor Assistente",
+        "outcome": "Distribuir alimentos e fornecer instruções de utilização",
+        "tasks": {
+          "LOG": "Distribua MREs, pás, água e fogões; forneça instruções de uso.",
+          "ADM": "Recolher os pertences e trazer para uma área segura",
+          "KIT": "No acampamento",
+          "INT": "Ore sobre o MRE",
+          "WOR": "Ore sobre o MRE",
+          "HAK": "Aguardar",
+          "TRB": "Ajuda a distribuir o MRE",
+          "VOZ": "Ajuda a manter a ordem"
+        }
       },
       "es": {
-        "activity": "Distribución de raciones MRE, pala, agua y hornillo"
+        "activity": "Distribución de raciones MRE, pala, agua y hornillo",
+        "block": "Segunda revisión y El Cuarto Oscuro",
+        "lead": "Logística",
+        "direction": "Director de Logística y Director Adjunto",
+        "outcome": "Distribuir alimentos y proporcionar instrucciones para su uso",
+        "tasks": {
+          "LOG": "Distribuir MREs, palas, agua y estufas; proporcionar instrucciones de uso.",
+          "ADM": "Recoger las pertenencias y traer a una zona segura",
+          "KIT": "En el campamento",
+          "INT": "Reza por el MRE",
+          "WOR": "Reza por el MRE",
+          "HAK": "Próximamente.",
+          "TRB": "Ayuda a distribuir MRE",
+          "VOZ": "Ayuda a mantener orden"
+        }
       }
     },
     {
@@ -1101,10 +1579,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada até o cemitério"
+        "activity": "Caminhada até o cemitério",
+        "block": "Marcha noturna até o cemitério",
+        "lead": "Eventos e vozes",
+        "direction": "Todo mundo andando em uma linha",
+        "outcome": "Chegar ao local do cemitério",
+        "tasks": {
+          "LOG": "Prepare o Cemitério",
+          "ADM": "No acampamento",
+          "KIT": "No acampamento",
+          "INT": "Rezai por uma caminhada segura durante a noite",
+          "WOR": "Rezai por uma caminhada segura durante a noite",
+          "HAK": "Aguardar",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Mantenham todos a andar em fila até ao cemitério."
+        }
       },
       "es": {
-        "activity": "Caminata hasta el cementerio"
+        "activity": "Caminata hasta el cementerio",
+        "block": "Marcha nocturna hasta el cementerio",
+        "lead": "Eventos y voces",
+        "direction": "Todo el mundo caminando en una línea",
+        "outcome": "Llegar a la ubicación del cementerio",
+        "tasks": {
+          "LOG": "Preparar el Cemiterio",
+          "ADM": "En el campamento",
+          "KIT": "En el campamento",
+          "INT": "Rezar por el senderismo seguro durante la noche",
+          "WOR": "Rezar por el senderismo seguro durante la noche",
+          "HAK": "Próximamente.",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Mantenga a todos caminando en una línea al cementerio."
+        }
       }
     },
     {
@@ -1148,10 +1654,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Aproveite sua oportunidade"
+        "activity": "Aproveite sua oportunidade",
+        "block": "Marcha noturna até o cemitério",
+        "lead": "Mario",
+        "direction": "BE impactado pelos sonhos que estão deixando para trás",
+        "outcome": "Que aproveitem as suas oportunidades.",
+        "tasks": {
+          "LOG": "Acendam as velas",
+          "ADM": "No acampamento",
+          "KIT": "No acampamento",
+          "INT": "Ore sobre o orador",
+          "WOR": "Ore sobre o orador",
+          "HAK": "Aguardar",
+          "TRB": "Estar com os Viajantes",
+          "VOZ": "Reúna Viajantes para o ensino"
+        }
       },
       "es": {
-        "activity": "Aprovecha tu oportunidad"
+        "activity": "Aprovecha tu oportunidad",
+        "block": "Marcha nocturna hasta el cementerio",
+        "lead": "Mario",
+        "direction": "Sed impactados por los sueños que están dejando atrás",
+        "outcome": "Que aprovechen sus oportunidades",
+        "tasks": {
+          "LOG": "Enciende las velas",
+          "ADM": "En el campamento",
+          "KIT": "En el campamento",
+          "INT": "Reza por el altavoz",
+          "WOR": "Reza por el altavoz",
+          "HAK": "Próximamente.",
+          "TRB": "Sea con los Viajeros",
+          "VOZ": "Reúne a los viajeros para la enseñanza"
+        }
       }
     },
     {
@@ -1198,10 +1732,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Início da caminhada"
+        "activity": "Início da caminhada",
+        "block": "Marcha noturna até o cemitério",
+        "lead": "Todos.",
+        "direction": "Diretores de eventos, líderes de tribo, hakunas",
+        "outcome": "Caminhe para o ensino \"aproveite a viagem\"",
+        "tasks": {
+          "LOG": "No acampamento",
+          "ADM": "No acampamento",
+          "KIT": "No acampamento",
+          "INT": "Rezai por uma caminhada segura durante a noite",
+          "WOR": "Rezai por uma caminhada segura durante a noite",
+          "HAK": "Apoie o movimento da tribo e a ordem durante a caminhada.",
+          "TRB": "Mantenha a tribo unida e movendo-se em linha durante a caminhada.",
+          "VOZ": "Dirige os viajantes para a trilha"
+        }
       },
       "es": {
-        "activity": "Inicio de la caminata"
+        "activity": "Inicio de la caminata",
+        "block": "Marcha nocturna hasta el cementerio",
+        "lead": "Todo el mundo",
+        "direction": "Directores de eventos, líderes de tribus, hakunas",
+        "outcome": "Camina al \"disfruta del viaje\" enseñando",
+        "tasks": {
+          "LOG": "En el campamento",
+          "ADM": "En el campamento",
+          "KIT": "En el campamento",
+          "INT": "Rezar por el senderismo seguro durante la noche",
+          "WOR": "Rezar por el senderismo seguro durante la noche",
+          "HAK": "Apoyar el movimiento de la tribu y el orden durante el paseo.",
+          "TRB": "Mantenga la Tribu juntos y moviéndose en línea durante el paseo.",
+          "VOZ": "Dirige a los viajeros en el sendero"
+        }
       }
     },
     {
@@ -1245,10 +1807,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Aproveite a jornada"
+        "activity": "Aproveite a jornada",
+        "block": "Marcha noturna até o cemitério",
+        "lead": "Israel",
+        "direction": "BE impactado Aproveitando a viagem com Jesus",
+        "outcome": "Que compreendam que desfrutar da viagem significa desfrutar de Jesus.",
+        "tasks": {
+          "LOG": "No acampamento",
+          "ADM": "No acampamento",
+          "KIT": "No acampamento",
+          "INT": "Ore sobre o orador",
+          "WOR": "Ore sobre o orador",
+          "HAK": "Aguardar",
+          "TRB": "Estar com os Viajantes",
+          "VOZ": "Reúna Viajantes para o ensino"
+        }
       },
       "es": {
-        "activity": "Disfruta el camino"
+        "activity": "Disfruta el camino",
+        "block": "Marcha nocturna hasta el cementerio",
+        "lead": "Israel",
+        "direction": "Ser impactado por disfrutar del viaje con Jesus",
+        "outcome": "Que comprendan que disfrutar del viaje significa disfrutar de Jesús",
+        "tasks": {
+          "LOG": "En el campamento",
+          "ADM": "En el campamento",
+          "KIT": "En el campamento",
+          "INT": "Reza por el altavoz",
+          "WOR": "Reza por el altavoz",
+          "HAK": "Próximamente.",
+          "TRB": "Sea con los Viajeros",
+          "VOZ": "Reúne a los viajeros para la enseñanza"
+        }
       }
     },
     {
@@ -1295,10 +1885,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Fim da caminhada de 1,6 milha"
+        "activity": "Fim da caminhada de 1,6 milha",
+        "block": "Marcha noturna até o cemitério",
+        "lead": "Todos.",
+        "direction": "Diretor de Eventos e líderes de tribo",
+        "outcome": "Faz com que comecem a decompor-se fisicamente.",
+        "tasks": {
+          "LOG": "No acampamento",
+          "ADM": "No acampamento",
+          "KIT": "No acampamento",
+          "INT": "Rezai por uma caminhada segura durante a noite",
+          "WOR": "Rezai por uma caminhada segura durante a noite",
+          "HAK": "Apoie o movimento da tribo e a ordem durante a caminhada.",
+          "TRB": "Mantenha a tribo unida até ao fim da caminhada.",
+          "VOZ": "Dirige os viajantes para a trilha"
+        }
       },
       "es": {
-        "activity": "Fin de la caminata de 1,6 millas"
+        "activity": "Fin de la caminata de 1,6 millas",
+        "block": "Marcha nocturna hasta el cementerio",
+        "lead": "Todo el mundo",
+        "direction": "Director de Eventos y líderes de tribu",
+        "outcome": "Haz que empiecen a romper físicamente.",
+        "tasks": {
+          "LOG": "En el campamento",
+          "ADM": "En el campamento",
+          "KIT": "En el campamento",
+          "INT": "Rezar por el senderismo seguro durante la noche",
+          "WOR": "Rezar por el senderismo seguro durante la noche",
+          "HAK": "Apoyar el movimiento de la tribu y el orden durante el paseo.",
+          "TRB": "Mantenga la Tribu juntos a través del final de la caminata.",
+          "VOZ": "Dirige a los viajeros en el sendero"
+        }
       }
     },
     {
@@ -1342,10 +1960,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Vou levar você ao deserto"
+        "activity": "Vou levar você ao deserto",
+        "block": "Marcha noturna até o cemitério",
+        "lead": "Sanders",
+        "direction": "Deixe suas distrações para trás; o que importa é focar em Jesus.",
+        "outcome": "Compreender o significado do que está a ser feito aqui.",
+        "tasks": {
+          "LOG": "No acampamento",
+          "ADM": "No acampamento",
+          "KIT": "No acampamento",
+          "INT": "Ore sobre o orador",
+          "WOR": "Ore sobre o orador",
+          "HAK": "Aguardar",
+          "TRB": "Estar com os Viajantes",
+          "VOZ": "Reúna Viajantes para o ensino"
+        }
       },
       "es": {
-        "activity": "Te llevaré al desierto"
+        "activity": "Te llevaré al desierto",
+        "block": "Marcha nocturna hasta el cementerio",
+        "lead": "Sanders",
+        "direction": "Deja atrás tus distracciones; lo que importa se está centrando en Jesús.",
+        "outcome": "Entender el significado de lo que se está haciendo aquí.",
+        "tasks": {
+          "LOG": "En el campamento",
+          "ADM": "En el campamento",
+          "KIT": "En el campamento",
+          "INT": "Reza por el altavoz",
+          "WOR": "Reza por el altavoz",
+          "HAK": "Próximamente.",
+          "TRB": "Sea con los Viajeros",
+          "VOZ": "Reúne a los viajeros para la enseñanza"
+        }
       }
     },
     {
@@ -1390,10 +2036,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "MONTAR O ACAMPAMENTO"
+        "activity": "MONTAR O ACAMPAMENTO",
+        "block": "Primeiro acampamento",
+        "lead": "Eventos e líderes de tribo",
+        "direction": "Montar barracas por tribo",
+        "outcome": "Reúna as barracas",
+        "tasks": {
+          "LOG": "No acampamento",
+          "ADM": "No acampamento",
+          "KIT": "No acampamento",
+          "INT": "Ore sobre a área de acampamento",
+          "WOR": "Ore sobre a área de acampamento",
+          "HAK": "Verifique a área de acampamento para qualquer perigo potencial",
+          "TRB": "Montar as barracas por tribo.",
+          "VOZ": "Dirige os viajantes para a área de acampamento."
+        }
       },
       "es": {
-        "activity": "MONTAR EL CAMPAMENTO"
+        "activity": "MONTAR EL CAMPAMENTO",
+        "block": "Primer campamento",
+        "lead": "Eventos y líderes de tribus",
+        "direction": "Pongan las carpas por tribu",
+        "outcome": "Montar las carpas",
+        "tasks": {
+          "LOG": "En el campamento",
+          "ADM": "En el campamento",
+          "KIT": "En el campamento",
+          "INT": "Reza por la zona de camping",
+          "WOR": "Reza por la zona de camping",
+          "HAK": "Compruebe la zona de camping para cualquier peligro potencial",
+          "TRB": "Montar las tiendas por tribu.",
+          "VOZ": "Dirige a los viajeros a la zona de camping."
+        }
       }
     },
     {
@@ -1437,10 +2111,38 @@
         "flag": "Runs until 07:00, but the Travelers are woken at 06:30 on Day 2. Overlaps by 30 minutes."
       },
       "pt-BR": {
-        "activity": "SILÊNCIO GERAL"
+        "activity": "SILÊNCIO GERAL",
+        "block": "Primeiro acampamento",
+        "lead": "Vozes",
+        "outcome": "Deixe os viajantes descansarem.",
+        "flag": "Vai até às 07:00, mas os viajantes são acordados às 06:30 no Dia 2. Há 30 minutos de sobreposição.",
+        "tasks": {
+          "LOG": "No acampamento",
+          "ADM": "No acampamento",
+          "KIT": "No acampamento",
+          "INT": "Reza para descansar antes de os acordarmos, e vai para o acampamento.",
+          "WOR": "Reza para descansar antes de os acordarmos.",
+          "HAK": "Dividido: — Observe os Viajantes — Volte para o acampamento",
+          "TRB": "Deixe os viajantes para o dia",
+          "VOZ": "Mantenha o silêncio geral para que os Viajantes possam descansar e voltar para o acampamento."
+        }
       },
       "es": {
-        "activity": "SILENCIO GENERAL"
+        "activity": "SILENCIO GENERAL",
+        "block": "Primer campamento",
+        "lead": "Voces",
+        "outcome": "Permitir que los viajeros descansen",
+        "flag": "Se extiende hasta las 07:00, pero los viajeros se despiertan a las 06:30 el Día 2. Hay 30 minutos de superposición.",
+        "tasks": {
+          "LOG": "En el campamento",
+          "ADM": "En el campamento",
+          "KIT": "En el campamento",
+          "INT": "Reza por un descanso antes de despertarlos, diríjase al campamento.",
+          "WOR": "Reza por un descanso antes de despertarlos",
+          "HAK": "Split: — Mira a los viajeros — Vuelve al campamento",
+          "TRB": "Deja a los viajeros para el día",
+          "VOZ": "Mantener el silencio general para que los viajeros puedan descansar y regresar al campamento."
+        }
       }
     },
     {
@@ -1484,10 +2186,40 @@
         "flag": "Numbered 26 in the source, same as the next cue. Runs 45 minutes before the Travelers are woken, and overlaps Day 1's General Silence — Servers only."
       },
       "pt-BR": {
-        "activity": "Oração da manhã"
+        "activity": "Oração da manhã",
+        "block": "Oração da manhã e O Pão Nosso de Cada Dia",
+        "lead": "Pastor Toninho",
+        "direction": "Encoraje e ore pela equipe",
+        "outcome": "Levantai os seus espiristas e ensinai que o nosso alimento vem de Deus.",
+        "flag": "Tem o número 26 no original, assim como a próxima atividade. Ocorre 45 minutos antes de acordar os viajantes e coincide com o Silêncio Geral do Dia 1. Apenas servidores.",
+        "tasks": {
+          "LOG": "Assistir à oração matinal",
+          "ADM": "Assistir à oração matinal",
+          "KIT": "Assistir à oração matinal",
+          "INT": "Assistir à oração matinal",
+          "WOR": "Assistir à oração matinal",
+          "HAK": "Assistir à oração matinal",
+          "TRB": "Assistir à oração matinal",
+          "VOZ": "Assistir à oração matinal"
+        }
       },
       "es": {
-        "activity": "Oración de la mañana"
+        "activity": "Oración de la mañana",
+        "block": "Oración de la mañana y El Pan Nuestro de Cada Día",
+        "lead": "Pastor Toninho",
+        "direction": "Alentar y orar por el equipo",
+        "outcome": "Levanten sus inspiradores y enseñen que nuestro desnudo viene de Dios",
+        "flag": "Lleva el número 26 en el original, al igual que la actividad siguiente. Se realiza 45 minutos antes de despertar a los viajeros y coincide con el Silencio General del Día 1. Solo para servidores.",
+        "tasks": {
+          "LOG": "Asistir a la oración de la mañana",
+          "ADM": "Asistir a la oración de la mañana",
+          "KIT": "Asistir a la oración de la mañana",
+          "INT": "Asistir a la oración de la mañana",
+          "WOR": "Asistir a la oración de la mañana",
+          "HAK": "Asistir a la oración de la mañana",
+          "TRB": "Asistir a la oración de la mañana",
+          "VOZ": "Asistir a la oración de la mañana"
+        }
       }
     },
     {
@@ -1531,10 +2263,40 @@
         "flag": "Also numbered 26 in the source — duplicate of the previous cue."
       },
       "pt-BR": {
-        "activity": "Acordar ao som da trombeta e ir ao local do Pão Nosso de Cada Dia"
+        "activity": "Acordar ao som da trombeta e ir ao local do Pão Nosso de Cada Dia",
+        "block": "Oração da manhã e O Pão Nosso de Cada Dia",
+        "lead": "Vozes e líderes das tribos",
+        "direction": "Ensinar a vigilância",
+        "outcome": "Todo o acampamento deve estar limpo.",
+        "flag": "Também aparece como número 26 no original, repetindo o número da atividade anterior.",
+        "tasks": {
+          "LOG": "Ajuda vozes a acordar os viajantes",
+          "ADM": "Prepare o pão para a equipe de intercessão",
+          "KIT": "Ajude ADM com a preparação. Certifique-se de ter cestas prontas (limpa)",
+          "INT": "Ore sobre o pão",
+          "WOR": "Ore sobre o pão",
+          "HAK": "Prepare-se para ir para o",
+          "TRB": "Acorde para o trompete / vá para o Nosso local de pão diário",
+          "VOZ": "Acorde para o trompete / vá para o Nosso local de pão diário"
+        }
       },
       "es": {
-        "activity": "Despertar al sonido de la trompeta e ir al lugar del Pan Nuestro de Cada Día"
+        "activity": "Despertar al sonido de la trompeta e ir al lugar del Pan Nuestro de Cada Día",
+        "block": "Oración de la mañana y El Pan Nuestro de Cada Día",
+        "lead": "Voces y líderes de tribus",
+        "direction": "Teach alertness",
+        "outcome": "Todo el camping debe estar limpio",
+        "flag": "También aparece con el número 26 en el original y repite el número de la actividad anterior.",
+        "tasks": {
+          "LOG": "Ayuda a las voces para despertar a los viajeros",
+          "ADM": "Prepare el pan para el equipo de intercesión",
+          "KIT": "Ayuda ADM con la preparación. Asegúrese de tener cestas listas (limpiadas)",
+          "INT": "Rezad por el pan",
+          "WOR": "Rezad por el pan",
+          "HAK": "Prepárate para ir a la",
+          "TRB": "Despierta a la trompeta / ve a la ubicación de nuestro pan diario",
+          "VOZ": "Despierta a la trompeta / ve a la ubicación de nuestro pan diario"
+        }
       }
     },
     {
@@ -1578,10 +2340,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Deixar as mochilas e levar uma com comida"
+        "activity": "Deixar as mochilas e levar uma com comida",
+        "block": "Oração da manhã e O Pão Nosso de Cada Dia",
+        "lead": "Logística",
+        "direction": "Leve as mochilas para o acampamento, cobri-los com uma lona, e separá-los pela família",
+        "outcome": "Aprenda a trabalhar em equipes e compartilhe a carga.",
+        "tasks": {
+          "LOG": "Afasta-te.",
+          "ADM": "Traga as cestas e prepare-se para passar pão ao redor",
+          "KIT": "Vá para a área e junte-se ao pão de cada dia",
+          "INT": "Ore sobre os viajantes e o dia que vem",
+          "WOR": "Ore sobre os viajantes e o dia que vem",
+          "HAK": "Fiquem alertas para quem precisar de ajuda.",
+          "TRB": "Fique longe do local do acampamento, não se aproxime dos viajantes até que eles estejam fora das barracas",
+          "VOZ": "Acorde para o chifre / vá para o nosso local de pão diário"
+        }
       },
       "es": {
-        "activity": "Dejar las mochilas y llevar una con comida"
+        "activity": "Dejar las mochilas y llevar una con comida",
+        "block": "Oración de la mañana y El Pan Nuestro de Cada Día",
+        "lead": "Logística",
+        "direction": "Llevar las mochilas al camping, cubrirlas con una lona, y separarlas por familia",
+        "outcome": "Aprende a trabajar en equipos y compartir la carga.",
+        "tasks": {
+          "LOG": "¡Atrás!",
+          "ADM": "Trae las cestas y prepárate para pasar el pan alrededor",
+          "KIT": "Diríjase a la zona y únase al pan diario",
+          "INT": "Rezad por los viajeros y el día por delante",
+          "WOR": "Rezad por los viajeros y el día por delante",
+          "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
+          "TRB": "Mantente alejado del sitio del campamento, no te acerques a los viajeros hasta que estén fuera de las tiendas",
+          "VOZ": "Despierta al cuerno / ve a la ubicación de nuestro pan diario"
+        }
       }
     },
     {
@@ -1625,10 +2415,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "O Pão Nosso de Cada Dia"
+        "activity": "O Pão Nosso de Cada Dia",
+        "block": "Oração da manhã e O Pão Nosso de Cada Dia",
+        "lead": "Pastor Elias",
+        "direction": "Logística para fornecer uma cesta com pão / Equipe de Adoração",
+        "outcome": "Aprenda a ser grato pelo nosso pão de cada dia",
+        "tasks": {
+          "LOG": "Junte-se aos viajantes para o pão diário",
+          "ADM": "Providenciar a cesta de pão para O Pão Nosso de Cada Dia com apoio da equipe Secreto.",
+          "KIT": "Forneça a cesta com pão para o nosso pão diário.",
+          "INT": "Ore sobre o orador",
+          "WOR": "Cante: Pai Nosso",
+          "HAK": "Junte-se aos viajantes para o pão diário",
+          "TRB": "Junte-se aos viajantes para o pão diário",
+          "VOZ": "Reúna Viajantes para o ensino"
+        }
       },
       "es": {
-        "activity": "El Pan Nuestro de Cada Día"
+        "activity": "El Pan Nuestro de Cada Día",
+        "block": "Oración de la mañana y El Pan Nuestro de Cada Día",
+        "lead": "Pastor Elias",
+        "direction": "Logística para proporcionar una cesta con pan / equipo de adoración",
+        "outcome": "Aprende a estar agradecido por nuestro pan diario",
+        "tasks": {
+          "LOG": "Únete a los viajeros para el pan diario",
+          "ADM": "Preparar la cesta de pan para El Pan Nuestro de Cada Día con apoyo del equipo Secreto.",
+          "KIT": "Proporcione la canasta con el pan para nuestro pan diario.",
+          "INT": "Reza por el altavoz",
+          "WOR": "Sing: Nuestro Padre",
+          "HAK": "Únete a los viajeros para el pan diario",
+          "TRB": "Únete a los viajeros para el pan diario",
+          "VOZ": "Reúne a los viajeros para la enseñanza"
+        }
       }
     },
     {
@@ -1674,10 +2492,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada até a área dos jogos"
+        "activity": "Caminhada até a área dos jogos",
+        "block": "Jogos da manhã",
+        "lead": "Vozes",
+        "direction": "Diretor de Eventos",
+        "outcome": "Caminhe até a área de jogos",
+        "tasks": {
+          "LOG": "Reúna os Viajantes de volta para movê-lo para o próximo acampamento.",
+          "ADM": "Levar as cestas de volta à equipe Secreto",
+          "KIT": "Levar as cestas de volta à equipe Secreto",
+          "INT": "Ore sobre a segurança durante os jogos",
+          "WOR": "Ore sobre a segurança durante os jogos",
+          "HAK": "Fiquem alertas para quem precisar de ajuda.",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Dirigir os viajantes para a área de jogos / regras"
+        }
       },
       "es": {
-        "activity": "Caminata hasta la zona de juegos"
+        "activity": "Caminata hasta la zona de juegos",
+        "block": "Juegos de la mañana",
+        "lead": "Voces",
+        "direction": "Director de Eventos",
+        "outcome": "Camina por la Zona de Juegos",
+        "tasks": {
+          "LOG": "Reunir Viajeros Retrocede para moverlo al siguiente campamento.",
+          "ADM": "Llevar las cestas de vuelta al equipo Secreto",
+          "KIT": "Llevar las cestas de vuelta al equipo Secreto",
+          "INT": "Rezar sobre la seguridad durante los juegos",
+          "WOR": "Rezar sobre la seguridad durante los juegos",
+          "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Dirige a los viajeros a la zona de juegos/reglas"
+        }
       }
     },
     {
@@ -1723,10 +2569,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Jogos da manhã"
+        "activity": "Jogos da manhã",
+        "block": "Jogos da manhã",
+        "lead": "Diretor de Eventos",
+        "direction": "Logística para fornecer o equipemento necessário",
+        "outcome": "Deixa-os energizados e prontos para partir.",
+        "tasks": {
+          "LOG": "Ajuda configurar qualquer coisa que os jogos podem exigir, certifique-se de que o chifre está disponível e com bateria",
+          "ADM": "No acampamento",
+          "KIT": "No acampamento",
+          "INT": "Ore sobre a segurança durante os jogos",
+          "WOR": "Ore sobre a segurança durante os jogos",
+          "HAK": "Fiquem alertas para quem precisar de ajuda.",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Dirigir os viajantes para a área de jogos / regras"
+        }
       },
       "es": {
-        "activity": "Juegos de la mañana"
+        "activity": "Juegos de la mañana",
+        "block": "Juegos de la mañana",
+        "lead": "Director de Eventos",
+        "direction": "Logística para proporcionar el equipo necesario",
+        "outcome": "Que sean energizados y listos para ir",
+        "tasks": {
+          "LOG": "Ayuda a configurar cualquier cosa que los juegos puedan requerir, asegúrese de que el cuerno esté disponible y con batería",
+          "ADM": "En el campamento",
+          "KIT": "En el campamento",
+          "INT": "Rezar sobre la seguridad durante los juegos",
+          "WOR": "Rezar sobre la seguridad durante los juegos",
+          "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Dirige a los viajeros a la zona de juegos/reglas"
+        }
       }
     },
     {
@@ -1772,10 +2646,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada do acampamento até a travessia do lago por corda"
+        "activity": "Caminhada do acampamento até a travessia do lago por corda",
+        "block": "Travessia do lago e Pureza Radical",
+        "lead": "Logística para coordenar com Eventos sobre onde as mochilas vão ficar",
+        "direction": "Logística para orientar todos e dirigir a saída da água.",
+        "outcome": "Sentir que eles podem fazê-lo",
+        "tasks": {
+          "LOG": "Vai verificar a travessia do rio.",
+          "ADM": "No acampamento",
+          "KIT": "Prepare o almoço",
+          "INT": "Ore sobre o caminho que leva ao lago eo lago cruzando",
+          "WOR": "Ore sobre o caminho que leva ao lago eo lago cruzando",
+          "HAK": "Fiquem alertas para quem precisar de ajuda.",
+          "TRB": "Junte-se aos viajantes , ajudar a orientá-los para o lago cruzando",
+          "VOZ": "Dirige os viajantes para o caminho para o cruzamento do lago"
+        }
       },
       "es": {
-        "activity": "Caminata desde el campamento hasta el cruce del lago con cuerda"
+        "activity": "Caminata desde el campamento hasta el cruce del lago con cuerda",
+        "block": "Cruce del lago y Pureza Radical",
+        "lead": "Logística para coordinar con Eventos en donde se quedarán las mochilas",
+        "direction": "Logística para guiar a todos y dirigir la salida del agua.",
+        "outcome": "Sienten que pueden hacerlo",
+        "tasks": {
+          "LOG": "Ve a comprobar el cruce del río.",
+          "ADM": "En el campamento",
+          "KIT": "Preparar el almuerzo",
+          "INT": "Reza por el camino que conduce al lago y el cruce del lago",
+          "WOR": "Reza por el camino que conduce al lago y el cruce del lago",
+          "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
+          "TRB": "Únete a los viajeros , ayuda a dirigirlos al cruce del lago",
+          "VOZ": "Dirigir a los viajeros al camino hacia el cruce del lago"
+        }
       }
     },
     {
@@ -1819,10 +2721,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Enviar os pastores e Hakunas à frente na travessia"
+        "activity": "Enviar os pastores e Hakunas à frente na travessia",
+        "block": "Travessia do lago e Pureza Radical",
+        "lead": "Intercessão",
+        "direction": "Vá em frente preparando o caminho para os viajantes",
+        "outcome": "Prepara-os para atravessar o lago.",
+        "tasks": {
+          "LOG": "Vai verificar a travessia do rio.",
+          "ADM": "No acampamento",
+          "KIT": "Prepare o almoço",
+          "INT": "Ore sobre o caminho que leva ao lago eo lago cruzando",
+          "WOR": "Ore sobre o caminho que leva ao lago eo lago cruzando",
+          "HAK": "Prepare-se para ajudar os viajantes com a travessia",
+          "TRB": "Junte-se aos viajantes , ajudar a orientá-los para o lago cruzando",
+          "VOZ": "Dirige os viajantes para o caminho para o cruzamento do lago"
+        }
       },
       "es": {
-        "activity": "Enviar a los pastores y Hakunas por delante en el cruce"
+        "activity": "Enviar a los pastores y Hakunas por delante en el cruce",
+        "block": "Cruce del lago y Pureza Radical",
+        "lead": "Intercesión",
+        "direction": "Go Ahead preparando el camino para los viajeros",
+        "outcome": "Prepárense para cruzar el lago",
+        "tasks": {
+          "LOG": "Ve a comprobar el cruce del río.",
+          "ADM": "En el campamento",
+          "KIT": "Preparar el almuerzo",
+          "INT": "Reza por el camino que conduce al lago y el cruce del lago",
+          "WOR": "Reza por el camino que conduce al lago y el cruce del lago",
+          "HAK": "Prepárate para ayudar a los viajeros con el cruce",
+          "TRB": "Únete a los viajeros , ayuda a dirigirlos al cruce del lago",
+          "VOZ": "Dirigir a los viajeros al camino hacia el cruce del lago"
+        }
       }
     },
     {
@@ -1866,10 +2796,40 @@
         "flag": "Station 2 does not appear anywhere in the rundown — it jumps from Station 1 to Station 3."
       },
       "pt-BR": {
-        "activity": "Estação 1: Pureza Radical (duas famílias por vez)"
+        "activity": "Estação 1: Pureza Radical (duas famílias por vez)",
+        "block": "Travessia do lago e Pureza Radical",
+        "lead": "Mario",
+        "direction": "Após o cruzamento de água enquanto eles estão molhados",
+        "outcome": "Para eles se limparem internamente.",
+        "flag": "A estação 2 não aparece no cronograma original, que passa da estação 1 diretamente para a estação 3.",
+        "tasks": {
+          "LOG": "Preparem a corda para o cruzamento.",
+          "ADM": "No acampamento",
+          "KIT": "Prepare o almoço",
+          "INT": "Ore sobre o orador",
+          "WOR": "Ore sobre o orador",
+          "HAK": "Supervisionar a travessia",
+          "TRB": "Viajantes diretos para o cruzamento do lago",
+          "VOZ": "Viajantes diretos para o cruzamento do lago"
+        }
       },
       "es": {
-        "activity": "Estación 1: Pureza Radical (dos familias a la vez)"
+        "activity": "Estación 1: Pureza Radical (dos familias a la vez)",
+        "block": "Cruce del lago y Pureza Radical",
+        "lead": "Mario",
+        "direction": "Después del cruce de agua mientras están mojados",
+        "outcome": "Para que se limpien internamente",
+        "flag": "La estación 2 no figura en el cronograma original, que pasa directamente de la estación 1 a la estación 3.",
+        "tasks": {
+          "LOG": "Tener la cuerda lista para el cruce",
+          "ADM": "En el campamento",
+          "KIT": "Preparar el almuerzo",
+          "INT": "Reza por el altavoz",
+          "WOR": "Reza por el altavoz",
+          "HAK": "Supervisar el cruce",
+          "TRB": "Viajeros directos al cruce del lago",
+          "VOZ": "Viajeros directos al cruce del lago"
+        }
       }
     },
     {
@@ -1913,10 +2873,40 @@
         "flag": "Numbered 33 in the source, same as the next cue."
       },
       "pt-BR": {
-        "activity": "Travessia para o outro lado do lago"
+        "activity": "Travessia para o outro lado do lago",
+        "block": "Travessia do lago e Pureza Radical",
+        "lead": "Líderes de tribo / Hakunas",
+        "direction": "Dirige-os para o cruzamento",
+        "outcome": "Preparai-vos para que sejam limpos",
+        "flag": "Tem o número 33 no original, assim como a próxima atividade.",
+        "tasks": {
+          "LOG": "Transfira sacos de viagem para o segundo local de acampamento",
+          "ADM": "No acampamento",
+          "KIT": "Prepare o almoço",
+          "INT": "Reze para cruzar e ajudar a guiar os viajantes com segurança",
+          "WOR": "Cantar: À esquerda no rio",
+          "HAK": "Apoiar a travessia",
+          "TRB": "Ajuda Viajantes diretos no cruzamento",
+          "VOZ": "Ajuda Viajantes diretos no cruzamento"
+        }
       },
       "es": {
-        "activity": "Cruce al otro lado del lago"
+        "activity": "Cruce al otro lado del lago",
+        "block": "Cruce del lago y Pureza Radical",
+        "lead": "Líderes de tribu / Hakunas",
+        "direction": "Diríjalos al cruce",
+        "outcome": "Prepárense para que sean limpiados.",
+        "flag": "Lleva el número 33 en el original, al igual que la actividad siguiente.",
+        "tasks": {
+          "LOG": "Trasladar bolsas de viajeros al segundo sitio del campamento",
+          "ADM": "En el campamento",
+          "KIT": "Preparar el almuerzo",
+          "INT": "Rezar para cruzar seguro y ayudar a guiar a los viajeros",
+          "WOR": "Cante: Izquierda en el río",
+          "HAK": "Apoyar el cruce",
+          "TRB": "Ayuda Viajeros directos en el cruce",
+          "VOZ": "Ayuda Viajeros directos en el cruce"
+        }
       }
     },
     {
@@ -1961,10 +2951,40 @@
         "flag": "Also numbered 33 in the source — duplicate of the previous cue."
       },
       "pt-BR": {
-        "activity": "Caminhada até o próximo ensinamento"
+        "activity": "Caminhada até o próximo ensinamento",
+        "block": "Caminhada do meio-dia e Escolha seu Caminho",
+        "lead": "Vozes",
+        "direction": "Todos.",
+        "outcome": "Todas as tribos juntas",
+        "flag": "Também aparece como número 33 no original, repetindo o número da atividade anterior.",
+        "tasks": {
+          "LOG": "Reúna todos os himg usados no cruzamento",
+          "ADM": "No acampamento",
+          "KIT": "Obter almoço para os servidores prontos para serem servidos",
+          "INT": "Ore sobre o caminho para o próximo ensinamento",
+          "WOR": "Ore sobre o caminho para o próximo ensinamento",
+          "HAK": "Fiquem alertas para quem precisar de ajuda.",
+          "TRB": "Junte-se aos viajantes , ajudar a orientá-los para o próximo ensino",
+          "VOZ": "Guiar os viajantes para o próximo ensino"
+        }
       },
       "es": {
-        "activity": "Caminata hasta la siguiente enseñanza"
+        "activity": "Caminata hasta la siguiente enseñanza",
+        "block": "Caminata del mediodía y Elige tu Camino",
+        "lead": "Voces",
+        "direction": "Todo el mundo",
+        "outcome": "Todas las tribus juntas",
+        "flag": "También aparece con el número 33 en el original y repite el número de la actividad anterior.",
+        "tasks": {
+          "LOG": "Reunir todas las imágenes utilizadas en el cruce",
+          "ADM": "En el campamento",
+          "KIT": "Obtener el almuerzo para los servidores listos para ser servidos",
+          "INT": "Rezad por el camino hacia la siguiente enseñanza",
+          "WOR": "Rezad por el camino hacia la siguiente enseñanza",
+          "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
+          "TRB": "Únete a los viajeros , ayuda a dirigirlos a la siguiente enseñanza",
+          "VOZ": "Guía a los viajeros a la siguiente enseñanza"
+        }
       }
     },
     {
@@ -2008,10 +3028,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Escolha seu caminho (duas famílias por vez)"
+        "activity": "Escolha seu caminho (duas famílias por vez)",
+        "block": "Caminhada do meio-dia e Escolha seu Caminho",
+        "lead": "Israel",
+        "direction": "Compreender que a vida é feita de escolhas",
+        "outcome": "Aprenda que Deus é o caminho, a verdade e a vida.",
+        "tasks": {
+          "LOG": "Embrulhe a área anterior e vá para a casa abandonada",
+          "ADM": "No acampamento",
+          "KIT": "Trazer o Almoço aos servidores",
+          "INT": "Ore sobre o orador",
+          "WOR": "Ore sobre o orador",
+          "HAK": "Verificar os Servidores se alguma assistência é necessária",
+          "TRB": "Tenha um rápido almoço e comunicação aberta com os viajantes",
+          "VOZ": "Ensinar — escolha seu caminho"
+        }
       },
       "es": {
-        "activity": "Elige tu camino (dos familias a la vez)"
+        "activity": "Elige tu camino (dos familias a la vez)",
+        "block": "Caminata del mediodía y Elige tu Camino",
+        "lead": "Israel",
+        "direction": "Comprender que la vida está hecha de opciones",
+        "outcome": "Aprende que Dios es el camino, la verdad y la vida.",
+        "tasks": {
+          "LOG": "Envuelve el área anterior y dirígete a la casa abandonada",
+          "ADM": "En el campamento",
+          "KIT": "Traiga almuerzo a los servidores",
+          "INT": "Reza por el altavoz",
+          "WOR": "Reza por el altavoz",
+          "HAK": "Comprobar Servidores si se necesita alguna ayuda",
+          "TRB": "Comida rápida y comunicación abierta con los viajeros",
+          "VOZ": "Enseñanza — elija su camino"
+        }
       }
     },
     {
@@ -2056,10 +3104,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "ALMOÇO"
+        "activity": "ALMOÇO",
+        "block": "Caminhada do meio-dia e Escolha seu Caminho",
+        "lead": "Vozes",
+        "direction": "Orientar todos a parar e almoçar por tribo.",
+        "outcome": "Todos almoçam por tribo",
+        "tasks": {
+          "LOG": "Vai para a casa abandonada.",
+          "ADM": "Almoça.",
+          "KIT": "Servir almoço para os servidores",
+          "INT": "Almoça.",
+          "WOR": "Almoça.",
+          "HAK": "Almoça.",
+          "TRB": "Almoça.",
+          "VOZ": "Guiar a todos para parar e almoçar organizado pela Família."
+        }
       },
       "es": {
-        "activity": "ALMUERZO"
+        "activity": "ALMUERZO",
+        "block": "Caminata del mediodía y Elige tu Camino",
+        "lead": "Voces",
+        "direction": "Indicar a todos que se detengan y almuercen por tribu.",
+        "outcome": "Todos almuerzan por tribu",
+        "tasks": {
+          "LOG": "Vaya a la casa abandonada",
+          "ADM": "Almuerzo.",
+          "KIT": "Almuerzo de Servidores",
+          "INT": "Almuerzo.",
+          "WOR": "Almuerzo.",
+          "HAK": "Almuerzo.",
+          "TRB": "Almuerzo.",
+          "VOZ": "Guía a todos parar y almorzar organizado por la Familia."
+        }
       }
     },
     {
@@ -2104,10 +3180,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "CAMINHADA"
+        "activity": "CAMINHADA",
+        "block": "Caminhada do meio-dia e Escolha seu Caminho",
+        "lead": "Vozes",
+        "direction": "Todos.",
+        "outcome": "Todas as tribos juntas",
+        "tasks": {
+          "LOG": "Preparem a casa abandonada.",
+          "ADM": "Prepare-se para pegar as galinhas e jatorades para os jogos de fome",
+          "KIT": "No acampamento para preparar o jantar para os servidores",
+          "INT": "Ore sobre o caminho que conduz à casa e sobre a casa abandonada",
+          "WOR": "Ore sobre o caminho que conduz à casa e sobre a casa abandonada",
+          "HAK": "Verifique o caminho para a casa abandonada para riscos de segurança",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Guiar todos para a casa abandonada"
+        }
       },
       "es": {
-        "activity": "CAMINATA"
+        "activity": "CAMINATA",
+        "block": "Caminata del mediodía y Elige tu Camino",
+        "lead": "Voces",
+        "direction": "Todo el mundo",
+        "outcome": "Todas las tribus juntas",
+        "tasks": {
+          "LOG": "Preparar la casa abandonada",
+          "ADM": "Prepárate para recoger los pollos y las gaviotas para los juegos de hambre",
+          "KIT": "En el campamento para preparar la cena para los servidores",
+          "INT": "Rezad por el camino que conduce a la casa y sobre la casa abandonada",
+          "WOR": "Rezad por el camino que conduce a la casa y sobre la casa abandonada",
+          "HAK": "Compruebe el camino a la casa abandonada para los peligros de seguridad",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Guía a todos la casa abandonada"
+        }
       }
     },
     {
@@ -2151,10 +3255,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "A Casa Abandonada"
+        "activity": "A Casa Abandonada",
+        "block": "A Casa Abandonada e Naamã",
+        "lead": "Pastor Napoleão",
+        "direction": "Logística para vir da direção oposta para configurar a casa abandonada",
+        "outcome": "Lembrar as responsabilidades em casa",
+        "tasks": {
+          "LOG": "Certifique-se que a casa está pronta, traga a caixa de som com a gravação",
+          "ADM": "Prepare-se para pegar as galinhas e jatorades para os jogos de fome",
+          "KIT": "No acampamento para preparar o jantar para os servidores",
+          "INT": "Ore sobre o orador",
+          "WOR": "Ore sobre o orador",
+          "HAK": "Fique alerta e verifique se alguém precisa de ajuda.",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Reúna Viajantes para o ensino"
+        }
       },
       "es": {
-        "activity": "La Casa Abandonada"
+        "activity": "La Casa Abandonada",
+        "block": "La Casa Abandonada y Naamán",
+        "lead": "Pastor Napoleão",
+        "direction": "Logística Venir de la dirección opuesta Para establecer la casa abandonada",
+        "outcome": "Recordar las responsabilidades en casa",
+        "tasks": {
+          "LOG": "Asegúrate de que la casa esté lista, trae la caja de sonido con la grabación",
+          "ADM": "Prepárate para recoger los pollos y las gaviotas para los juegos de hambre",
+          "KIT": "En el campamento para preparar la cena para los servidores",
+          "INT": "Reza por el altavoz",
+          "WOR": "Reza por el altavoz",
+          "HAK": "Mantente alerta y mira si alguien necesita ayuda",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Reúne a los viajeros para la enseñanza"
+        }
       }
     },
     {
@@ -2199,10 +3331,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada de 2,5 milhas até a estação 3: Parábola de Naamã"
+        "activity": "Caminhada de 2,5 milhas até a estação 3: Parábola de Naamã",
+        "block": "A Casa Abandonada e Naamã",
+        "lead": "Todos.",
+        "direction": "Uma equipe varre a rota do rio e garante que ninguém seja deixado para trás.",
+        "outcome": "Todas as tribos juntas",
+        "tasks": {
+          "LOG": "Limpar a área na casa abandonada e reunir equipementos, ir para Naaman",
+          "ADM": "Cabeça para pegar as galinhas para os viajantes, não se esqueça jatorades e fios",
+          "KIT": "No acampamento para preparar o jantar para os servidores",
+          "INT": "Rezar sobre o caminho para Namaan e obter o lago pronto para o 7 mergulhos",
+          "WOR": "Rezar sobre o caminho para Namaan e obter o lago pronto para o 7 mergulhos",
+          "HAK": "Verifique ao redor para garantir a segurança de todos e fique alerta",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Guiar todos para o lago"
+        }
       },
       "es": {
-        "activity": "Caminata de 2,5 millas hasta la estación 3: Parábola de Naamán"
+        "activity": "Caminata de 2,5 millas hasta la estación 3: Parábola de Naamán",
+        "block": "La Casa Abandonada y Naamán",
+        "lead": "Todo el mundo",
+        "direction": "Un equipo barre la ruta del río y asegura que nadie se quede atrás.",
+        "outcome": "Todas las tribus juntas",
+        "tasks": {
+          "LOG": "Despejar el área en la casa abandonada y recoger el equipo, dirigirse a Naaman",
+          "ADM": "Cabeza para recoger los pollos para los viajeros, no te olvides de los cocodrilos e hilos",
+          "KIT": "En el campamento para preparar la cena para los servidores",
+          "INT": "Reza por el camino a Namaan y prepara el lago para los 7 dips",
+          "WOR": "Reza por el camino a Namaan y prepara el lago para los 7 dips",
+          "HAK": "Revise alrededor para garantizar la seguridad de todos y mantenerse alerta",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Guía a todo el mundo al lago"
+        }
       }
     },
     {
@@ -2247,10 +3407,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Estação 3: PARÁBOLA DE NAAMÃ"
+        "activity": "Estação 3: PARÁBOLA DE NAAMÃ",
+        "block": "A Casa Abandonada e Naamã",
+        "lead": "Pastor Raph",
+        "direction": "Todos juntos para este ensino.",
+        "outcome": "Limpe todos de todas as pestelências",
+        "tasks": {
+          "LOG": "Junte-se aos viajantes",
+          "ADM": "Junte-se aos viajantes",
+          "KIT": "No acampamento para preparar o jantar para os servidores",
+          "INT": "Ore sobre o orador",
+          "WOR": "Cante: Pai Nosso",
+          "HAK": "Fique alerta certifique-se de que nenhum viajante está tendo problemas na água",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Reúna Viajantes para o ensino"
+        }
       },
       "es": {
-        "activity": "Estación 3: PARÁBOLA DE NAAMÁN"
+        "activity": "Estación 3: PARÁBOLA DE NAAMÁN",
+        "block": "La Casa Abandonada y Naamán",
+        "lead": "Pastor Raph",
+        "direction": "Todos juntos por esta enseñanza.",
+        "outcome": "Limpia a todo el mundo de todas las pestelencias",
+        "tasks": {
+          "LOG": "Únete a los viajeros",
+          "ADM": "Únete a los viajeros",
+          "KIT": "En el campamento para preparar la cena para los servidores",
+          "INT": "Reza por el altavoz",
+          "WOR": "Sing: Nuestro Padre",
+          "HAK": "Manténgase alerta asegúrese de que ningún viajero está teniendo problemas en el agua",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Reúne a los viajeros para la enseñanza"
+        }
       }
     },
     {
@@ -2294,10 +3482,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada até a área dos Jogos Vorazes"
+        "activity": "Caminhada até a área dos Jogos Vorazes",
+        "block": "Jogos Vorazes",
+        "lead": "Vozes",
+        "direction": "Todas as equipes suportam Logística e ADM; ter os prêmios prontos",
+        "outcome": "Prepare-se para o ensino",
+        "tasks": {
+          "LOG": "Prepare a área para os jogos (Traga o chifre). Traga o microfone e o alto-falante.",
+          "ADM": "Entregar os frangos",
+          "KIT": "No acampamento para preparar o jantar para os servidores",
+          "INT": "Reze para ver a área de jogos",
+          "WOR": "Reze para ver a área de jogos",
+          "HAK": "Fiquem alertas para quem precisar de ajuda.",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Dirigir os viajantes para a área de jogos / regras"
+        }
       },
       "es": {
-        "activity": "Caminata hasta la zona de los Juegos del Hambre"
+        "activity": "Caminata hasta la zona de los Juegos del Hambre",
+        "block": "Juegos del Hambre",
+        "lead": "Voces",
+        "direction": "Todos los equipos apoyan a Logistics y ADM; tienen los premios listos",
+        "outcome": "Prepárate para la enseñanza",
+        "tasks": {
+          "LOG": "Prepare el área para los juegos (Bring the horn). Traiga el Mic y el altavoz.",
+          "ADM": "Entregar los pollos",
+          "KIT": "En el campamento para preparar la cena para los servidores",
+          "INT": "Pray ver la zona de juegos",
+          "WOR": "Pray ver la zona de juegos",
+          "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Dirige a los viajeros a la zona de juegos/reglas"
+        }
       }
     },
     {
@@ -2341,10 +3557,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Chegada ao acampamento 2: Parábola do Caçador e Jogos Vorazes"
+        "activity": "Chegada ao acampamento 2: Parábola do Caçador e Jogos Vorazes",
+        "block": "Jogos Vorazes",
+        "lead": "Mario",
+        "direction": "Logística e ADM prontos com prêmios e cordas Todas as equipes de apoio",
+        "outcome": "Acordai o bom caçador",
+        "tasks": {
+          "LOG": "Junte-se aos viajantes. Traga o microfone e o alto-falante.",
+          "ADM": "Junte-se aos viajantes",
+          "KIT": "No acampamento para preparar o jantar para os servidores",
+          "INT": "Ore sobre o orador",
+          "WOR": "Ore sobre o orador",
+          "HAK": "Fiquem alertas para quem precisar de ajuda.",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Reúna Viajantes para o ensino"
+        }
       },
       "es": {
-        "activity": "Llegada al campamento 2: Parábola del Cazador y Juegos del Hambre"
+        "activity": "Llegada al campamento 2: Parábola del Cazador y Juegos del Hambre",
+        "block": "Juegos del Hambre",
+        "lead": "Mario",
+        "direction": "Logística y ADM listos con premios y cuerdas Todos los equipos que apoyan",
+        "outcome": "Despertar al buen cazador",
+        "tasks": {
+          "LOG": "Únete a los viajeros. Trae el micrófono y el altavoz.",
+          "ADM": "Únete a los viajeros",
+          "KIT": "En el campamento para preparar la cena para los servidores",
+          "INT": "Reza por el altavoz",
+          "WOR": "Reza por el altavoz",
+          "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Reúne a los viajeros para la enseñanza"
+        }
       }
     },
     {
@@ -2388,10 +3632,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "JOGOS VORAZES"
+        "activity": "JOGOS VORAZES",
+        "block": "Jogos Vorazes",
+        "lead": "Vozes",
+        "direction": "Liderado por vozes; ADM PARA SER pronto com frango assado",
+        "outcome": "Mostre aos viajantes que eles têm energia para lutar.",
+        "tasks": {
+          "LOG": "Ajuda as vozes, traz o microfone e o alto-falante.",
+          "ADM": "Entregue prêmios para vozes e defina a área para os fios",
+          "KIT": "No acampamento para preparar o jantar para os servidores",
+          "INT": "Rezar sobre os jogos",
+          "WOR": "Rezar sobre os jogos",
+          "HAK": "Fiquem alertas para quem precisar de ajuda.",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Jogos de fome"
+        }
       },
       "es": {
-        "activity": "JUEGOS DEL HAMBRE"
+        "activity": "JUEGOS DEL HAMBRE",
+        "block": "Juegos del Hambre",
+        "lead": "Voces",
+        "direction": "Dirigido por voces; ADM estar listo con pollo asado",
+        "outcome": "Mostrar a los viajeros que tienen energía para luchar.",
+        "tasks": {
+          "LOG": "Trae el micrófono y el altavoz.",
+          "ADM": "Entrega premios a las voces y establece el área para los hilos",
+          "KIT": "En el campamento para preparar la cena para los servidores",
+          "INT": "Reza sobre los juegos",
+          "WOR": "Reza sobre los juegos",
+          "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Hambre juegos"
+        }
       }
     },
     {
@@ -2436,10 +3708,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "O Fio"
+        "activity": "O Fio",
+        "block": "Jogos Vorazes",
+        "lead": "Israel",
+        "direction": "ADM para estar pronto com os threads; todas as equipes de suporte",
+        "outcome": "Compreenda que pequenos pecados são uma grande armadilha",
+        "tasks": {
+          "LOG": "Comece a trabalhar nas Tochas Tikki para a Ventilação",
+          "ADM": "Entregar os fios para tribo chumbos",
+          "KIT": "No acampamento para preparar o jantar para os servidores",
+          "INT": "Ore sobre o orador",
+          "WOR": "Ore sobre o orador",
+          "HAK": "Fiquem alertas para quem precisar de ajuda.",
+          "TRB": "Dar um tópico a cada viajante",
+          "VOZ": "Reúna Viajantes para o ensino"
+        }
       },
       "es": {
-        "activity": "El Hilo"
+        "activity": "El Hilo",
+        "block": "Juegos del Hambre",
+        "lead": "Israel",
+        "direction": "ADM para estar listo con los hilos; todos los equipos que apoyan",
+        "outcome": "Entender que los pecados pequeños son una gran trampa",
+        "tasks": {
+          "LOG": "Empieza a trabajar en los Torches Tikki para la Ventilación",
+          "ADM": "Entrega los hilos a los plomos de la tribu",
+          "KIT": "En el campamento para preparar la cena para los servidores",
+          "INT": "Reza por el altavoz",
+          "WOR": "Reza por el altavoz",
+          "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
+          "TRB": "Dale a cada viajero un hilo",
+          "VOZ": "Reúne a los viajeros para la enseñanza"
+        }
       }
     },
     {
@@ -2483,10 +3783,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "SESSÃO DE VENTILAÇÃO"
+        "activity": "SESSÃO DE VENTILAÇÃO",
+        "block": "Ventilação e acampamento",
+        "lead": "Equipe de Intercessão",
+        "direction": "Cada Pastor responsável pela sua tribo acompanha a sessão de ventilação",
+        "outcome": "Que abram os corações e partilhem os seus testemunhos",
+        "tasks": {
+          "LOG": "Tem radiador de tochas",
+          "ADM": "Voltar para o acampamento",
+          "KIT": "No acampamento para preparar o jantar para os servidores",
+          "INT": "Que abram os corações e partilhem os seus testemunhos",
+          "WOR": "Ore sobre o orador",
+          "HAK": "Fiquem alertas para quem precisar de ajuda.",
+          "TRB": "Acordar os viajantes e trazer para o fogo",
+          "VOZ": "Acordar os viajantes e trazer para o fogo"
+        }
       },
       "es": {
-        "activity": "SESIÓN DE VENTILACIÓN"
+        "activity": "SESIÓN DE VENTILACIÓN",
+        "block": "Ventilación y campamento",
+        "lead": "Equipo de intercesión",
+        "direction": "Cada Pastor responsable de su Tribu acompaña la sesión de ventilación",
+        "outcome": "Que abran sus corazones y compartan sus testimonios",
+        "tasks": {
+          "LOG": "Tener a Torches rady",
+          "ADM": "Vuelve al Campamento.",
+          "KIT": "En el campamento para preparar la cena para los servidores",
+          "INT": "Que abran sus corazones y compartan sus testimonios",
+          "WOR": "Reza por el altavoz",
+          "HAK": "Manténgase alerta para cualquier persona que pueda necesitar asistencia",
+          "TRB": "Desperta a los viajeros y trae al fuego",
+          "VOZ": "Desperta a los viajeros y trae al fuego"
+        }
       }
     },
     {
@@ -2530,10 +3858,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Montar o acampamento"
+        "activity": "Montar o acampamento",
+        "block": "Ventilação e acampamento",
+        "lead": "Cada um responsável por si",
+        "direction": "Acampar por tribo",
+        "outcome": "Prepara-te para dormir.",
+        "tasks": {
+          "LOG": "Volte para o acampamento de servidores",
+          "ADM": "Volte para o acampamento de servidores",
+          "KIT": "Prepare-se para servir Jantar aos Servidores",
+          "INT": "Ore sobre a área de jantar",
+          "WOR": "Volte para o acampamento de servidores",
+          "HAK": "O resto da equipe volta para o acampamento.",
+          "TRB": "Volte para o acampamento de servidores",
+          "VOZ": "Volte para o acampamento de servidores"
+        }
       },
       "es": {
-        "activity": "Montar el campamento"
+        "activity": "Montar el campamento",
+        "block": "Ventilación y campamento",
+        "lead": "Cada persona se encarga de lo suyo",
+        "direction": "Acampar por tribu",
+        "outcome": "Prepárate para dormir",
+        "tasks": {
+          "LOG": "Regrese al campamento de servidores",
+          "ADM": "Regrese al campamento de servidores",
+          "KIT": "Prepárate para servir la cena a los servidores",
+          "INT": "Rezar por la zona de la cena",
+          "WOR": "Regrese al campamento de servidores",
+          "HAK": "El resto del equipo vuelve al campamento.",
+          "TRB": "Regrese al campamento de servidores",
+          "VOZ": "Regrese al campamento de servidores"
+        }
       }
     },
     {
@@ -2578,10 +3934,40 @@
         "flag": "Runs 21:45–23:45 in the source and overlaps cue 47 (Servers, 22:00–23:30) and the start of the Midnight Prayer at 23:30. Kept as parallel tracks — confirm."
       },
       "pt-BR": {
-        "activity": "Jantar e dormir"
+        "activity": "Jantar e dormir",
+        "block": "Ventilação e acampamento",
+        "lead": "Voz",
+        "direction": "Todos juntos.",
+        "outcome": "Todos Silenciosos",
+        "flag": "No original, ocorre das 21:45 às 23:45 e coincide com a atividade 47 (servidores, das 22:00 às 23:30) e com o início da oração da meia-noite às 23:30. Mantidas como atividades paralelas. Confirme.",
+        "tasks": {
+          "LOG": "Volte para o acampamento de servidores",
+          "ADM": "Volte para o acampamento de servidores",
+          "KIT": "Volte para o acampamento de servidores",
+          "INT": "Ore Sobre os Servidores",
+          "WOR": "Volte para o acampamento de servidores",
+          "HAK": "Volte para o acampamento de servidores",
+          "TRB": "Volte para o acampamento de servidores",
+          "VOZ": "Volte para o acampamento de servidores"
+        }
       },
       "es": {
-        "activity": "Cenar y dormir"
+        "activity": "Cenar y dormir",
+        "block": "Ventilación y campamento",
+        "lead": "Voz",
+        "direction": "Todos juntos.",
+        "outcome": "Todo el mundo silencioso",
+        "flag": "En el original, se realiza de 21:45 a 23:45 y coincide con la actividad 47 (servidores, de 22:00 a 23:30) y con el inicio de la oración de medianoche a las 23:30. Se mantienen como actividades paralelas. Confirma.",
+        "tasks": {
+          "LOG": "Regrese al campamento de servidores",
+          "ADM": "Regrese al campamento de servidores",
+          "KIT": "Regrese al campamento de servidores",
+          "INT": "Rezar sobre los Servidores",
+          "WOR": "Regrese al campamento de servidores",
+          "HAK": "Regrese al campamento de servidores",
+          "TRB": "Regrese al campamento de servidores",
+          "VOZ": "Regrese al campamento de servidores"
+        }
       }
     },
     {
@@ -2626,10 +4012,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "DESPERTAR E SERVIÇO GERAL DOS SERVIDORES — ENSINAMENTO: O PESO DO PECADO"
+        "activity": "DESPERTAR E SERVIÇO GERAL DOS SERVIDORES — ENSINAMENTO: O PESO DO PECADO",
+        "block": "Vigília dos servidores e oração da meia-noite",
+        "lead": "Diretores",
+        "direction": "Todos juntos.",
+        "outcome": "Comer e louvar",
+        "tasks": {
+          "LOG": "Jantar e Adoração",
+          "ADM": "Jantar e Adoração",
+          "KIT": "Jantar e Adoração",
+          "INT": "Jantar e Adoração",
+          "WOR": "Louvor (playlist da fogueira)",
+          "HAK": "Jantar e Adoração",
+          "TRB": "Jantar e Adoração",
+          "VOZ": "Jantar e Adoração"
+        }
       },
       "es": {
-        "activity": "DESPERTAR Y SERVICIO GENERAL DE LOS SERVIDORES — ENSEÑANZA: EL PESO DEL PECADO"
+        "activity": "DESPERTAR Y SERVICIO GENERAL DE LOS SERVIDORES — ENSEÑANZA: EL PESO DEL PECADO",
+        "block": "Vigilia de los servidores y oración de medianoche",
+        "lead": "Directores",
+        "direction": "Todos juntos.",
+        "outcome": "Comida y Recaudación",
+        "tasks": {
+          "LOG": "Cena y adoración",
+          "ADM": "Cena y adoración",
+          "KIT": "Cena y adoración",
+          "INT": "Cena y adoración",
+          "WOR": "Alabanza (lista de la fogata)",
+          "HAK": "Cena y adoración",
+          "TRB": "Cena y adoración",
+          "VOZ": "Cena y adoración"
+        }
       }
     },
     {
@@ -2674,10 +4088,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "ORAÇÃO DA MEIA-NOITE NA FOGUEIRA"
+        "activity": "ORAÇÃO DA MEIA-NOITE NA FOGUEIRA",
+        "block": "Vigília dos servidores e oração da meia-noite",
+        "lead": "Pastor Elias",
+        "direction": "Pela Frente",
+        "outcome": "Ensino de Oração Meia-Noite",
+        "tasks": {
+          "LOG": "Traga o equipemento de teclado e música pelo fogo",
+          "ADM": "Estar no fogo",
+          "KIT": "Estar no fogo",
+          "INT": "Estar no fogo",
+          "WOR": "Preparar o teclado e o microfone do Louvor (playlist da fogueira).",
+          "HAK": "Estar no fogo",
+          "TRB": "Estar no fogo",
+          "VOZ": "Reúna Viajantes para o ensino"
+        }
       },
       "es": {
-        "activity": "ORACIÓN DE MEDIANOCHE EN LA FOGATA"
+        "activity": "ORACIÓN DE MEDIANOCHE EN LA FOGATA",
+        "block": "Vigilia de los servidores y oración de medianoche",
+        "lead": "Pastor Elias",
+        "direction": "Por el Fore",
+        "outcome": "Enseñanza de oración de medianoche",
+        "tasks": {
+          "LOG": "Traiga el teclado y el equipo de música por el fuego",
+          "ADM": "Sea en el Fuego",
+          "KIT": "Sea en el Fuego",
+          "INT": "Sea en el Fuego",
+          "WOR": "Preparar el teclado y el micrófono de Alabanza (lista de la fogata).",
+          "HAK": "Sea en el Fuego",
+          "TRB": "Sea en el Fuego",
+          "VOZ": "Reúne a los viajeros para la enseñanza"
+        }
       }
     },
     {
@@ -2722,10 +4164,40 @@
         "flag": "Legendaries sleep until 06:30, but the Day 3 Alignment Meeting starts at 06:00. Overlaps by 30 minutes."
       },
       "pt-BR": {
-        "activity": "Os Legendários vão dormir e deixam os viajantes"
+        "activity": "Os Legendários vão dormir e deixam os viajantes",
+        "block": "Vigília dos servidores e oração da meia-noite",
+        "lead": "Todos.",
+        "direction": "Viajantes podem ficar perto da fogueira o tempo que quiserem",
+        "outcome": "Silêncio Geral",
+        "flag": "Os Legendários dormem até 06:30, mas a reunião de alinhamento do Dia 3 começa às 06:00. Há 30 minutos de sobreposição.",
+        "tasks": {
+          "LOG": "Voltar para o acampamento",
+          "ADM": "Voltar para o acampamento",
+          "KIT": "Voltar para o acampamento",
+          "INT": "Voltar para o acampamento",
+          "WOR": "Voltar para o acampamento",
+          "HAK": "Voltar para o acampamento",
+          "TRB": "Voltar para o acampamento",
+          "VOZ": "Voltar para o acampamento"
+        }
       },
       "es": {
-        "activity": "Los Legendarios se van a dormir y dejan a los viajeros"
+        "activity": "Los Legendarios se van a dormir y dejan a los viajeros",
+        "block": "Vigilia de los servidores y oración de medianoche",
+        "lead": "Todo el mundo",
+        "direction": "Los viajeros pueden permanecer junto a la fogata mientras quieran",
+        "outcome": "Silencio general",
+        "flag": "Los Legendarios duermen hasta las 06:30, pero la reunión de coordinación del Día 3 empieza a las 06:00. Hay 30 minutos de superposición.",
+        "tasks": {
+          "LOG": "Volver al Campamento",
+          "ADM": "Volver al Campamento",
+          "KIT": "Volver al Campamento",
+          "INT": "Volver al Campamento",
+          "WOR": "Volver al Campamento",
+          "HAK": "Volver al Campamento",
+          "TRB": "Volver al Campamento",
+          "VOZ": "Volver al Campamento"
+        }
       }
     },
     {
@@ -2770,10 +4242,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Reunião de alinhamento"
+        "activity": "Reunião de alinhamento",
+        "block": "Alvorada, premiação dos tênis e ensinamentos",
+        "lead": "Directores",
+        "direction": "Fale sobre o dia",
+        "outcome": "Chegar a horas.",
+        "tasks": {
+          "LOG": "Esteja na reunião do Aligment",
+          "ADM": "Esteja na reunião do Aligment",
+          "KIT": "Esteja na reunião do Aligment",
+          "INT": "Esteja na reunião do Aligment",
+          "WOR": "Esteja na reunião do Aligment",
+          "HAK": "Esteja na reunião do Aligment",
+          "TRB": "Esteja na reunião do Aligment",
+          "VOZ": "Esteja na reunião do Aligment"
+        }
       },
       "es": {
-        "activity": "Reunión de coordinación"
+        "activity": "Reunión de coordinación",
+        "block": "Toque de diana, premiación de zapatillas y enseñanzas",
+        "lead": "Directores",
+        "direction": "Habla sobre el día",
+        "outcome": "Con el tiempo",
+        "tasks": {
+          "LOG": "Estar en la reunión de Aligment",
+          "ADM": "Estar en la reunión de Aligment",
+          "KIT": "Estar en la reunión de Aligment",
+          "INT": "Estar en la reunión de Aligment",
+          "WOR": "Estar en la reunión de Aligment",
+          "HAK": "Estar en la reunión de Aligment",
+          "TRB": "Estar en la reunión de Aligment",
+          "VOZ": "Estar en la reunión de Aligment"
+        }
       }
     },
     {
@@ -2818,10 +4318,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Acordar os viajantes com música e limpar a área"
+        "activity": "Acordar os viajantes com música e limpar a área",
+        "block": "Alvorada, premiação dos tênis e ensinamentos",
+        "lead": "Voz e Eventos",
+        "direction": "Acorda com ordem e amor",
+        "outcome": "Não atrasar a partida",
+        "tasks": {
+          "LOG": "Escondam-se no acampamento de viajantes",
+          "ADM": "Escondam-se no acampamento de viajantes",
+          "KIT": "Limpar área de café da manhã",
+          "INT": "Vai para o acampamento e começa a rezar.",
+          "WOR": "Louvor — playlist da fogueira",
+          "HAK": "Junte-se à equipe no acampamento de viajantes",
+          "TRB": "Acorda com ordem e amor",
+          "VOZ": "Acorda com ordem e amor"
+        }
       },
       "es": {
-        "activity": "Despertar a los viajeros con música y limpiar la zona"
+        "activity": "Despertar a los viajeros con música y limpiar la zona",
+        "block": "Toque de diana, premiación de zapatillas y enseñanzas",
+        "lead": "Voz y eventos",
+        "direction": "Despertarse con orden y amor",
+        "outcome": "No retrasar la salida",
+        "tasks": {
+          "LOG": "Hed al campamento de viajeros",
+          "ADM": "Hed al campamento de viajeros",
+          "KIT": "Área de Desayuno Limpio",
+          "INT": "Vayan al campamento y empiecen a rezar.",
+          "WOR": "Alabanza — lista de la fogata",
+          "HAK": "Únete al equipo en el campamento de viajeros",
+          "TRB": "Despertarse con orden y amor",
+          "VOZ": "Despertarse con orden y amor"
+        }
       }
     },
     {
@@ -2866,10 +4394,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Café da manhã"
+        "activity": "Café da manhã",
+        "block": "Alvorada, premiação dos tênis e ensinamentos",
+        "lead": "Voz e Eventos",
+        "direction": "Equipe de Eventos.",
+        "outcome": "Deixe tudo em ordem.",
+        "tasks": {
+          "LOG": "Preparar Mic e Caixa",
+          "ADM": "Traga os tênis, Gatorade e letras",
+          "KIT": "Escondam-se no acampamento de viajantes",
+          "INT": "Vai para o acampamento e começa a rezar.",
+          "WOR": "Louvor — playlist da fogueira",
+          "HAK": "Junte-se à equipe no acampamento de viajantes",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Dirige os viajantes para a área de prêmios"
+        }
       },
       "es": {
-        "activity": "Desayuno"
+        "activity": "Desayuno",
+        "block": "Toque de diana, premiación de zapatillas y enseñanzas",
+        "lead": "Voz y eventos",
+        "direction": "Equipo de Eventos.",
+        "outcome": "Deja todo en orden",
+        "tasks": {
+          "LOG": "Preparar Mic y Box",
+          "ADM": "Trae a los Sneakers, Gatorade y Letras",
+          "KIT": "Hed al campamento de viajeros",
+          "INT": "Vayan al campamento y empiecen a rezar.",
+          "WOR": "Alabanza — lista de la fogata",
+          "HAK": "Únete al equipo en el campamento de viajeros",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Dirige a los viajeros a la zona de premios"
+        }
       }
     },
     {
@@ -2914,10 +4470,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Premiação dos tênis — TODOS JUNTOS"
+        "activity": "Premiação dos tênis — TODOS JUNTOS",
+        "block": "Alvorada, premiação dos tênis e ensinamentos",
+        "lead": "Directores",
+        "direction": "Todas as equipes de apoio",
+        "outcome": "Testemunhos e ensinamentos / cartas",
+        "tasks": {
+          "LOG": "Apoiar os Testemunhos",
+          "ADM": "Forneça os itens conforme necessário pela equipe",
+          "KIT": "Fique com os viajantes.",
+          "INT": "Rezai pelos testemunhos",
+          "WOR": "Fique com os viajantes.",
+          "HAK": "Fique com os viajantes. Verifique se alguém precisa de ajuda",
+          "TRB": "Fique com os viajantes.",
+          "VOZ": "Fique com os viajantes."
+        }
       },
       "es": {
-        "activity": "Premiación de zapatillas — TODOS JUNTOS"
+        "activity": "Premiación de zapatillas — TODOS JUNTOS",
+        "block": "Toque de diana, premiación de zapatillas y enseñanzas",
+        "lead": "Directores",
+        "direction": "Todos los equipos que prestan apoyo",
+        "outcome": "Testimonios y enseñanzas / letras",
+        "tasks": {
+          "LOG": "Apoyar los Testimonios",
+          "ADM": "Proveer los elementos según sea necesario por el equipo",
+          "KIT": "Manténgase con los viajeros",
+          "INT": "Rezad por los testimonios",
+          "WOR": "Manténgase con los viajeros",
+          "HAK": "Quédese con los viajeros. Compruebe si alguien necesita ayuda",
+          "TRB": "Manténgase con los viajeros",
+          "VOZ": "Manténgase con los viajeros"
+        }
       }
     },
     {
@@ -2961,10 +4545,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "FUGINDO DA RESPONSABILIDADE — TODOS JUNTOS"
+        "activity": "FUGINDO DA RESPONSABILIDADE — TODOS JUNTOS",
+        "block": "Alvorada, premiação dos tênis e ensinamentos",
+        "lead": "Mario",
+        "direction": "Todas as equipes de apoio",
+        "outcome": "Evitadores de responsabilidade.",
+        "tasks": {
+          "LOG": "Fique com os viajantes.",
+          "ADM": "De volta ao acampamento para preparar camisas",
+          "KIT": "Fique com os viajantes.",
+          "INT": "Ore pelo orador",
+          "WOR": "Fique com os viajantes.",
+          "HAK": "Fique com os viajantes.",
+          "TRB": "Fique com os viajantes.",
+          "VOZ": "Fique com os viajantes."
+        }
       },
       "es": {
-        "activity": "EVITAR LA RESPONSABILIDAD — TODOS JUNTOS"
+        "activity": "EVITAR LA RESPONSABILIDAD — TODOS JUNTOS",
+        "block": "Toque de diana, premiación de zapatillas y enseñanzas",
+        "lead": "Mario",
+        "direction": "Todos los equipos que prestan apoyo",
+        "outcome": "Evitadores de responsabilidad.",
+        "tasks": {
+          "LOG": "Manténgase con los viajeros",
+          "ADM": "Volver al campamento para preparar camisas",
+          "KIT": "Manténgase con los viajeros",
+          "INT": "Reza por el altavoz",
+          "WOR": "Manténgase con los viajeros",
+          "HAK": "Manténgase con los viajeros",
+          "TRB": "Manténgase con los viajeros",
+          "VOZ": "Manténgase con los viajeros"
+        }
       }
     },
     {
@@ -3008,10 +4620,40 @@
         "flag": "Numbered 55 in the source, same as the next cue. Both start at 10:00: this walk runs 10:00–10:30 while Give Me This Mountain runs 10:00–10:15 and Walk 2.0 starts at 10:15. Confirm the order and times."
       },
       "pt-BR": {
-        "activity": "Caminhada até a próxima pregação"
+        "activity": "Caminhada até a próxima pregação",
+        "block": "Alvorada, premiação dos tênis e ensinamentos",
+        "lead": "Vozes",
+        "direction": "Levem-nos para a montanha.",
+        "outcome": "Vá para a próxima pregação",
+        "flag": "Tem o número 55 no original, assim como a próxima atividade. Ambas começam às 10:00. Esta caminhada vai das 10:00 às 10:30, Dá-me Este Monte vai das 10:00 às 10:15 e Caminhada 2.0 começa às 10:15. Confirme a ordem e os horários.",
+        "tasks": {
+          "LOG": "Obter a área do acampamento limpo e mover o acampamento de viajantes",
+          "ADM": "De volta ao acampamento para preparar camisas",
+          "KIT": "Volta para o acampamento.",
+          "INT": "Rezar sobre o caminho e a montanha",
+          "WOR": "Rezar sobre o caminho e a montanha",
+          "HAK": "Entre no caminho para o próximo lugar e fique alerta",
+          "TRB": "Fique com os Viajantes",
+          "VOZ": "Guiá-los para o próximo caminho"
+        }
       },
       "es": {
-        "activity": "Caminata hasta la siguiente prédica"
+        "activity": "Caminata hasta la siguiente prédica",
+        "block": "Toque de diana, premiación de zapatillas y enseñanzas",
+        "lead": "Voces",
+        "direction": "Llévenlos a la Montaña",
+        "outcome": "Llegar a la siguiente predicación",
+        "flag": "Lleva el número 55 en el original, al igual que la actividad siguiente. Ambas empiezan a las 10:00. Esta caminata va de 10:00 a 10:30, Dame Este Monte va de 10:00 a 10:15 y Caminata 2.0 empieza a las 10:15. Confirma el orden y los horarios.",
+        "tasks": {
+          "LOG": "Obtener la zona del campamento despejado y mover el campamento de viajeros",
+          "ADM": "Volver al campamento para preparar camisas",
+          "KIT": "Vuelve al campamento.",
+          "INT": "Reza por el camino y la montaña",
+          "WOR": "Reza por el camino y la montaña",
+          "HAK": "Sube al camino al siguiente lugar y mantén la alerta",
+          "TRB": "Quédate con los viajeros",
+          "VOZ": "Guíalos al siguiente camino"
+        }
       }
     },
     {
@@ -3055,10 +4697,40 @@
         "flag": "Also numbered 55 in the source — duplicate of the previous cue. Starts at the same time as the walk before it."
       },
       "pt-BR": {
-        "activity": "DÁ-ME ESTE MONTE — TODOS JUNTOS"
+        "activity": "DÁ-ME ESTE MONTE — TODOS JUNTOS",
+        "block": "Alvorada, premiação dos tênis e ensinamentos",
+        "lead": "Pastor Marcos",
+        "direction": "Todas as equipes de apoio",
+        "outcome": "\"Dê-me esta montanha\"",
+        "flag": "Também aparece como número 55 no original. Começa no mesmo horário da caminhada anterior.",
+        "tasks": {
+          "LOG": "Mover o acampamento para o local final",
+          "ADM": "De volta ao acampamento para preparar camisas",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ore pelo orador",
+          "WOR": "Ore pelo orador",
+          "HAK": "Verifique os viajantes",
+          "TRB": "Fique com os viajantes.",
+          "VOZ": "Reúna-os para o preching"
+        }
       },
       "es": {
-        "activity": "DAME ESTE MONTE — TODOS JUNTOS"
+        "activity": "DAME ESTE MONTE — TODOS JUNTOS",
+        "block": "Toque de diana, premiación de zapatillas y enseñanzas",
+        "lead": "Pastor Marcos",
+        "direction": "Todos los equipos que prestan apoyo",
+        "outcome": "\"Dadme esta montaña\"",
+        "flag": "También aparece con el número 55 en el original. Empieza a la misma hora que la caminata anterior.",
+        "tasks": {
+          "LOG": "Mueva el campamento hasta el último lugar",
+          "ADM": "Volver al campamento para preparar camisas",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por el altavoz",
+          "WOR": "Reza por el altavoz",
+          "HAK": "Verifica a los viajeros",
+          "TRB": "Manténgase con los viajeros",
+          "VOZ": "Reúnanlos para el preching"
+        }
       }
     },
     {
@@ -3105,10 +4777,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada 2.0"
+        "activity": "Caminhada 2.0",
+        "block": "Caminhada 2.0 e a bússola",
+        "lead": "Todos.",
+        "direction": "Diretor de Eventos e Diretor Assistente.",
+        "outcome": "Vá para a próxima pregação",
+        "tasks": {
+          "LOG": "Termine de mover os pertences do viajante",
+          "ADM": "Trazer a Bússola para a Intercessão",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ore sobre a área de ventilação",
+          "WOR": "Ore sobre os viajantes",
+          "HAK": "Caminhe com os Viajantes",
+          "TRB": "Fique com os Viajantes",
+          "VOZ": "Guiar os viajantes para a área de ventilação"
+        }
       },
       "es": {
-        "activity": "Caminata 2.0"
+        "activity": "Caminata 2.0",
+        "block": "Caminata 2.0 y la brújula",
+        "lead": "Todo el mundo",
+        "direction": "Director de Eventos y Director Adjunto.",
+        "outcome": "Llegar a la siguiente predicación",
+        "tasks": {
+          "LOG": "Terminar las pertenencias de viajero en movimiento",
+          "ADM": "Traiga la brújula a la intercesión",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por el área de Ventilación",
+          "WOR": "Reza por los viajeros",
+          "HAK": "Camina con los viajeros",
+          "TRB": "Quédate con los viajeros",
+          "VOZ": "Guía a los viajeros del área de ventilación"
+        }
       }
     },
     {
@@ -3152,10 +4852,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "VENTILAÇÃO — BÚSSOLA"
+        "activity": "VENTILAÇÃO — BÚSSOLA",
+        "block": "Caminhada 2.0 e a bússola",
+        "lead": "Intercessores",
+        "direction": "Cada Pastor responsável pela sua tribo acompanha a sessão de ventilação",
+        "outcome": "Ajude os viajantes a permanecerem corretamente orientados",
+        "tasks": {
+          "LOG": "Termine de mover os pertences do viajante",
+          "ADM": "Entregar Bússola à Intercessão",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ensine a Bússola aos viajantes",
+          "WOR": "Cante: Canções de Fogo",
+          "HAK": "Verifique os viajantes",
+          "TRB": "Fica com os viajantes.",
+          "VOZ": "Leve os viajantes para as áreas de ventilação"
+        }
       },
       "es": {
-        "activity": "VENTILACIÓN — BRÚJULA"
+        "activity": "VENTILACIÓN — BRÚJULA",
+        "block": "Caminata 2.0 y la brújula",
+        "lead": "Intercesores",
+        "direction": "Cada Pastor responsable de su Tribu acompaña la sesión de ventilación",
+        "outcome": "Ayuda a los viajeros a mantenerse correctamente orientados",
+        "tasks": {
+          "LOG": "Terminar las pertenencias de viajero en movimiento",
+          "ADM": "Entregar Compass a Intercession",
+          "KIT": "Preparar la cena",
+          "INT": "Enséñale al Compass a los viajeros",
+          "WOR": "Canciones: Canciones de fuego",
+          "HAK": "Verifica a los viajeros",
+          "TRB": "Quédate con los viajeros",
+          "VOZ": "Lleve a los viajeros a las áreas de ventilación"
+        }
       }
     },
     {
@@ -3200,10 +4928,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Almoço antes da caminhada e ida ao batismo"
+        "activity": "Almoço antes da caminhada e ida ao batismo",
+        "block": "Caminhada 2.0 e a bússola",
+        "lead": "Eventos e Hakunas",
+        "direction": "Junta-os com as suas famílias.",
+        "outcome": "Alimente os viajantes",
+        "tasks": {
+          "LOG": "Ir à área do batismo",
+          "ADM": "Ir à área do batismo",
+          "KIT": "Ir à área do batismo",
+          "INT": "Ir à área do batismo",
+          "WOR": "Ir à área do batismo",
+          "HAK": "Almoço antes da caminhada / Caminhe até o batismo",
+          "TRB": "Fique com os Viajantes",
+          "VOZ": "Guiar os viajantes para a área do Batismo"
+        }
       },
       "es": {
-        "activity": "Almuerzo antes de la caminata y traslado al bautismo"
+        "activity": "Almuerzo antes de la caminata y traslado al bautismo",
+        "block": "Caminata 2.0 y la brújula",
+        "lead": "Eventos y Hakunas",
+        "direction": "Pónganlos juntos con sus familias",
+        "outcome": "Alimentar a los viajeros",
+        "tasks": {
+          "LOG": "Ir a la zona del bautismo",
+          "ADM": "Ir a la zona del bautismo",
+          "KIT": "Ir a la zona del bautismo",
+          "INT": "Ir a la zona del bautismo",
+          "WOR": "Ir a la zona del bautismo",
+          "HAK": "Almuerzo antes de caminar / Camina al bautismo",
+          "TRB": "Quédate con los viajeros",
+          "VOZ": "Guía a los viajeros del área del bautismo"
+        }
       }
     },
     {
@@ -3247,10 +5003,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "VENTILAÇÃO E BATISMO — TODOS JUNTOS"
+        "activity": "VENTILAÇÃO E BATISMO — TODOS JUNTOS",
+        "block": "Batismo",
+        "lead": "1 pastor por 10 minutos para dar a explicação",
+        "direction": "Pastores alinhados na água, prontos para o batismo; toda a equipe orando e intercedendo",
+        "outcome": "Baptiza aqueles que decidem dizer sim",
+        "tasks": {
+          "LOG": "Fique com os viajantes.",
+          "ADM": "Fique com os viajantes.",
+          "KIT": "Fique com os viajantes.",
+          "INT": "Ore sobre os viajantes",
+          "WOR": "Cante: Músicas de Batismo",
+          "HAK": "Fique com os viajantes.",
+          "TRB": "Fique com os viajantes.",
+          "VOZ": "Guia-los para as linhas do Batismo"
+        }
       },
       "es": {
-        "activity": "VENTILACIÓN Y BAUTISMO — TODOS JUNTOS"
+        "activity": "VENTILACIÓN Y BAUTISMO — TODOS JUNTOS",
+        "block": "Bautismo",
+        "lead": "1 pastor por 10 minutos para dar la explicación",
+        "direction": "Pastores alineados en el agua, listos para el bautismo; todo el equipo orando e intercediendo",
+        "outcome": "Bautiza a los que deciden decir que sí",
+        "tasks": {
+          "LOG": "Manténgase con los viajeros",
+          "ADM": "Manténgase con los viajeros",
+          "KIT": "Manténgase con los viajeros",
+          "INT": "Reza por los viajeros",
+          "WOR": "Canciones: Bautismo Canciones",
+          "HAK": "Manténgase con los viajeros",
+          "TRB": "Manténgase con los viajeros",
+          "VOZ": "Guía de ellos a las líneas del bautismo"
+        }
       }
     },
     {
@@ -3294,10 +5078,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Uma família por vez e retirada das bandeiras"
+        "activity": "Uma família por vez e retirada das bandeiras",
+        "block": "Batismo",
+        "lead": "Vozes",
+        "direction": "Manda-os para as águas.",
+        "outcome": "Baptiza-os.",
+        "tasks": {
+          "LOG": "Fica com os viajantes.",
+          "ADM": "Fica com os viajantes.",
+          "KIT": "Fica com os viajantes.",
+          "INT": "Fica com os viajantes.",
+          "WOR": "Fica com os viajantes.",
+          "HAK": "Fica com os viajantes.",
+          "TRB": "Fica com os viajantes.",
+          "VOZ": "Fica com os viajantes."
+        }
       },
       "es": {
-        "activity": "Una familia a la vez y retirada de banderas"
+        "activity": "Una familia a la vez y retirada de banderas",
+        "block": "Bautismo",
+        "lead": "Voces",
+        "direction": "Envíalos a las aguas",
+        "outcome": "Consigue que bauticen",
+        "tasks": {
+          "LOG": "Quédate con los viajeros",
+          "ADM": "Quédate con los viajeros",
+          "KIT": "Quédate con los viajeros",
+          "INT": "Quédate con los viajeros",
+          "WOR": "Quédate con los viajeros",
+          "HAK": "Quédate con los viajeros",
+          "TRB": "Quédate con los viajeros",
+          "VOZ": "Quédate con los viajeros"
+        }
       }
     },
     {
@@ -3341,10 +5153,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "SENTINELA (BANDEIRA) — TODOS JUNTOS"
+        "activity": "SENTINELA (BANDEIRA) — TODOS JUNTOS",
+        "block": "A Sentinela e a Milha Extra",
+        "lead": "Mario",
+        "direction": "Reúna as Bandeiras",
+        "outcome": "Ensinar a proteger a brecha",
+        "tasks": {
+          "LOG": "Prepare a Milha Extra",
+          "ADM": "Voltem para o acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Rezai pela segurança de todos",
+          "WOR": "Rezai pela segurança de todos",
+          "HAK": "Mantenha-se alerta para quaisquer lesões de um possível confronto",
+          "TRB": "Fique com os viajantes.",
+          "VOZ": "Pu os viajantes em formação para o ensino"
+        }
       },
       "es": {
-        "activity": "CENTINELA (BANDERA) — TODOS JUNTOS"
+        "activity": "CENTINELA (BANDERA) — TODOS JUNTOS",
+        "block": "El Centinela y la Milla Extra",
+        "lead": "Mario",
+        "direction": "Reunir las banderas",
+        "outcome": "Enseñar a proteger la brecha",
+        "tasks": {
+          "LOG": "Preparar la Milla Extra",
+          "ADM": "Vuelve al campamento.",
+          "KIT": "Preparar la cena",
+          "INT": "Reza sobre la seguridad de todos",
+          "WOR": "Reza sobre la seguridad de todos",
+          "HAK": "Manténgase alerta por cualquier lesión de una posible confrontación",
+          "TRB": "Manténgase con los viajeros",
+          "VOZ": "Pu los viajeros en formación para la enseñanza"
+        }
       }
     },
     {
@@ -3389,10 +5229,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Beber água, organizar os grupos e usar o banheiro"
+        "activity": "Beber água, organizar os grupos e usar o banheiro",
+        "block": "A Sentinela e a Milha Extra",
+        "lead": "Todos.",
+        "direction": "Reúnam-se com a família",
+        "outcome": "Repouso",
+        "tasks": {
+          "LOG": "Prepare a Milha Extra",
+          "ADM": "Fica no acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ore sobre os viajantes para a restauração",
+          "WOR": "Ore sobre os viajantes para a restauração",
+          "HAK": "Verifique a hidração e traga eletrólitos, se necessário",
+          "TRB": "Fica com os viajantes.",
+          "VOZ": "Guiar os viajantes para a área de descanso"
+        }
       },
       "es": {
-        "activity": "Beber agua, organizar los grupos e ir al baño"
+        "activity": "Beber agua, organizar los grupos e ir al baño",
+        "block": "El Centinela y la Milla Extra",
+        "lead": "Todo el mundo",
+        "direction": "Reúnanse con su familia",
+        "outcome": "Descanso",
+        "tasks": {
+          "LOG": "Preparar la Milla Extra",
+          "ADM": "Quédese en el campamento",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por los viajeros para la restauración",
+          "WOR": "Reza por los viajeros para la restauración",
+          "HAK": "Verifique la hidratación y traiga Electrolitos si es necesario",
+          "TRB": "Quédate con los viajeros",
+          "VOZ": "Guía a los viajeros de la zona de descanso"
+        }
       }
     },
     {
@@ -3437,10 +5305,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada até o ensinamento da Milha Extra"
+        "activity": "Caminhada até o ensinamento da Milha Extra",
+        "block": "A Sentinela e a Milha Extra",
+        "lead": "Eventos",
+        "direction": "Continua a avançar.",
+        "outcome": "Vá para a próxima pregação",
+        "tasks": {
+          "LOG": "Prepare a Milha Extra",
+          "ADM": "Fica no acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ore ao longo do curso",
+          "WOR": "Ore ao longo do curso",
+          "HAK": "Mantenha um olho para possíveis lesões",
+          "TRB": "Fica com os viajantes.",
+          "VOZ": "Guiar os viajantes"
+        }
       },
       "es": {
-        "activity": "Caminata hasta la enseñanza de la Milla Extra"
+        "activity": "Caminata hasta la enseñanza de la Milla Extra",
+        "block": "El Centinela y la Milla Extra",
+        "lead": "Eventos",
+        "direction": "Sigue adelante.",
+        "outcome": "Llegar a la siguiente predicación",
+        "tasks": {
+          "LOG": "Preparar la Milla Extra",
+          "ADM": "Quédese en el campamento",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por el curso",
+          "WOR": "Reza por el curso",
+          "HAK": "Mantener un ojo para posibles lesiones",
+          "TRB": "Quédate con los viajeros",
+          "VOZ": "Guía a los viajeros"
+        }
       }
     },
     {
@@ -3484,10 +5380,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "ENSINAMENTO DA MILHA EXTRA"
+        "activity": "ENSINAMENTO DA MILHA EXTRA",
+        "block": "A Sentinela e a Milha Extra",
+        "lead": "Vozes",
+        "direction": "Continuar a Empurrar",
+        "outcome": "Dê o seu melhor",
+        "tasks": {
+          "LOG": "Prepare o poço de lama",
+          "ADM": "Fica no acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Rezar sobre a segurança dos viajantes",
+          "WOR": "Rezar sobre a segurança dos viajantes",
+          "HAK": "Mantenha um olho para possíveis lesões",
+          "TRB": "Fica com os viajantes.",
+          "VOZ": "Ensino de milha extra"
+        }
       },
       "es": {
-        "activity": "ENSEÑANZA DE LA MILLA EXTRA"
+        "activity": "ENSEÑANZA DE LA MILLA EXTRA",
+        "block": "El Centinela y la Milla Extra",
+        "lead": "Voces",
+        "direction": "Sigue presionando",
+        "outcome": "Dale lo mejor.",
+        "tasks": {
+          "LOG": "Preparar el lodo Pit",
+          "ADM": "Quédese en el campamento",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por la seguridad de los viajeros",
+          "WOR": "Reza por la seguridad de los viajeros",
+          "HAK": "Mantener un ojo para posibles lesiones",
+          "TRB": "Quédate con los viajeros",
+          "VOZ": "Enseñanza extra de milla"
+        }
       }
     },
     {
@@ -3531,10 +5455,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada e exercícios intensos"
+        "activity": "Caminhada e exercícios intensos",
+        "block": "A Sentinela e a Milha Extra",
+        "lead": "Voz",
+        "direction": "Exercício e cansá-los",
+        "outcome": "Chegar à próxima atividade muito cansado",
+        "tasks": {
+          "LOG": "Prepare o poço de lama",
+          "ADM": "Fica no acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Rezar sobre a segurança dos viajantes",
+          "WOR": "Rezar sobre a segurança dos viajantes",
+          "HAK": "Mantenha um olho para possíveis lesões",
+          "TRB": "Fica com os viajantes.",
+          "VOZ": "Certifique-se de que os viajantes são exausted"
+        }
       },
       "es": {
-        "activity": "Caminata y ejercicios intensos"
+        "activity": "Caminata y ejercicios intensos",
+        "block": "El Centinela y la Milla Extra",
+        "lead": "Voz",
+        "direction": "Ejercicio y neumáticos fuera",
+        "outcome": "Llegar a la siguiente actividad muy cansado",
+        "tasks": {
+          "LOG": "Preparar el lodo Pit",
+          "ADM": "Quédese en el campamento",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por la seguridad de los viajeros",
+          "WOR": "Reza por la seguridad de los viajeros",
+          "HAK": "Mantener un ojo para posibles lesiones",
+          "TRB": "Quédate con los viajeros",
+          "VOZ": "Asegúrese de que los viajeros son exausted"
+        }
       }
     },
     {
@@ -3578,10 +5530,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "MELHOR SEREM DOIS DO QUE UM"
+        "activity": "MELHOR SEREM DOIS DO QUE UM",
+        "block": "Melhor Serem Dois do que Um e luta na lama",
+        "lead": "Daniel",
+        "direction": "Temos de ficar juntos para nos protegermos uns aos outros.",
+        "outcome": "Somos mais fortes juntos.",
+        "tasks": {
+          "LOG": "Prepare o poço de lama",
+          "ADM": "Viajar ao Poço da Lama",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ore sobre o orador",
+          "WOR": "Ore sobre o orador",
+          "HAK": "Mantenha um olho para possíveis lesões",
+          "TRB": "Fica com os viajantes.",
+          "VOZ": "Reúna os viajantes em formação"
+        }
       },
       "es": {
-        "activity": "MEJOR SON DOS QUE UNO"
+        "activity": "MEJOR SON DOS QUE UNO",
+        "block": "Mejor Son Dos que Uno y lucha en el barro",
+        "lead": "Daniel",
+        "direction": "Tenemos que estar juntos para protegernos unos a otros.",
+        "outcome": "Somos más fuertes juntos.",
+        "tasks": {
+          "LOG": "Preparar el lodo Pit",
+          "ADM": "Viajes a Mud Pit",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por el altavoz",
+          "WOR": "Reza por el altavoz",
+          "HAK": "Mantener un ojo para posibles lesiones",
+          "TRB": "Quédate con los viajeros",
+          "VOZ": "Reunir a los viajeros en formación"
+        }
       }
     },
     {
@@ -3625,10 +5605,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "CAMINHADA ATÉ A BATALHA"
+        "activity": "CAMINHADA ATÉ A BATALHA",
+        "block": "Melhor Serem Dois do que Um e luta na lama",
+        "lead": "Voz",
+        "direction": "Vá para o poço de lama",
+        "outcome": "Leve os viajantes para dentro do poço de lama",
+        "tasks": {
+          "LOG": "Prepare o poço de lama",
+          "ADM": "Viajar ao Poço da Lama",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ore sobre o poço de lama",
+          "WOR": "Ore sobre o poço de lama",
+          "HAK": "Mantenha um olho para possíveis lesões",
+          "TRB": "Fica com os viajantes.",
+          "VOZ": "Caminhe para a batalha"
+        }
       },
       "es": {
-        "activity": "CAMINATA HACIA LA BATALLA"
+        "activity": "CAMINATA HACIA LA BATALLA",
+        "block": "Mejor Son Dos que Uno y lucha en el barro",
+        "lead": "Voz",
+        "direction": "Cabeza a la fosa de barro",
+        "outcome": "Consigue viajeros dentro de la fosa de barro",
+        "tasks": {
+          "LOG": "Preparar el lodo Pit",
+          "ADM": "Viajes a Mud Pit",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por el Pit Mud",
+          "WOR": "Reza por el Pit Mud",
+          "HAK": "Mantener un ojo para posibles lesiones",
+          "TRB": "Quédate con los viajeros",
+          "VOZ": "Camina hacia la batalla"
+        }
       }
     },
     {
@@ -3674,10 +5682,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "LUTA NA LAMA — TODOS JUNTOS"
+        "activity": "LUTA NA LAMA — TODOS JUNTOS",
+        "block": "Melhor Serem Dois do que Um e luta na lama",
+        "lead": "Vozes",
+        "direction": "Diretor de Eventos e Diretor Assistente.",
+        "outcome": "Aprenda a lutar",
+        "tasks": {
+          "LOG": "Junte-se aos viajantes",
+          "ADM": "Junte-se aos viajantes",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ore pela segurança dos viajantes",
+          "WOR": "Ore pela segurança dos viajantes",
+          "HAK": "Junte-se aos viajantes",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Junte-se aos viajantes"
+        }
       },
       "es": {
-        "activity": "LUCHA EN EL BARRO — TODOS JUNTOS"
+        "activity": "LUCHA EN EL BARRO — TODOS JUNTOS",
+        "block": "Mejor Son Dos que Uno y lucha en el barro",
+        "lead": "Voces",
+        "direction": "Director de Eventos y Director Adjunto.",
+        "outcome": "Aprender a luchar",
+        "tasks": {
+          "LOG": "Únete a los viajeros",
+          "ADM": "Únete a los viajeros",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por la seguridad de los viajeros",
+          "WOR": "Reza por la seguridad de los viajeros",
+          "HAK": "Únete a los viajeros",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Únete a los viajeros"
+        }
       }
     },
     {
@@ -3722,10 +5758,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "LAVAR OS VIAJANTES"
+        "activity": "LAVAR OS VIAJANTES",
+        "block": "Melhor Serem Dois do que Um e luta na lama",
+        "lead": "Logística",
+        "direction": "Certifiquem-se de que todos podem lavar a lama da batalha.",
+        "outcome": "Limpem os viajantes novamente.",
+        "tasks": {
+          "LOG": "Certifiquem-se de que todos podem lavar a lama da batalha.",
+          "ADM": "Voltem para o acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ore sobre a água que vai lavar os viajantes",
+          "WOR": "Ore sobre a água que vai lavar os viajantes",
+          "HAK": "Junte-se aos viajantes",
+          "TRB": "Viajantes diretos para a estação de lavagem",
+          "VOZ": "Reúna os viajantes em formação"
+        }
       },
       "es": {
-        "activity": "LAVAR A LOS VIAJEROS"
+        "activity": "LAVAR A LOS VIAJEROS",
+        "block": "Mejor Son Dos que Uno y lucha en el barro",
+        "lead": "Logística",
+        "direction": "Asegúrese de que todo el mundo puede lavar el barro de la batalla",
+        "outcome": "Limpiar a los viajeros de nuevo",
+        "tasks": {
+          "LOG": "Asegúrese de que todo el mundo puede lavar el barro de la batalla",
+          "ADM": "Vuelve al campamento.",
+          "KIT": "Preparar la cena",
+          "INT": "Reza sobre el agua que lavará a los viajeros",
+          "WOR": "Reza sobre el agua que lavará a los viajeros",
+          "HAK": "Únete a los viajeros",
+          "TRB": "Viajeros directos a la estación de lavado",
+          "VOZ": "Reunir a los viajeros en formación"
+        }
       }
     },
     {
@@ -3770,10 +5834,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada até Simão de Cirene"
+        "activity": "Caminhada até Simão de Cirene",
+        "block": "Simão de Cirene e a cruz",
+        "lead": "Todos.",
+        "direction": "Prepare os Viajantes para receber o ensino",
+        "outcome": "Tenha viajantes em formação para ouvir",
+        "tasks": {
+          "LOG": "Preparar os troncos",
+          "ADM": "Voltem para o acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ore sobre o caminho para os logs",
+          "WOR": "Ore sobre o caminho para os logs",
+          "HAK": "Junte-se aos viajantes",
+          "TRB": "Caminhe até o caminho de registro para recitar Isaías",
+          "VOZ": "Reúna os viajantes em formação"
+        }
       },
       "es": {
-        "activity": "Caminata hasta Simón de Cirene"
+        "activity": "Caminata hasta Simón de Cirene",
+        "block": "Simón de Cirene y la cruz",
+        "lead": "Todo el mundo",
+        "direction": "Preparar a los viajeros para recibir la enseñanza",
+        "outcome": "Tener viajeros en formación para escuchar",
+        "tasks": {
+          "LOG": "Preparar los registros",
+          "ADM": "Vuelve al campamento.",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por el camino a los troncos",
+          "WOR": "Reza por el camino a los troncos",
+          "HAK": "Únete a los viajeros",
+          "TRB": "Camina hacia el camino de registro para recitar Isaías",
+          "VOZ": "Reunir a los viajeros en formación"
+        }
       }
     },
     {
@@ -3817,10 +5909,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "SIMÃO DE CIRENE — TODOS JUNTOS"
+        "activity": "SIMÃO DE CIRENE — TODOS JUNTOS",
+        "block": "Simão de Cirene e a cruz",
+        "lead": "João Paulo",
+        "direction": "Prepara-os para andar.",
+        "outcome": "Dirige-os para os seus logs",
+        "tasks": {
+          "LOG": "Preparar os troncos",
+          "ADM": "Fica no acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Rezar sobre os troncos",
+          "WOR": "Rezar sobre os troncos",
+          "HAK": "Mantenha um olho para possíveis lesões",
+          "TRB": "Recite Isaías",
+          "VOZ": "Dirige-os para o caminho"
+        }
       },
       "es": {
-        "activity": "SIMÓN DE CIRENE — TODOS JUNTOS"
+        "activity": "SIMÓN DE CIRENE — TODOS JUNTOS",
+        "block": "Simón de Cirene y la cruz",
+        "lead": "Joao Paulo",
+        "direction": "Prepáralos para caminar",
+        "outcome": "Diríjalos a sus registros",
+        "tasks": {
+          "LOG": "Preparar los registros",
+          "ADM": "Quédese en el campamento",
+          "KIT": "Preparar la cena",
+          "INT": "Rezar sobre los registros",
+          "WOR": "Rezar sobre los registros",
+          "HAK": "Mantener un ojo para posibles lesiones",
+          "TRB": "Recite Isaías",
+          "VOZ": "Diríjanlos al camino"
+        }
       }
     },
     {
@@ -3864,10 +5984,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Entregar as toras aos viajantes"
+        "activity": "Entregar as toras aos viajantes",
+        "block": "Simão de Cirene e a cruz",
+        "lead": "Logística",
+        "direction": "Por tribo, um por vez",
+        "outcome": "Ensinança: \"Simão de Cirene\".",
+        "tasks": {
+          "LOG": "Forneça os logs. Certifique-se de que está livre de qualquer animal (principalmente cobras)",
+          "ADM": "Fica no acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Rezai sobre o caminho da cruz",
+          "WOR": "Rezai sobre o caminho da cruz",
+          "HAK": "Mantenha um olho para possíveis lesões",
+          "TRB": "Recite Isaías",
+          "VOZ": "Viajantes diretos"
+        }
       },
       "es": {
-        "activity": "Entregar los troncos a los viajeros"
+        "activity": "Entregar los troncos a los viajeros",
+        "block": "Simón de Cirene y la cruz",
+        "lead": "Logística",
+        "direction": "Por tribu, uno a la vez",
+        "outcome": "Enseñanza: \"Simón de Cirene\".",
+        "tasks": {
+          "LOG": "Proporcione los registros. Asegúrese de que está libre de cualquier animal (Mainly Snakes)",
+          "ADM": "Quédese en el campamento",
+          "KIT": "Preparar la cena",
+          "INT": "Rezad por el camino hacia la cruz",
+          "WOR": "Rezad por el camino hacia la cruz",
+          "HAK": "Mantener un ojo para posibles lesiones",
+          "TRB": "Recite Isaías",
+          "VOZ": "Viajeros directos"
+        }
       }
     },
     {
@@ -3912,10 +6060,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhar com as toras até a cruz"
+        "activity": "Caminhar com as toras até a cruz",
+        "block": "Simão de Cirene e a cruz",
+        "lead": "Eventos",
+        "direction": "Líderes da tribo lendo Isaías 53:3-12",
+        "outcome": "Lembrai-vos de quem é aquele que livra do sofrimento",
+        "tasks": {
+          "LOG": "Viajantes de mão os logs",
+          "ADM": "Fica no acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Rezai sobre o caminho da cruz",
+          "WOR": "Rezai sobre o caminho da cruz",
+          "HAK": "Mantenha um olho para possíveis lesões",
+          "TRB": "Recite Isaías",
+          "VOZ": "Viajantes diretos"
+        }
       },
       "es": {
-        "activity": "Caminar con los troncos hasta la cruz"
+        "activity": "Caminar con los troncos hasta la cruz",
+        "block": "Simón de Cirene y la cruz",
+        "lead": "Eventos",
+        "direction": "Líderes de tribus que leen Isaías 53:3-12",
+        "outcome": "Recuerda quién es el que libera del sufrimiento",
+        "tasks": {
+          "LOG": "Maneje los troncos",
+          "ADM": "Quédese en el campamento",
+          "KIT": "Preparar la cena",
+          "INT": "Rezad por el camino hacia la cruz",
+          "WOR": "Rezad por el camino hacia la cruz",
+          "HAK": "Mantener un ojo para posibles lesiones",
+          "TRB": "Recite Isaías",
+          "VOZ": "Viajeros directos"
+        }
       }
     },
     {
@@ -3960,10 +6136,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Descarregar as toras e alinhar os viajantes perto da cruz"
+        "activity": "Descarregar as toras e alinhar os viajantes perto da cruz",
+        "block": "Simão de Cirene e a cruz",
+        "lead": "Logística / Diretores / Pastores",
+        "direction": "Com grande amor e respeito neste momento. Reflexão sobre o tempo em que Cristo foi crucificado",
+        "outcome": "Ventilando Sessão e Testemunhos",
+        "tasks": {
+          "LOG": "Recuperar os registros",
+          "ADM": "Fica no acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Rezar na cruz para receber viajantes",
+          "WOR": "Iniciar a Adoração",
+          "HAK": "Mantenha um olho para possíveis lesões",
+          "TRB": "Recite Isaías",
+          "VOZ": "Viajantes diretos"
+        }
       },
       "es": {
-        "activity": "Descargar los troncos y alinear a los viajeros cerca de la cruz"
+        "activity": "Descargar los troncos y alinear a los viajeros cerca de la cruz",
+        "block": "Simón de Cirene y la cruz",
+        "lead": "Logística / Directores / Pastores",
+        "direction": "Con gran amor y respeto en este momento. Reflexión en el tiempo en que Cristo fue crucificado",
+        "outcome": "Sesión de Venting y Testimonios",
+        "tasks": {
+          "LOG": "Recuperar los registros",
+          "ADM": "Quédese en el campamento",
+          "KIT": "Preparar la cena",
+          "INT": "Reza en la cruz para recibir viajeros",
+          "WOR": "Comienzo de la adoración",
+          "HAK": "Mantener un ojo para posibles lesiones",
+          "TRB": "Recite Isaías",
+          "VOZ": "Viajeros directos"
+        }
       }
     },
     {
@@ -4007,10 +6211,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "ENTREGUE TUDO"
+        "activity": "ENTREGUE TUDO",
+        "block": "Simão de Cirene e a cruz",
+        "lead": "João Paulo",
+        "direction": "Entregue tudo a Cristo e confie que toda a provisão vem dEle",
+        "outcome": "Deixe todos os vícios, pecados, desejos e o velho eu na cruz",
+        "tasks": {
+          "LOG": "Prepare a área de graduação",
+          "ADM": "Fica no acampamento.",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ore sobre o orador",
+          "WOR": "Cante: Fire Play List",
+          "HAK": "Mantenha um olho para possíveis lesões",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Reúna os viajantes em volta do fogo"
+        }
       },
       "es": {
-        "activity": "ENTRÉGALO TODO"
+        "activity": "ENTRÉGALO TODO",
+        "block": "Simón de Cirene y la cruz",
+        "lead": "Joao Paulo",
+        "direction": "Entregar todo a Cristo y confiar en que toda provisión viene de Él",
+        "outcome": "Deja todas las adicciones, pecados, deseos, y el viejo yo en la cruz",
+        "tasks": {
+          "LOG": "Preparar el área de graduación",
+          "ADM": "Quédese en el campamento",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por el altavoz",
+          "WOR": "Cante: Lista de juegos de fuego",
+          "HAK": "Mantener un ojo para posibles lesiones",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Reúne a los viajeros alrededor del fuego"
+        }
       }
     },
     {
@@ -4054,10 +6286,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "OFEREÇA SUA PROVISÃO"
+        "activity": "OFEREÇA SUA PROVISÃO",
+        "block": "Simão de Cirene e a cruz",
+        "lead": "Pastor Raph",
+        "direction": "Entregue tudo a Cristo e confie que toda a provisão vem dEle",
+        "outcome": "Deixe toda a sua provisão na Cruz",
+        "tasks": {
+          "LOG": "Prepare a área de graduação",
+          "ADM": "Dirigir-se para a área de graduação",
+          "KIT": "Preparar o Jantar",
+          "INT": "Ore sobre os viajantes",
+          "WOR": "Cante: Fire Play List",
+          "HAK": "Mantenha um olho para possíveis lesões",
+          "TRB": "Junte-se aos viajantes",
+          "VOZ": "Reúna os viajantes em volta do fogo"
+        }
       },
       "es": {
-        "activity": "OFRECE TU PROVISIÓN"
+        "activity": "OFRECE TU PROVISIÓN",
+        "block": "Simón de Cirene y la cruz",
+        "lead": "Pastor Raph",
+        "direction": "Entregar todo a Cristo y confiar en que toda provisión viene de Él",
+        "outcome": "Deje toda su provisión en la Cruz",
+        "tasks": {
+          "LOG": "Preparar el área de graduación",
+          "ADM": "Diríjase a la zona de graduación",
+          "KIT": "Preparar la cena",
+          "INT": "Reza por los viajeros",
+          "WOR": "Cante: Lista de juegos de fuego",
+          "HAK": "Mantener un ojo para posibles lesiones",
+          "TRB": "Únete a los viajeros",
+          "VOZ": "Reúne a los viajeros alrededor del fuego"
+        }
       }
     },
     {
@@ -4102,10 +6362,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada até a área da formatura"
+        "activity": "Caminhada até a área da formatura",
+        "block": "Formatura",
+        "lead": "Voz e Eventos",
+        "direction": "Caminhe junto com lanternas fora (Voz andando para trás com luzes brilhando em direção aos novos LGNDs)",
+        "outcome": "Eles não viram nada.",
+        "tasks": {
+          "LOG": "Prepare a área de graduação",
+          "ADM": "Traga as camisas para a área de entrega",
+          "KIT": "Preparar o Jantar",
+          "INT": "Rezar sobre as camisas",
+          "WOR": "Rezar sobre as camisas",
+          "HAK": "Junte-se aos viajantes",
+          "TRB": "Acenda as Tochas Tikki",
+          "VOZ": "Caminhe junto com lanternas fora (Voz andando para trás com luzes brilhando em direção aos novos LGNDs)"
+        }
       },
       "es": {
-        "activity": "Caminata hasta la zona de graduación"
+        "activity": "Caminata hasta la zona de graduación",
+        "block": "Graduación",
+        "lead": "Voz y eventos",
+        "direction": "Camina junto con las linternas apagadas (Voice caminando hacia atrás con luces que brillan hacia los nuevos LGNDs)",
+        "outcome": "No vieron nada.",
+        "tasks": {
+          "LOG": "Preparar el área de graduación",
+          "ADM": "Traiga las camisas al área de entrega",
+          "KIT": "Preparar la cena",
+          "INT": "Rezad sobre las camisas",
+          "WOR": "Rezad sobre las camisas",
+          "HAK": "Únete a los viajeros",
+          "TRB": "Enciende los Torches Tikki",
+          "VOZ": "Camina junto con las linternas apagadas (Voice caminando hacia atrás con luces que brillan hacia los nuevos LGNDs)"
+        }
       }
     },
     {
@@ -4150,10 +6438,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Apresentação da camisa"
+        "activity": "Apresentação da camisa",
+        "block": "Formatura",
+        "lead": "Líderes de tribo",
+        "direction": "Todos unidos; leia o nome de cada novo Lendário durante a apresentação.",
+        "outcome": "Celebrar o momento",
+        "tasks": {
+          "LOG": "Fique na fila para receber novos Legendários",
+          "ADM": "Fique na fila para receber novos Legendários",
+          "KIT": "Fique na fila para receber novos Legendários",
+          "INT": "Fique na fila para receber novos Legendários",
+          "WOR": "Fique na fila para receber novos Legendários",
+          "HAK": "Fique na fila para receber novos Legendários",
+          "TRB": "Celebrar o momento",
+          "VOZ": "Guia Novos Legenadrios"
+        }
       },
       "es": {
-        "activity": "Presentación de la camiseta"
+        "activity": "Presentación de la camiseta",
+        "block": "Graduación",
+        "lead": "Líderes de tribu",
+        "direction": "Todos unidos; lean el nombre de cada nuevo Legendario durante la presentación.",
+        "outcome": "Celebrar el momento",
+        "tasks": {
+          "LOG": "Manténgase en línea para recibir nuevos Legendarios",
+          "ADM": "Manténgase en línea para recibir nuevos Legendarios",
+          "KIT": "Manténgase en línea para recibir nuevos Legendarios",
+          "INT": "Manténgase en línea para recibir nuevos Legendarios",
+          "WOR": "Manténgase en línea para recibir nuevos Legendarios",
+          "HAK": "Manténgase en línea para recibir nuevos Legendarios",
+          "TRB": "Celebrar el momento",
+          "VOZ": "Guía Nuevo Legenadrios"
+        }
       }
     },
     {
@@ -4197,10 +6513,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "LEMA DOS LEGENDÁRIOS"
+        "activity": "LEMA DOS LEGENDÁRIOS",
+        "block": "Formatura",
+        "lead": "Vozes",
+        "direction": "Todas as equipes de apoio",
+        "outcome": "Sabei que depende de Deus",
+        "tasks": {
+          "LOG": "Prepare-se para iluminar o Banner",
+          "ADM": "Fique na fila para receber novos Legendários",
+          "KIT": "Fique na fila para receber novos Legendários",
+          "INT": "Fique na fila para receber novos Legendários",
+          "WOR": "Fique na fila para receber novos Legendários",
+          "HAK": "Fique na fila para receber novos Legendários",
+          "TRB": "Fique na fila para receber novos Legendários",
+          "VOZ": "Todas as equipes de apoio"
+        }
       },
       "es": {
-        "activity": "LEMA DE LOS LEGENDARIOS"
+        "activity": "LEMA DE LOS LEGENDARIOS",
+        "block": "Graduación",
+        "lead": "Voces",
+        "direction": "Todos los equipos que prestan apoyo",
+        "outcome": "Saber que depende de Dios",
+        "tasks": {
+          "LOG": "Prepárate para iluminar el Banner",
+          "ADM": "Manténgase en línea para recibir nuevos Legendarios",
+          "KIT": "Manténgase en línea para recibir nuevos Legendarios",
+          "INT": "Manténgase en línea para recibir nuevos Legendarios",
+          "WOR": "Manténgase en línea para recibir nuevos Legendarios",
+          "HAK": "Manténgase en línea para recibir nuevos Legendarios",
+          "TRB": "Manténgase en línea para recibir nuevos Legendarios",
+          "VOZ": "Todos los equipos que prestan apoyo"
+        }
       }
     },
     {
@@ -4245,10 +6589,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada até a Cena do Rei"
+        "activity": "Caminhada até a Cena do Rei",
+        "block": "A Cena do Rei e registro",
+        "lead": "Voz e Eventos",
+        "direction": "Caminhe junto com lanternas fora (Voz andando para trás com luzes brilhando em direção aos novos LGNDs)",
+        "outcome": "Não vêem nada até chegarem à área de boas-vindas.",
+        "tasks": {
+          "LOG": "Vai para o banquete.",
+          "ADM": "Vai para o banquete.",
+          "KIT": "Sirva o jantar",
+          "INT": "Vai para o banquete.",
+          "WOR": "Vai para o banquete.",
+          "HAK": "Vai para o banquete.",
+          "TRB": "Vai para o banquete.",
+          "VOZ": "Caminhe junto com lanternas fora (Voz andando para trás com luzes brilhando em direção aos novos LGNDs)"
+        }
       },
       "es": {
-        "activity": "Caminata hasta la Escena del Rey"
+        "activity": "Caminata hasta la Escena del Rey",
+        "block": "La Escena del Rey y registro",
+        "lead": "Voz y eventos",
+        "direction": "Camina junto con las linternas apagadas (Voice caminando hacia atrás con luces que brillan hacia los nuevos LGNDs)",
+        "outcome": "No ven nada hasta llegar a la zona de bienvenida",
+        "tasks": {
+          "LOG": "Cabeza a la fiesta",
+          "ADM": "Cabeza a la fiesta",
+          "KIT": "Servir la cena",
+          "INT": "Cabeza a la fiesta",
+          "WOR": "Cabeza a la fiesta",
+          "HAK": "Cabeza a la fiesta",
+          "TRB": "Cabeza a la fiesta",
+          "VOZ": "Camina junto con las linternas apagadas (Voice caminando hacia atrás con luces que brillan hacia los nuevos LGNDs)"
+        }
       }
     },
     {
@@ -4292,10 +6664,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Banquete do Rei"
+        "activity": "Banquete do Rei",
+        "block": "A Cena do Rei e registro",
+        "lead": "Secreto",
+        "direction": "Estejam prontos antes que os Viajantes cheguem.",
+        "outcome": "Não atrase o jantar.",
+        "tasks": {
+          "LOG": "Janta com todos.",
+          "ADM": "Janta com todos.",
+          "KIT": "Sirva o jantar",
+          "INT": "Janta com todos.",
+          "WOR": "Janta com todos.",
+          "HAK": "Janta com todos.",
+          "TRB": "Janta com todos.",
+          "VOZ": "Janta com todos."
+        }
       },
       "es": {
-        "activity": "Banquete del Rey"
+        "activity": "Banquete del Rey",
+        "block": "La Escena del Rey y registro",
+        "lead": "Secreto",
+        "direction": "Prepárate antes de que lleguen los Viajeros",
+        "outcome": "No demore la cena",
+        "tasks": {
+          "LOG": "Cena con todos.",
+          "ADM": "Cena con todos.",
+          "KIT": "Servir la cena",
+          "INT": "Cena con todos.",
+          "WOR": "Cena con todos.",
+          "HAK": "Cena con todos.",
+          "TRB": "Cena con todos.",
+          "VOZ": "Cena con todos."
+        }
       }
     },
     {
@@ -4341,10 +6741,40 @@
         "flag": "Runs inside the King's Feast (00:00–02:00). Kept as a parallel cue."
       },
       "pt-BR": {
-        "activity": "Vídeo da equipe de mídia"
+        "activity": "Vídeo da equipe de mídia",
+        "block": "A Cena do Rei e registro",
+        "lead": "Equipe de mídia",
+        "direction": "Pedir a todos que se concentrem na Tela",
+        "outcome": "Reviver a experiência",
+        "flag": "Ocorre durante o Banquete do Rei (00:00–02:00). Mantida como atividade paralela.",
+        "tasks": {
+          "LOG": "Assista ao vídeo",
+          "ADM": "Assista ao vídeo",
+          "KIT": "Assista ao vídeo",
+          "INT": "Assista ao vídeo",
+          "WOR": "Assista ao vídeo",
+          "HAK": "Assista ao vídeo",
+          "TRB": "Assista ao vídeo",
+          "VOZ": "Assista ao vídeo"
+        }
       },
       "es": {
-        "activity": "Video del equipo de medios"
+        "activity": "Video del equipo de medios",
+        "block": "La Escena del Rey y registro",
+        "lead": "Equipo de medios",
+        "direction": "Pida a todos que se centren en la pantalla",
+        "outcome": "Revivir la experiencia",
+        "flag": "Se realiza durante el Banquete del Rey (00:00–02:00). Se mantiene como actividad paralela.",
+        "tasks": {
+          "LOG": "Ver vídeo",
+          "ADM": "Ver vídeo",
+          "KIT": "Ver vídeo",
+          "INT": "Ver vídeo",
+          "WOR": "Ver vídeo",
+          "HAK": "Ver vídeo",
+          "TRB": "Ver vídeo",
+          "VOZ": "Ver vídeo"
+        }
       }
     },
     {
@@ -4388,10 +6818,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Entrega de bonés, broches e distintivos e registro oficial dos novos Legendários"
+        "activity": "Entrega de bonés, broches e distintivos e registro oficial dos novos Legendários",
+        "block": "A Cena do Rei e registro",
+        "lead": "ADM",
+        "direction": "Registre todos os viajantes no livro com seu número Legendário",
+        "outcome": "Registre-se pela família",
+        "tasks": {
+          "LOG": "Ajuda Admin configurar a área para entregar chapéus",
+          "ADM": "Registre-se pela família",
+          "KIT": "Área secreta limpa",
+          "INT": "Finisehd para o dia",
+          "WOR": "Finisehd para o dia",
+          "HAK": "Finisehd para o dia",
+          "TRB": "Finisehd para o dia",
+          "VOZ": "Finisehd para o dia"
+        }
       },
       "es": {
-        "activity": "Entrega de gorras, pines y parches y registro oficial de los nuevos Legendarios"
+        "activity": "Entrega de gorras, pines y parches y registro oficial de los nuevos Legendarios",
+        "block": "La Escena del Rey y registro",
+        "lead": "ADM",
+        "direction": "Registrar a todos los viajeros en el libro con su número Legendario",
+        "outcome": "Registro de la familia",
+        "tasks": {
+          "LOG": "Ayuda Admin establecer el área para entregar sombreros",
+          "ADM": "Registro de la familia",
+          "KIT": "Área secreta limpia",
+          "INT": "Finisehd para el día",
+          "WOR": "Finisehd para el día",
+          "HAK": "Finisehd para el día",
+          "TRB": "Finisehd para el día",
+          "VOZ": "Finisehd para el día"
+        }
       }
     },
     {
@@ -4435,10 +6893,36 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Montar o acampamento e dormir"
+        "activity": "Montar o acampamento e dormir",
+        "block": "A Cena do Rei e registro",
+        "lead": "Voz",
+        "direction": "Vai descansar porque ainda temos um grande dia amanhã (Nada mudou)",
+        "tasks": {
+          "LOG": "Repouso",
+          "ADM": "Repouso",
+          "KIT": "Repouso",
+          "INT": "Repouso",
+          "WOR": "Repouso",
+          "HAK": "Repouso",
+          "TRB": "Repouso",
+          "VOZ": "Vai descansar porque ainda temos um grande dia amanhã (Nada mudou)"
+        }
       },
       "es": {
-        "activity": "Montar el campamento y dormir"
+        "activity": "Montar el campamento y dormir",
+        "block": "La Escena del Rey y registro",
+        "lead": "Voz",
+        "direction": "Descanse porque todavía tenemos un gran día mañana (Nada cambiado)",
+        "tasks": {
+          "LOG": "Descanso",
+          "ADM": "Descanso",
+          "KIT": "Descanso",
+          "INT": "Descanso",
+          "WOR": "Descanso",
+          "HAK": "Descanso",
+          "TRB": "Descanso",
+          "VOZ": "Descanse porque todavía tenemos un gran día mañana (Nada cambiado)"
+        }
       }
     },
     {
@@ -4483,10 +6967,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Reunião de alinhamento"
+        "activity": "Reunião de alinhamento",
+        "block": "Desmontagem e partida",
+        "lead": "Directores",
+        "direction": "Fale sobre o dia",
+        "outcome": "Chegar a horas.",
+        "tasks": {
+          "LOG": "Participar na reunião",
+          "ADM": "Participar na reunião",
+          "KIT": "Participar na reunião",
+          "INT": "Participar na reunião",
+          "WOR": "Participar na reunião",
+          "HAK": "Participar na reunião",
+          "TRB": "Participar na reunião",
+          "VOZ": "Participar na reunião"
+        }
       },
       "es": {
-        "activity": "Reunión de coordinación"
+        "activity": "Reunión de coordinación",
+        "block": "Desmontaje y salida",
+        "lead": "Directores",
+        "direction": "Habla sobre el día",
+        "outcome": "Con el tiempo",
+        "tasks": {
+          "LOG": "Asistir a la reunión",
+          "ADM": "Asistir a la reunión",
+          "KIT": "Asistir a la reunión",
+          "INT": "Asistir a la reunión",
+          "WOR": "Asistir a la reunión",
+          "HAK": "Asistir a la reunión",
+          "TRB": "Asistir a la reunión",
+          "VOZ": "Asistir a la reunión"
+        }
       }
     },
     {
@@ -4531,10 +7043,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Concluir a limpeza geral do acampamento"
+        "activity": "Concluir a limpeza geral do acampamento",
+        "block": "Desmontagem e partida",
+        "lead": "Eventos e Voz",
+        "direction": "Arruma tudo e deixa o lugar melhor do que o encontrámos.",
+        "outcome": "Tudo limpo e pronto para sair a tempo",
+        "tasks": {
+          "LOG": "Prepare-se para as atividades do dia 4",
+          "ADM": "Prepare-se para as atividades do dia 4",
+          "KIT": "Prepare-se para as atividades do dia 4",
+          "INT": "Prepare-se para as atividades do dia 4",
+          "WOR": "Prepare-se para as atividades do dia 4",
+          "HAK": "Prepare-se para as atividades do dia 4",
+          "TRB": "Prepare-se para as atividades do dia 4",
+          "VOZ": "Tudo limpo e pronto para sair a tempo"
+        }
       },
       "es": {
-        "activity": "Completar la limpieza general del campamento"
+        "activity": "Completar la limpieza general del campamento",
+        "block": "Desmontaje y salida",
+        "lead": "Eventos y Voz",
+        "direction": "Empaca todo y deja el lugar mejor de lo que lo encontramos",
+        "outcome": "Todo limpio y listo para salir a tiempo",
+        "tasks": {
+          "LOG": "Prepárate para el día 4 actividades",
+          "ADM": "Prepárate para el día 4 actividades",
+          "KIT": "Prepárate para el día 4 actividades",
+          "INT": "Prepárate para el día 4 actividades",
+          "WOR": "Prepárate para el día 4 actividades",
+          "HAK": "Prepárate para el día 4 actividades",
+          "TRB": "Prepárate para el día 4 actividades",
+          "VOZ": "Todo limpio y listo para salir a tiempo"
+        }
       }
     },
     {
@@ -4579,10 +7119,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Café da manhã e cumprimentos"
+        "activity": "Café da manhã e cumprimentos",
+        "block": "Desmontagem e partida",
+        "lead": "Secreto",
+        "direction": "Pode receber ajuda da Logística e Mídia, se necessário",
+        "outcome": "Trabalhar em equipe",
+        "tasks": {
+          "LOG": "Ajudar qualquer pessoa que precise de apoio",
+          "ADM": "Ajudar qualquer pessoa que precise de apoio",
+          "KIT": "Pode receber ajuda da Logística e Mídia, se necessário",
+          "INT": "Ajudar qualquer pessoa que precise de apoio",
+          "WOR": "Ajudar qualquer pessoa que precise de apoio",
+          "HAK": "Ajudar qualquer pessoa que precise de apoio",
+          "TRB": "Ajudar qualquer pessoa que precise de apoio",
+          "VOZ": "Ajudar qualquer pessoa que precise de apoio"
+        }
       },
       "es": {
-        "activity": "Desayuno y saludos"
+        "activity": "Desayuno y saludos",
+        "block": "Desmontaje y salida",
+        "lead": "Secreto",
+        "direction": "Puede recibir ayuda de Logística y Medios de Comunicación si es necesario",
+        "outcome": "Trabajar como equipo",
+        "tasks": {
+          "LOG": "Ayuda a cualquier persona que necesite apoyo",
+          "ADM": "Ayuda a cualquier persona que necesite apoyo",
+          "KIT": "Puede recibir ayuda de Logística y Medios de Comunicación si es necesario",
+          "INT": "Ayuda a cualquier persona que necesite apoyo",
+          "WOR": "Ayuda a cualquier persona que necesite apoyo",
+          "HAK": "Ayuda a cualquier persona que necesite apoyo",
+          "TRB": "Ayuda a cualquier persona que necesite apoyo",
+          "VOZ": "Ayuda a cualquier persona que necesite apoyo"
+        }
       }
     },
     {
@@ -4628,10 +7196,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Mensagem da manhã: O que acontece na montanha fica na montanha. Expansão e Manifesto"
+        "activity": "Mensagem da manhã: O que acontece na montanha fica na montanha. Expansão e Manifesto",
+        "block": "Desmontagem e partida",
+        "lead": "Pastor Elias",
+        "direction": "Dependemos de todos para manter o movimento em frente.",
+        "outcome": "Retorno ao serviço",
+        "tasks": {
+          "LOG": "Participar na reunião",
+          "ADM": "Participar na reunião. trazer o manifesto",
+          "KIT": "Participar na reunião",
+          "INT": "Participar na reunião",
+          "WOR": "Participar na reunião",
+          "HAK": "Participar na reunião",
+          "TRB": "Participar na reunião",
+          "VOZ": "Participar na reunião"
+        }
       },
       "es": {
-        "activity": "Mensaje de la mañana: Lo que sucede en la montaña se queda en la montaña. Expansión y Manifiesto"
+        "activity": "Mensaje de la mañana: Lo que sucede en la montaña se queda en la montaña. Expansión y Manifiesto",
+        "block": "Desmontaje y salida",
+        "lead": "Pastor Elias",
+        "direction": "Dependemos de todos para mantener el movimiento adelante",
+        "outcome": "Volver a servir",
+        "tasks": {
+          "LOG": "Asistir a la reunión",
+          "ADM": "Asistir a la reunión. traer el manifiesto",
+          "KIT": "Asistir a la reunión",
+          "INT": "Asistir a la reunión",
+          "WOR": "Asistir a la reunión",
+          "HAK": "Asistir a la reunión",
+          "TRB": "Asistir a la reunión",
+          "VOZ": "Asistir a la reunión"
+        }
       }
     },
     {
@@ -4676,10 +7272,36 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Foto dos Legendários"
+        "activity": "Foto dos Legendários",
+        "block": "Desmontagem e partida",
+        "lead": "Mídia",
+        "direction": "Por meio",
+        "tasks": {
+          "LOG": "Esteja atento às fotos",
+          "ADM": "Esteja atento às fotos",
+          "KIT": "Esteja atento às fotos",
+          "INT": "Esteja atento às fotos",
+          "WOR": "Esteja atento às fotos",
+          "HAK": "Esteja atento às fotos",
+          "TRB": "Esteja atento às fotos",
+          "VOZ": "Esteja atento às fotos"
+        }
       },
       "es": {
-        "activity": "Foto de los Legendarios"
+        "activity": "Foto de los Legendarios",
+        "block": "Desmontaje y salida",
+        "lead": "Medios",
+        "direction": "Por medios de comunicación",
+        "tasks": {
+          "LOG": "Estar atento a las fotos",
+          "ADM": "Estar atento a las fotos",
+          "KIT": "Estar atento a las fotos",
+          "INT": "Estar atento a las fotos",
+          "WOR": "Estar atento a las fotos",
+          "HAK": "Estar atento a las fotos",
+          "TRB": "Estar atento a las fotos",
+          "VOZ": "Estar atento a las fotos"
+        }
       }
     },
     {
@@ -4724,10 +7346,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Limpeza geral do acampamento com todos ajudando a guardar mesas e cadeiras"
+        "activity": "Limpeza geral do acampamento com todos ajudando a guardar mesas e cadeiras",
+        "block": "Desmontagem e partida",
+        "lead": "Todos os Legendários",
+        "direction": "Fá-lo com excelência",
+        "outcome": "Deixa o lugar melhor do que o encontrámos.",
+        "tasks": {
+          "LOG": "Prepara tudo.",
+          "ADM": "Prepara tudo.",
+          "KIT": "Prepara tudo.",
+          "INT": "Prepara tudo.",
+          "WOR": "Prepara tudo.",
+          "HAK": "Prepara tudo.",
+          "TRB": "Prepara tudo.",
+          "VOZ": "Prepara tudo."
+        }
       },
       "es": {
-        "activity": "Limpieza general del campamento con todos ayudando a guardar mesas y sillas"
+        "activity": "Limpieza general del campamento con todos ayudando a guardar mesas y sillas",
+        "block": "Desmontaje y salida",
+        "lead": "Todos los Legendarios",
+        "direction": "Hazlo con excelencia",
+        "outcome": "Deja el lugar mejor de lo que lo encontramos",
+        "tasks": {
+          "LOG": "Prepárate todo.",
+          "ADM": "Prepárate todo.",
+          "KIT": "Prepárate todo.",
+          "INT": "Prepárate todo.",
+          "WOR": "Prepárate todo.",
+          "HAK": "Prepárate todo.",
+          "TRB": "Prepárate todo.",
+          "VOZ": "Prepárate todo."
+        }
       }
     },
     {
@@ -4772,10 +7422,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Caminhada até os ônibus e ensinamento"
+        "activity": "Caminhada até os ônibus e ensinamento",
+        "block": "Desmontagem e partida",
+        "lead": "Eventos e Intercessão",
+        "direction": "Nada mudou",
+        "outcome": "Partida a tempo",
+        "tasks": {
+          "LOG": "Partida a tempo",
+          "ADM": "Partida a tempo",
+          "KIT": "Partida a tempo",
+          "INT": "Partida a tempo",
+          "WOR": "Partida a tempo",
+          "HAK": "Partida a tempo",
+          "TRB": "Partida a tempo",
+          "VOZ": "Partida a tempo"
+        }
       },
       "es": {
-        "activity": "Caminata hasta los autobuses y enseñanza"
+        "activity": "Caminata hasta los autobuses y enseñanza",
+        "block": "Desmontaje y salida",
+        "lead": "Eventos e Intercesión",
+        "direction": "Nada cambió",
+        "outcome": "Salida a tiempo",
+        "tasks": {
+          "LOG": "Salida a tiempo",
+          "ADM": "Salida a tiempo",
+          "KIT": "Salida a tiempo",
+          "INT": "Salida a tiempo",
+          "WOR": "Salida a tiempo",
+          "HAK": "Salida a tiempo",
+          "TRB": "Salida a tiempo",
+          "VOZ": "Salida a tiempo"
+        }
       }
     },
     {
@@ -4820,10 +7498,40 @@
         "flag": "Source reads 10:30–10:30 with a 15-minute duration. End set to 10:45. The source still starts Travel to the Welcome area at 10:30, so boarding and travel overlap by 15 minutes — confirm the departure time."
       },
       "pt-BR": {
-        "activity": "Embarcar nos ônibus"
+        "activity": "Embarcar nos ônibus",
+        "block": "Desmontagem e partida",
+        "lead": "Eventos",
+        "direction": "Seja eficiente para evitar atrasos",
+        "outcome": "Partida a tempo",
+        "flag": "O original indica 10:30–10:30 com duração de 15 minutos. O fim foi ajustado para 10:45. No original, o deslocamento à recepção começa às 10:30, então há 15 minutos de sobreposição com o embarque. Confirme a hora de partida.",
+        "tasks": {
+          "LOG": "Partida a tempo",
+          "ADM": "Partida a tempo",
+          "KIT": "Partida a tempo",
+          "INT": "Partida a tempo",
+          "WOR": "Partida a tempo",
+          "HAK": "Partida a tempo",
+          "TRB": "Reunir os testemunhos e enviar ao Director",
+          "VOZ": "Partida a tempo"
+        }
       },
       "es": {
-        "activity": "Subir a los autobuses"
+        "activity": "Subir a los autobuses",
+        "block": "Desmontaje y salida",
+        "lead": "Eventos",
+        "direction": "Ser eficiente para evitar demoras",
+        "outcome": "Salida a tiempo",
+        "flag": "El original indica 10:30–10:30 con una duración de 15 minutos. La hora de fin se ajustó a las 10:45. En el original, el traslado a la recepción empieza a las 10:30, por lo que se superpone 15 minutos con el embarque. Confirma la hora de salida.",
+        "tasks": {
+          "LOG": "Salida a tiempo",
+          "ADM": "Salida a tiempo",
+          "KIT": "Salida a tiempo",
+          "INT": "Salida a tiempo",
+          "WOR": "Salida a tiempo",
+          "HAK": "Salida a tiempo",
+          "TRB": "Reunir testimonios y enviar al Director",
+          "VOZ": "Salida a tiempo"
+        }
       }
     },
     {
@@ -4868,10 +7576,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Deslocamento até a área de boas-vindas"
+        "activity": "Deslocamento até a área de boas-vindas",
+        "block": "Retorno e celebração de boas-vindas",
+        "lead": "Eventos",
+        "direction": "Líderes de tribo: compartilhar testemunhos e praticar o lema.",
+        "outcome": "Histórias dignas de serem contadas",
+        "tasks": {
+          "LOG": "Dirija com segurança",
+          "ADM": "Certifique-se de que o ônibus não conduz muito rápido",
+          "KIT": "Dirija com segurança",
+          "INT": "Dirija com segurança",
+          "WOR": "Dirija com segurança",
+          "HAK": "Dirija com segurança",
+          "TRB": "Reunir os testemunhos e enviar ao Director",
+          "VOZ": "Dirija com segurança"
+        }
       },
       "es": {
-        "activity": "Traslado a la zona de bienvenida"
+        "activity": "Traslado a la zona de bienvenida",
+        "block": "Regreso y celebración de bienvenida",
+        "lead": "Eventos",
+        "direction": "Líderes de tribu: compartir testimonios y practicar el lema.",
+        "outcome": "Historias dignas de ser contadas",
+        "tasks": {
+          "LOG": "Conduzca con seguridad",
+          "ADM": "Asegúrese de que el autobús no conduce demasiado rápido",
+          "KIT": "Conduzca con seguridad",
+          "INT": "Conduzca con seguridad",
+          "WOR": "Conduzca con seguridad",
+          "HAK": "Conduzca con seguridad",
+          "TRB": "Reunir testimonios y enviar al Director",
+          "VOZ": "Conduzca con seguridad"
+        }
       }
     },
     {
@@ -4916,10 +7652,36 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Chegada à recepção e alinhamento das famílias"
+        "activity": "Chegada à recepção e alinhamento das famílias",
+        "block": "Retorno e celebração de boas-vindas",
+        "lead": "Eventos e Voz",
+        "direction": "Coordenação de Eventos e líderes de tribo",
+        "tasks": {
+          "LOG": "Entra na igreja.",
+          "ADM": "Entra na igreja.",
+          "KIT": "Entra na igreja.",
+          "INT": "Entra na igreja.",
+          "WOR": "Entra na igreja.",
+          "HAK": "Entra na igreja.",
+          "TRB": "Reunir os testemunhos e enviar ao Director",
+          "VOZ": "Fique com os viajantes, prepare-os para entrar na igreja"
+        }
       },
       "es": {
-        "activity": "Llegada a la recepción y formación de las familias"
+        "activity": "Llegada a la recepción y formación de las familias",
+        "block": "Regreso y celebración de bienvenida",
+        "lead": "Eventos y Voz",
+        "direction": "Coordinación de Eventos y líderes de tribu",
+        "tasks": {
+          "LOG": "Entra en la iglesia",
+          "ADM": "Entra en la iglesia",
+          "KIT": "Entra en la iglesia",
+          "INT": "Entra en la iglesia",
+          "WOR": "Entra en la iglesia",
+          "HAK": "Entra en la iglesia",
+          "TRB": "Reunir testimonios y enviar al Director",
+          "VOZ": "Quédate con los viajeros, prepárate para entrar en la iglesia"
+        }
       }
     },
     {
@@ -4963,10 +7725,36 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Mensagem: A transformação continua. O mundo não mudou."
+        "activity": "Mensagem: A transformação continua. O mundo não mudou.",
+        "block": "Retorno e celebração de boas-vindas",
+        "lead": "Pastor Napoleão",
+        "outcome": "Eles estão prontos para os desafios que vão enfrentar",
+        "tasks": {
+          "LOG": "Entra na igreja.",
+          "ADM": "Entra na igreja.",
+          "KIT": "Entra na igreja.",
+          "INT": "Entra na igreja.",
+          "WOR": "Entra na igreja.",
+          "HAK": "Entra na igreja.",
+          "TRB": "Participar da Cerimônia",
+          "VOZ": "Entra na igreja."
+        }
       },
       "es": {
-        "activity": "Mensaje: La transformación continúa. El mundo no ha cambiado."
+        "activity": "Mensaje: La transformación continúa. El mundo no ha cambiado.",
+        "block": "Regreso y celebración de bienvenida",
+        "lead": "Pastor Napoleão",
+        "outcome": "Están listos para los desafíos que encontrarán",
+        "tasks": {
+          "LOG": "Entra en la iglesia",
+          "ADM": "Entra en la iglesia",
+          "KIT": "Entra en la iglesia",
+          "INT": "Entra en la iglesia",
+          "WOR": "Entra en la iglesia",
+          "HAK": "Entra en la iglesia",
+          "TRB": "Participar en la Ceremonia",
+          "VOZ": "Entra en la iglesia"
+        }
       }
     },
     {
@@ -5011,10 +7799,36 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Entrada na recepção"
+        "activity": "Entrada na recepção",
+        "block": "Retorno e celebração de boas-vindas",
+        "lead": "Eventos",
+        "direction": "Bem formado",
+        "tasks": {
+          "LOG": "Participar da Cerimônia",
+          "ADM": "Participar da Cerimônia",
+          "KIT": "Participar da Cerimônia",
+          "INT": "Participar da Cerimônia",
+          "WOR": "Participar da Cerimônia",
+          "HAK": "Participar da Cerimônia",
+          "TRB": "Participar da Cerimônia",
+          "VOZ": "Participar da Cerimônia"
+        }
       },
       "es": {
-        "activity": "Entrada a la recepción"
+        "activity": "Entrada a la recepción",
+        "block": "Regreso y celebración de bienvenida",
+        "lead": "Eventos",
+        "direction": "Bien formado",
+        "tasks": {
+          "LOG": "Participar en la Ceremonia",
+          "ADM": "Participar en la Ceremonia",
+          "KIT": "Participar en la Ceremonia",
+          "INT": "Participar en la Ceremonia",
+          "WOR": "Participar en la Ceremonia",
+          "HAK": "Participar en la Ceremonia",
+          "TRB": "Participar en la Ceremonia",
+          "VOZ": "Participar en la Ceremonia"
+        }
       }
     },
     {
@@ -5059,10 +7873,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Celebração dos novos Legendários"
+        "activity": "Celebração dos novos Legendários",
+        "block": "Retorno e celebração de boas-vindas",
+        "lead": "Pastor Elias",
+        "direction": "Directores / ministério",
+        "outcome": "Famílias chorando lágrimas de alegria",
+        "tasks": {
+          "LOG": "Participar da Cerimônia",
+          "ADM": "Participar da Cerimônia",
+          "KIT": "Participar da Cerimônia",
+          "INT": "Participar da Cerimônia",
+          "WOR": "Participar da Cerimônia",
+          "HAK": "Participar da Cerimônia",
+          "TRB": "Participar da Cerimônia",
+          "VOZ": "Participar da Cerimônia"
+        }
       },
       "es": {
-        "activity": "Celebración de los nuevos Legendarios"
+        "activity": "Celebración de los nuevos Legendarios",
+        "block": "Regreso y celebración de bienvenida",
+        "lead": "Pastor Elias",
+        "direction": "Directores / ministerio",
+        "outcome": "Familias llorando lágrimas de alegría",
+        "tasks": {
+          "LOG": "Participar en la Ceremonia",
+          "ADM": "Participar en la Ceremonia",
+          "KIT": "Participar en la Ceremonia",
+          "INT": "Participar en la Ceremonia",
+          "WOR": "Participar en la Ceremonia",
+          "HAK": "Participar en la Ceremonia",
+          "TRB": "Participar en la Ceremonia",
+          "VOZ": "Participar en la Ceremonia"
+        }
       }
     },
     {
@@ -5106,10 +7948,38 @@
         "flag": ""
       },
       "pt-BR": {
-        "activity": "Devolução dos pertences pessoais"
+        "activity": "Devolução dos pertences pessoais",
+        "block": "Retorno e celebração de boas-vindas",
+        "lead": "ADM",
+        "direction": "ADM",
+        "outcome": "Devolver todos os pertences",
+        "tasks": {
+          "LOG": "Ajude a limpar e organizar a igreja",
+          "ADM": "Devolver todos os pertences",
+          "KIT": "Ajude a limpar e organizar a igreja",
+          "INT": "Ajude a limpar e organizar a igreja",
+          "WOR": "Ajude a limpar e organizar a igreja",
+          "HAK": "Ajude a limpar e organizar a igreja",
+          "TRB": "Devolver todos os pertences",
+          "VOZ": "Ajude a limpar e organizar a igreja"
+        }
       },
       "es": {
-        "activity": "Devolución de las pertenencias personales"
+        "activity": "Devolución de las pertenencias personales",
+        "block": "Regreso y celebración de bienvenida",
+        "lead": "ADM",
+        "direction": "ADM",
+        "outcome": "Devolver todas las pertenencias",
+        "tasks": {
+          "LOG": "Ayuda a limpiar y organizar la iglesia",
+          "ADM": "Devolver todas las pertenencias",
+          "KIT": "Ayuda a limpiar y organizar la iglesia",
+          "INT": "Ayuda a limpiar y organizar la iglesia",
+          "WOR": "Ayuda a limpiar y organizar la iglesia",
+          "HAK": "Ayuda a limpiar y organizar la iglesia",
+          "TRB": "Devolver todas las pertenencias",
+          "VOZ": "Ayuda a limpiar y organizar la iglesia"
+        }
       }
     }
   ]

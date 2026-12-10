@@ -8,6 +8,7 @@
   var D = null;
   var translations = window.RUNDOWN_I18N;
   var lang = get("language", "en");
+  if (!Object.hasOwn(translations, lang)) lang = "en";
   var theme = get("theme", "dark");
   var myDept = get("myDept", "all");
   var onlyMine = get("onlyMine", "0") === "1";
@@ -24,8 +25,9 @@
   function $$(s) { return Array.prototype.slice.call(document.querySelectorAll(s)); }
   function esc(s) { return String(s == null ? "" : s).replace(/[&<>"]/g, function (c) {
     return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
-  function t(k) { return translations[lang][k] || translations.en[k] || D.ui.en[k] || k; }
-  function activityTitle(cue) { return (cue[lang] || cue.en).activity; }
+  function t(k) { return translations[lang][k] || translations.en[k] || (D && D.ui.en[k]) || k; }
+  function cueText(cue, field) { return cue[lang]?.[field] ?? cue.en[field]; }
+  function activityTitle(cue) { return cueText(cue, "activity"); }
   function sectionName(key) { return (translations[lang].types || {})[key] || D.sections[key].en; }
   function deptName(c) { return D.depts[c] ? ((translations[lang].teams || {})[c] || D.depts[c].en) : c; }
 
@@ -57,17 +59,16 @@
   }
 
   /* ---------- boot ---------- */
-  fetch("data/rundown.json?v=9", { cache: "no-cache" })
+  fetch("data/rundown.json?v=10", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (j) { D = j; init(); })
     .catch(function (e) {
-      $("#boot").innerHTML = '<div class="boot-in"><p>Load error</p><span style="background:none;' +
-        'color:#AFC0D6;font-family:Barlow;height:auto;font-size:13px;letter-spacing:0">' +
-        esc(e.message) + "</span></div>";
+      document.documentElement.lang = lang;
+      console.error(e);
+      $("#boot").textContent = t("load_error");
     });
 
   function init() {
-    if (!Object.hasOwn(translations, lang)) lang = "en";
     document.body.dataset.theme = theme;
     $("#nightBtn").setAttribute("aria-pressed", theme === "night");
     document.querySelector('meta[name="theme-color"]').setAttribute("content", theme === "night" ? "#11151a" : "#f7f8fa");
@@ -83,7 +84,11 @@
 
   function buildStatic() {
     document.documentElement.lang = lang;
-    $("#languageSel").value = lang;
+    $$("[data-language]").forEach(function (button) {
+      button.setAttribute("aria-pressed", String(button.dataset.language === lang));
+    });
+    document.title = t("app_title");
+    document.querySelector('meta[name="description"]').content = t("app_description");
     $$("[data-i18n]").forEach(function (element) {
       element.textContent = t(element.dataset.i18n);
     });
@@ -153,11 +158,11 @@
     var seen = [], sel = $("#blockSel"), cur = state.block;
     D.cues.forEach(function (c) {
       if (state.day !== "all" && String(c.day) !== state.day) return;
-      if (seen.indexOf(c.en.block) < 0) seen.push(c.en.block);
+      if (!seen.some(function (entry) { return entry.en.block === c.en.block; })) seen.push(c);
     });
     sel.innerHTML = '<option value="all">' + esc(t("all_moments")) + "</option>" +
-      seen.map(function (b) { return '<option value="' + esc(b) + '">' + esc(b) + "</option>"; }).join("");
-    sel.value = seen.indexOf(cur) >= 0 ? cur : "all";
+      seen.map(function (c) { return '<option value="' + esc(c.en.block) + '">' + esc(cueText(c, "block")) + "</option>"; }).join("");
+    sel.value = seen.some(function (c) { return c.en.block === cur; }) ? cur : "all";
     state.block = sel.value;
   }
 
@@ -170,9 +175,10 @@
     if (state.block !== "all" && c.en.block !== state.block) return false;
     if (state.secs.length && state.secs.indexOf(c.section) < 0) return false;
     if (state.q) {
-      var hay = [activityTitle(c), c.en.activity, c.en.lead, c.en.direction, c.en.outcome,
-        c.en.block, c.en.section, sectionName(c.section), c.ref].concat(
-        Object.keys(c.tasks).map(function (k) { return c.tasks[k]; })).join(" ").toLowerCase();
+      var fields = ["activity", "lead", "direction", "outcome", "block", "flag"];
+      var hay = fields.flatMap(function (field) { return [cueText(c, field), c.en[field]]; })
+        .concat(sectionName(c.section), c.en.section, c.ref, Object.values(c.tasks),
+          Object.values(cueText(c, "tasks") || {})).join(" ").toLowerCase();
       if (hay.indexOf(state.q) < 0) return false;
     }
     return true;
@@ -190,7 +196,7 @@
       if (c.en.block !== curBlock) {
         curBlock = c.en.block;
         var bl = rows.filter(function (x) { return x.day === c.day && x.en.block === curBlock; });
-        html += '<div class="blkhd"><h2>' + esc(curBlock) + "</h2><em>" +
+        html += '<div class="blkhd"><h2>' + esc(cueText(c, "block")) + "</h2><em>" +
           esc(shift(bl[0].start, delay)) + " – " +
           esc(shift(bl[bl.length - 1].end, delay)) + "</em></div>";
       }
@@ -220,25 +226,28 @@
   }
 
   function cueHTML(c) {
-    var L = c.en, isMine = mine(c);
+    var isMine = mine(c);
+    var localizedTasks = cueText(c, "tasks") || c.tasks;
+    var flagText = cueText(c, "flag");
     var tags = c.depts.map(function (d) {
       return '<span class="tag team-tag' + (d === myDept ? ' own' : '') +
         '" style="background:' + D.depts[d].color + '">' + esc(deptName(d)) + '</span>';
     }).join('');
     var job = isMine ? '<div class="job"><b>' + esc(t('your_job')).toUpperCase() +
-      '</b>' + esc(c.tasks[myDept] || t('no_task')) + '</div>' : '';
+      '</b>' + esc(localizedTasks[myDept] || t('no_task')) + '</div>' : '';
     var dl = '<dl>';
-    [['lead',L.lead],['direction',L.direction],['outcome',L.outcome]].forEach(function (item) {
-      if (item[1]) dl += '<div><dt>' + esc(t(item[0])) + '</dt><dd>' + esc(item[1]) + '</dd></div>';
+    ["lead", "direction", "outcome"].forEach(function (field) {
+      var text = cueText(c, field);
+      if (text) dl += '<div><dt>' + esc(t(field)) + '</dt><dd>' + esc(text) + '</dd></div>';
     });
     dl += '</dl>';
     var tasks = Object.keys(c.tasks).map(function (k) {
       return '<div class="trow' + (k === myDept ? ' own' : '') + '"><span class="tag" style="background:' +
-        D.depts[k].color + '">' + esc(deptName(k)) + '</span><p>' + esc(c.tasks[k]) + '</p></div>';
+        D.depts[k].color + '">' + esc(deptName(k)) + '</span><p>' + esc(localizedTasks[k]) + '</p></div>';
     }).join('');
     var teamBlock = tasks ? '<div class="teams"><b>' + esc(t('team_tasks')).toUpperCase() +
       '</b><div class="teams-grid">' + tasks + '</div></div>' : '';
-    var flag = L.flag ? '<div class="flag"><b>' + esc(t('check')) + '</b>' + esc(L.flag) + '</div>' : '';
+    var flag = flagText ? '<div class="flag"><b>' + esc(t('check')) + '</b>' + esc(flagText) + '</div>' : '';
     return '<article class="cue' + (isMine ? ' is-mine' : '') + '" data-ref="' + esc(c.ref) +
       '" data-abs="' + c.absStart + '" data-absend="' + c.absEnd + '">' +
       '<div class="cue-hd">' +
@@ -437,11 +446,11 @@
       if (tick) {
         ev.stopPropagation();
         var ref = tick.closest(".cue").dataset.ref;
+        var index = D.cues.findIndex(function (cue) { return cue.ref === ref; });
         if (done[ref]) {
-          delete done[ref];
+          D.cues.slice(index).forEach(function (cue) { delete done[cue.ref]; });
         } else {
-          var last = D.cues.findIndex(function (cue) { return cue.ref === ref; });
-          D.cues.slice(0, last + 1).forEach(function (cue) { done[cue.ref] = 1; });
+          D.cues.slice(0, index + 1).forEach(function (cue) { done[cue.ref] = 1; });
         }
         set("done", JSON.stringify(done));
         renderProgress();
@@ -459,13 +468,16 @@
       if (ev.target.closest("[data-close]")) { $("#sheet").hidden = true; return; }
     });
 
-    $("#languageSel").addEventListener("change", function (e) {
-      lang = e.target.value;
-      set("language", lang);
-      buildStatic();
-      renderDelayBar();
-      render();
-      syncPull();
+    $$("[data-language]").forEach(function (button) {
+      button.addEventListener("click", function () {
+        if (lang === button.dataset.language) return;
+        lang = button.dataset.language;
+        set("language", lang);
+        buildStatic();
+        renderDelayBar();
+        render();
+        syncPull();
+      });
     });
     $("#deptSel").addEventListener("change", function (e) { setDept(e.target.value); });
     $("#myDept").addEventListener("change", function (e) { setDept(e.target.value); });
@@ -474,7 +486,6 @@
     $("#nowBtn").addEventListener("click", jumpNow);
     $("#quickNowBtn").addEventListener("click", jumpNow);
     $("#sidebarSetBtn").addEventListener("click", function () { $("#setBtn").click(); });
-    $("#mobileSetBtn").addEventListener("click", function () { $("#setBtn").click(); });
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape") $("#sheet").hidden = true;
     });

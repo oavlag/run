@@ -1,6 +1,9 @@
 window.RUNDOWN_I18N = {
   en: {
-    primary_nav: "Primary navigation", sections_nav: "Sections", mobile_nav: "Mobile navigation",
+    rundown_title: "Top Rundown",
+    load_error: "Could not load the schedule.", app_title: "TOP 2090 — Eagle | Operations",
+    app_description: "TOP 2090 — Eagle operational schedule.",
+    primary_nav: "Primary navigation", sections_nav: "Sections",
     workspace: "WORKSPACE", schedule: "Schedule", toggle_theme: "Toggle appearance",
     command_center: "EVENT COMMAND CENTER", tagline: "Stay aligned. Find your role. Keep every cue moving.",
     live: "LIVE EVENT TIMELINE", jump_current: "Jump to current", go_to_cue: "Go to cue",
@@ -21,7 +24,10 @@ window.RUNDOWN_I18N = {
     last_change: "Last change by", just_now: "just now", ago: "ago"
   },
   "pt-BR": {
-    primary_nav: "Navegação principal", sections_nav: "Seções", mobile_nav: "Navegação móvel",
+    rundown_title: "Cronograma do TOP",
+    load_error: "Não foi possível carregar o cronograma.", app_title: "TOP 2090 — Eagle | Operações",
+    app_description: "TOP 2090 — Cronograma operacional do Eagle.",
+    primary_nav: "Navegação principal", sections_nav: "Seções",
     workspace: "ÁREA DE TRABALHO", schedule: "Cronograma", settings: "Configurações",
     toggle_theme: "Alternar aparência", command_center: "CENTRAL DO EVENTO",
     tagline: "Acompanhe o cronograma e encontre as tarefas da sua equipe.",
@@ -58,7 +64,10 @@ window.RUNDOWN_I18N = {
       Ministry: "Ministério", Media: "Mídia", Transport: "Transporte" }
   },
   es: {
-    primary_nav: "Navegación principal", sections_nav: "Secciones", mobile_nav: "Navegación móvil",
+    rundown_title: "Cronograma del TOP",
+    load_error: "No se pudo cargar el cronograma.", app_title: "TOP 2090 — Eagle | Operaciones",
+    app_description: "TOP 2090 — Cronograma operativo de Eagle.",
+    primary_nav: "Navegación principal", sections_nav: "Secciones",
     workspace: "ÁREA DE TRABAJO", schedule: "Cronograma", settings: "Configuración",
     toggle_theme: "Cambiar apariencia", command_center: "CENTRO DE OPERACIONES",
     tagline: "Sigue el cronograma y encuentra las tareas de tu equipo.",
