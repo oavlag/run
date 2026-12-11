@@ -18,6 +18,7 @@
   try { delayMeta = JSON.parse(get("delayMeta", "null")); } catch (e) { delayMeta = null; }
   var state = { day: "all", block: "all" };
   var nowTimer = null;
+  var nowTargetRef = null;
 
   function get(k, d) { try { var v = localStorage.getItem(LS + k); return v === null ? d : v; } catch (e) { return d; } }
   function set(k, v) { try { localStorage.setItem(LS + k, v); } catch (e) {} }
@@ -32,14 +33,33 @@
   function deptName(c) { return D.depts[c] ? ((translations[lang].teams || {})[c] || D.depts[c].en) : c; }
 
   /* ---------- tempo ---------- */
-  function eventNowAbs() {
-    var now = new Date();
-    // Compare calendar times without applying daylight-saving offsets to the schedule.
-    var cur = Date.UTC(now.getFullYear(), now.getMonth(), now.getDate(),
-      now.getHours(), now.getMinutes());
-    var b = D.event.dayDates["1"].split("-");
-    return Math.round((cur - Date.UTC(+b[0], +b[1] - 1, +b[2], 0, 0)) / 60000);
+  var scheduleClocks = {
+    ET: makeScheduleClock("America/New_York"),
+    CT: makeScheduleClock("America/Chicago")
+  };
+
+  function makeScheduleClock(timeZone) {
+    return new Intl.DateTimeFormat("en-US", {
+      timeZone: timeZone, calendar: "gregory", numberingSystem: "latn",
+      year: "numeric", month: "numeric", day: "numeric",
+      hour: "numeric", minute: "numeric", hourCycle: "h23"
+    });
   }
+
+  function cuePhase(ref) {
+    var number = parseInt(ref, 10);
+    return number < 13 ? 0 : number < 94 ? 1 : 2;
+  }
+
+  function cueZone(ref) { return cuePhase(ref) === 1 ? "CT" : "ET"; }
+
+  function eventNowAbs(now, clock) {
+    var time = {};
+    clock.formatToParts(now).forEach(function (part) { time[part.type] = Number(part.value); });
+    var wallTime = Date.UTC(time.year, time.month - 1, time.day, time.hour, time.minute);
+    return (wallTime - Date.parse(D.event.dayDates["1"])) / 60000;
+  }
+
   function pad(n) { return (n < 10 ? "0" : "") + n; }
   function shift(hhmm, mins) {
     if (!mins) return hhmm;
@@ -59,7 +79,7 @@
   }
 
   /* ---------- boot ---------- */
-  fetch("data/rundown.json?v=14", { cache: "no-cache" })
+  fetch("data/rundown.json?v=15", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (j) { D = j; init(); })
     .catch(function (e) {
@@ -110,7 +130,7 @@
       eventDates = range.formatRange ? range.formatRange(start, end) : range.format(start) + " – " + range.format(end);
     }
     $("#sidebarDate").textContent = eventDates;
-    $("#footTxt").textContent = D.event.location + " · " + eventDates + " · " + t("device_time");
+    $("#footTxt").textContent = D.event.location + " · " + eventDates + " · " + t("schedule_time");
     renderDelayControls();
 
     var dr = $("#dayRow");
@@ -234,10 +254,10 @@
       '</b><div class="teams-grid">' + tasks + '</div></div>' : '';
     var flag = flagText ? '<div class="flag"><b>' + esc(t('check')) + '</b>' + esc(flagText) + '</div>' : '';
     return '<article class="cue' + (isMine ? ' is-mine' : '') + '" data-ref="' + esc(c.ref) +
-      '" data-abs="' + c.absStart + '" data-absend="' + c.absEnd + '">' +
+      '">' +
       '<div class="cue-hd">' +
       '<div class="tcol"><span class="t1">' + esc(shift(c.start, delay)) + '</span><span class="t2">' +
-      esc(shift(c.end, delay)) + ' · ' + esc(fmtDur(c.durMin)) + '</span></div>' +
+      esc(shift(c.end, delay)) + ' · ' + esc(fmtDur(c.durMin)) + ' · ' + cueZone(c.ref) + '</span></div>' +
       '<div class="mid"><div class="cue-kicker"><span>' + esc(t('cue').toUpperCase()) + ' ' + esc(c.ref) + '</span><i></i><span>' +
       esc(fmtDur(c.durMin)) + '</span><span class="cue-now">' + esc(t("in_progress")) + '</span></div><h3 class="act">' + esc(activityTitle(c)) + '</h3>' +
       '<div class="meta"><span class="tag secTag" style="background:' + c.sectionColor + '">' +
@@ -275,44 +295,51 @@
   function startNow() { paintNow(); if (nowTimer) clearInterval(nowTimer); nowTimer = setInterval(paintNow, 20000); }
 
   function paintNow() {
-    var abs = eventNowAbs(), bar = $("#nowbar");
-    var adj = abs - delay;
-    var all = D.cues;
-    var first = all[0];
-    var last = all.reduce(function (a, b) { return b.absEnd > a.absEnd ? b : a; });
+    var now = new Date();
+    var minutes = {
+      ET: eventNowAbs(now, scheduleClocks.ET) - delay,
+      CT: eventNowAbs(now, scheduleClocks.CT) - delay
+    };
+    var timeline = D.cues.map(function (cue) {
+      var elapsed = minutes[cueZone(cue.ref)];
+      return { cue: cue, untilStart: cue.absStart - elapsed, untilEnd: cue.absEnd - elapsed };
+    });
+    var byRef = new Map(timeline.map(function (entry) { return [entry.cue.ref, entry]; }));
 
-    $$(".cue").forEach(function (el) {
-      var s = +el.dataset.abs, e = +el.dataset.absend;
-      var active = adj >= s && adj < e;
-      el.classList.toggle("is-now", active);
-      el.classList.toggle("is-past", adj >= e);
+    $$(".cue").forEach(function (element) {
+      var entry = byRef.get(element.dataset.ref);
+      element.classList.toggle("is-now", entry.untilStart <= 0 && entry.untilEnd > 0);
+      element.classList.toggle("is-past", entry.untilEnd <= 0);
     });
 
+    var active = timeline.filter(function (entry) { return entry.untilStart <= 0 && entry.untilEnd > 0; });
+    // When the return to Eastern time overlaps Central activities, show the new phase first.
+    var phase = active.reduce(function (latest, entry) {
+      return Math.max(latest, cuePhase(entry.cue.ref));
+    }, -1);
+    var current = active.filter(function (entry) { return cuePhase(entry.cue.ref) === phase; });
+    var pick = current.find(function (entry) { return mine(entry.cue); }) || current[0];
+    var next = timeline.filter(function (entry) { return entry.untilStart > 0; })
+      .sort(function (a, b) { return a.untilStart - b.untilStart; })[0];
+    nowTargetRef = (pick || next)?.cue.ref || null;
+
     var label;
-    if (adj < first.absStart) {
-      label = t("not_started") + " · " + t("starts_in") + " " + fmtGap(first.absStart - adj);
-    } else if (adj >= last.absEnd) {
-      label = t("finished");
+    if (pick) {
+      label = pick.cue.ref + " · " + activityTitle(pick.cue);
+    } else if (next) {
+      var hasStarted = timeline.some(function (entry) { return entry.untilStart <= 0; });
+      label = (hasStarted ? t("next") + ": " + next.cue.ref + " · " + activityTitle(next.cue) : t("not_started")) +
+        " · " + t("starts_in") + " " + fmtGap(next.untilStart);
     } else {
-      var cur = all.filter(function (c) { return adj >= c.absStart && adj < c.absEnd; });
-      // em cues simultâneos, o da minha equipe ganha
-      var pick = cur.filter(mine)[0] || cur[0];
-      if (pick) {
-        label = pick.ref + " · " + activityTitle(pick) + " — " +
-          t("ends_in") + " " + fmtGap(pick.absEnd - adj);
-      } else {
-        var nx = all.filter(function (c) { return c.absStart > adj; })
-          .sort(function (a, b) { return a.absStart - b.absStart; })[0];
-        label = nx ? (t("next") + ": " + nx.ref + " · " + activityTitle(nx) + " — " +
-          t("starts_in") + " " + fmtGap(nx.absStart - adj)) : t("finished");
-      }
+      label = t("finished");
     }
     $("#nowLabel").textContent = label;
-    bar.hidden = false;
+    $("#nowbar").hidden = false;
   }
 
   function jumpNow() {
-    var el = $(".cue.is-now") || $(".cue:not(.is-past)");
+    var target = $$(".cue").find(function (element) { return element.dataset.ref === nowTargetRef; });
+    var el = target || $(".cue.is-now") || $(".cue:not(.is-past)");
     if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
   }
 
@@ -460,7 +487,6 @@
     $("#myDept").addEventListener("change", function (e) { setDept(e.target.value); });
     $("#blockSel").addEventListener("change", function (e) { state.block = e.target.value; render(); });
     $("#nowBtn").addEventListener("click", jumpNow);
-    $("#quickNowBtn").addEventListener("click", jumpNow);
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape") $("#sheet").hidden = true;
     });
