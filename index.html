@@ -9,10 +9,10 @@
   <meta name="apple-mobile-web-app-title" content="TOP 2090">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <title>TOP 2090 — Eagle | Operations</title>
-  <link rel="manifest" href="manifest.webmanifest?v=15">
+  <link rel="manifest" href="manifest.webmanifest?v=16">
   <link rel="icon" href="assets/eagle.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/eagle-192.png">
-  <link rel="stylesheet" href="app.css?v=15">
+  <link rel="stylesheet" href="app.css?v=16">
 </head>
 <body data-theme="dark">
 <div id="boot" class="boot"><div class="boot-in"><img class="boot-logo" src="assets/eagle.svg" alt="" width="76" height="76"><p>TOP 2090</p><div class="boot-spinner"></div></div></div>
@@ -68,7 +68,7 @@
               <button type="button" data-delay="30">+30</button>
             </div>
           </fieldset>
-          <div class="filter-fields"><label class="filter-field"><span data-i18n="your_team">YOUR TEAM</span><select id="deptSel" class="sel"></select></label><label class="filter-field"><span data-i18n="moment">MOMENT</span><select id="blockSel" class="sel"></select></label></div>
+          <div class="filter-fields"><label class="filter-field"><span data-i18n="your_team">YOUR TEAM</span><select id="deptSel" class="sel"></select></label><label class="filter-field"><span data-i18n="lead">Lead</span><select id="leadSel" class="sel"></select></label></div>
           <div class="modes" id="modeRow" hidden role="group" aria-label="My team mode" data-i18n-label="team_mode"><button id="modeAll" class="chip mode" aria-pressed="true">Full schedule</button><button id="modeMine" class="chip mode" aria-pressed="false">Only my cues</button></div>
           <div class="filter-bottom"><span id="count" class="count">Loading schedule…</span><div class="progress-summary"><span id="progressText">0% complete</span><div class="progress-track"><div class="progress-fill" id="progressFill"></div></div></div></div>
         </div>
@@ -77,12 +77,12 @@
         <div id="empty" class="empty" hidden><div class="empty-icon">⌕</div><h3>No cues found</h3><p>Try removing a filter or using a different search.</p></div>
       </section>
 
-      <footer class="foot"><div class="foot-brand">TOP <span>2090</span> <span class="foot-divider">/</span> Eagle</div><p id="footTxt"></p><span data-i18n="built_journey">Built for the journey.</span></footer>
+      <footer class="foot"><div class="foot-brand">TOP <span>2090</span> <span class="foot-divider">/</span> Eagle Path</div></footer>
     </main>
   </div>
 </div>
 <div id="sheet" class="sheet" hidden><div class="sheet-bg" data-close></div><div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sheetTitle"><div class="sheet-hd"><div><small data-i18n="personalize">PERSONALIZE YOUR VIEW</small><strong id="sheetTitle">Settings</strong></div><button class="icon-btn" data-close aria-label="Close settings" data-i18n-label="close_settings">✕</button></div><label class="fld"><span id="lblMyDept">My team</span><select id="myDept" class="sel"></select></label><div class="fld"><span id="lblDelay">Running late</span><div class="delayctl" id="delayctl"><button data-delay="-15">−15</button><button data-delay="-5">−5</button><output id="delayVal">0</output><button data-delay="5">+5</button><button data-delay="15">+15</button><button type="button" data-delay="0" class="zero" data-i18n="reset">Reset</button></div><p id="delayHint" class="hint"></p></div><div class="fld"><button id="clearDone" class="outline-btn wide">Clear all ticks</button></div><p id="verTxt" class="hint version-note"></p></div></div>
 <button id="installBtn" class="install" hidden data-i18n="install">Add to home screen</button>
-<script src="config.js?v=15"></script><script src="i18n.js?v=15"></script><script src="app.js?v=15"></script>
+<script src="config.js?v=16"></script><script src="i18n.js?v=16"></script><script src="app.js?v=16"></script>
 </body>
 </html>

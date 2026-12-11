@@ -16,7 +16,8 @@
   var delay = parseInt(get("delay", "0"), 10) || 0;
   var delayMeta = null;
   try { delayMeta = JSON.parse(get("delayMeta", "null")); } catch (e) { delayMeta = null; }
-  var state = { day: "all", block: "all" };
+  var state = { day: "all", lead: "" };
+  var leadGroups = new Map();
   var nowTimer = null;
   var nowTargetRef = null;
 
@@ -79,7 +80,7 @@
   }
 
   /* ---------- boot ---------- */
-  fetch("data/rundown.json?v=15", { cache: "no-cache" })
+  fetch("data/rundown.json?v=16", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (j) { D = j; init(); })
     .catch(function (e) {
@@ -130,7 +131,6 @@
       eventDates = range.formatRange ? range.formatRange(start, end) : range.format(start) + " – " + range.format(end);
     }
     $("#sidebarDate").textContent = eventDates;
-    $("#footTxt").textContent = D.event.location + " · " + eventDates + " · " + t("schedule_time");
     renderDelayControls();
 
     var dr = $("#dayRow");
@@ -153,7 +153,7 @@
     $("#modeAll").textContent = t("all_cues");
     $("#modeMine").textContent = t("only_mine");
 
-    fillBlocks();
+    fillLeads();
 
     $("#verTxt").textContent = t("data_version") + ": " + D.event.version +
       " · rev " + D.event.revision + " · " + D.cues.length + " " + t("cues");
@@ -167,30 +167,46 @@
       .format(new Date(D.event.dayDates[day]));
   }
 
-  function fillBlocks() {
-    var seen = [], sel = $("#blockSel"), cur = state.block;
-    D.cues.forEach(function (c) {
-      if (state.day !== "all" && String(c.day) !== state.day) return;
-      if (!seen.some(function (entry) { return entry.en.block === c.en.block; })) seen.push(c);
+  function leadKey(cue) { return (cue.en.lead || "").trim().toLowerCase(); }
+
+  function fillLeads() {
+    var labels = new Map(), seen = new Set(), selector = $("#leadSel");
+    leadGroups.clear();
+    D.cues.forEach(function (cue) {
+      var key = leadKey(cue);
+      if (!key || seen.has(key)) return;
+      seen.add(key);
+      var label = cueText(cue, "lead").trim();
+      var lookup = label.toLocaleLowerCase(lang);
+      if (!labels.has(lookup)) labels.set(lookup, { label: label, keys: new Set() });
+      labels.get(lookup).keys.add(key);
     });
-    sel.innerHTML = '<option value="all">' + esc(t("all_moments")) + "</option>" +
-      seen.map(function (c) { return '<option value="' + esc(c.en.block) + '">' + esc(cueText(c, "block")) + "</option>"; }).join("");
-    sel.value = seen.some(function (c) { return c.en.block === cur; }) ? cur : "all";
-    state.block = sel.value;
+    var selected = "";
+    var options = Array.from(labels.values()).sort(function (a, b) {
+      return a.label.localeCompare(b.label, lang);
+    }).map(function (group) {
+      var key = group.keys.values().next().value;
+      leadGroups.set(key, group.keys);
+      if (group.keys.has(state.lead)) selected = key;
+      return '<option value="' + esc(key) + '">' + esc(group.label) + "</option>";
+    });
+    selector.innerHTML = '<option value="">' + esc(t("all_leads")) + "</option>" + options.join("");
+    selector.value = selected;
   }
 
   /* ---------- filtros ---------- */
   function mine(c) { return myDept !== "all" && c.depts.indexOf(myDept) >= 0; }
 
-  function match(c) {
+  function match(c, selectedLeads) {
     if (state.day !== "all" && String(c.day) !== state.day) return false;
     if (onlyMine && myDept !== "all" && !mine(c)) return false;
-    if (state.block !== "all" && c.en.block !== state.block) return false;
+    if (selectedLeads && !selectedLeads.has(leadKey(c))) return false;
     return true;
   }
 
   function render() {
-    var rows = D.cues.filter(match);
+    var selectedLeads = leadGroups.get($("#leadSel").value);
+    var rows = D.cues.filter(function (cue) { return match(cue, selectedLeads); });
     var html = "", curDay = null, curBlock = null;
     rows.forEach(function (c) {
       if (c.day !== curDay) {
@@ -442,7 +458,7 @@
       var chip = ev.target.closest(".chip.day");
       if (chip) {
         $$(".chip.day").forEach(function (o) { o.setAttribute("aria-pressed", String(o === chip)); });
-        state.day = chip.dataset.day; fillBlocks(); render(); return;
+        state.day = chip.dataset.day; render(); return;
       }
       var md = ev.target.closest("#modeAll,#modeMine");
       if (md) { onlyMine = (md.id === "modeMine"); set("onlyMine", onlyMine ? "1" : "0"); render(); return; }
@@ -485,7 +501,7 @@
     });
     $("#deptSel").addEventListener("change", function (e) { setDept(e.target.value); });
     $("#myDept").addEventListener("change", function (e) { setDept(e.target.value); });
-    $("#blockSel").addEventListener("change", function (e) { state.block = e.target.value; render(); });
+    $("#leadSel").addEventListener("change", function (e) { state.lead = e.target.value; render(); });
     $("#nowBtn").addEventListener("click", jumpNow);
     document.addEventListener("keydown", function (e) {
       if (e.key === "Escape") $("#sheet").hidden = true;
