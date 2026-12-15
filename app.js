@@ -73,14 +73,8 @@
     if (h && mm) return h + "h " + pad(mm) + "m";
     return h ? h + "h" : mm + "m";
   }
-  function fmtGap(m) {
-    m = Math.abs(m);
-    if (m < 60) return m + " " + t("min");
-    return Math.floor(m / 60) + "h " + pad(m % 60) + "m";
-  }
-
   /* ---------- boot ---------- */
-  fetch("data/rundown.json?v=16", { cache: "no-cache" })
+  fetch("data/rundown.json?v=17", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (j) { D = j; init(); })
     .catch(function (e) {
@@ -338,19 +332,6 @@
     var next = timeline.filter(function (entry) { return entry.untilStart > 0; })
       .sort(function (a, b) { return a.untilStart - b.untilStart; })[0];
     nowTargetRef = (pick || next)?.cue.ref || null;
-
-    var label;
-    if (pick) {
-      label = pick.cue.ref + " · " + activityTitle(pick.cue);
-    } else if (next) {
-      var hasStarted = timeline.some(function (entry) { return entry.untilStart <= 0; });
-      label = (hasStarted ? t("next") + ": " + next.cue.ref + " · " + activityTitle(next.cue) : t("not_started")) +
-        " · " + t("starts_in") + " " + fmtGap(next.untilStart);
-    } else {
-      label = t("finished");
-    }
-    $("#nowLabel").textContent = label;
-    $("#nowbar").hidden = false;
   }
 
   function jumpNow() {
