@@ -74,7 +74,7 @@
     return h ? h + "h" : mm + "m";
   }
   /* ---------- boot ---------- */
-  fetch("data/rundown.json?v=19", { cache: "no-cache" })
+  fetch("data/rundown.json?v=20", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (j) { D = j; init(); })
     .catch(function (e) {
@@ -244,9 +244,11 @@
     var isMine = mine(c);
     var localizedTasks = cueText(c, "tasks") || c.tasks;
     var flagText = cueText(c, "flag");
-    var tags = c.depts.map(function (d) {
-      return '<span class="tag team-tag' + (d === myDept ? ' own' : '') +
-        '" style="background:' + D.depts[d].color + '">' + esc(deptName(d)) + '</span>';
+    var teamDots = c.depts.map(function (d) {
+      var name = esc(deptName(d));
+      return '<span class="team-dot' + (d === myDept ? ' own' : '') +
+        '" role="img" aria-label="' + name + '" title="' + name +
+        '" style="background:' + D.depts[d].color + '"></span>';
     }).join('');
     var job = isMine ? '<div class="job"><b>' + esc(t('your_job')).toUpperCase() +
       '</b>' + esc(localizedTasks[myDept] || t('no_task')) + '</div>' : '';
@@ -271,7 +273,7 @@
       '<div class="mid"><div class="cue-kicker"><span>' + esc(t('cue').toUpperCase()) + ' ' + esc(c.ref) + '</span><i></i><span>' +
       esc(fmtDur(c.durMin)) + '</span><span class="cue-now">' + esc(t("in_progress")) + '</span></div><h3 class="act">' + esc(activityTitle(c)) + '</h3>' +
       '<div class="meta"><span class="tag secTag" style="background:' + c.sectionColor + '">' +
-      esc(sectionName(c.section)) + '</span>' + tags + '</div>' + job + '</div>' +
+      esc(sectionName(c.section)) + '</span>' + teamDots + '</div>' + job + '</div>' +
       '<div class="cue-actions"><button class="tick" aria-label="' + esc(t('done')) + '" aria-pressed="' +
       'false"><span aria-hidden="true">✓</span></button><button type="button" class="cue-chevron" aria-expanded="false" aria-label="' + esc(t("cue_details")) + ' ' + esc(c.ref) + '">⌄</button></div></div>' +
       '<div class="cue-bd">' + dl + teamBlock + flag + '</div></article>';

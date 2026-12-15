@@ -112,9 +112,15 @@ a:focus-visible, summary:focus-visible { outline-color: var(--accent-strong); }
   border-color: #237a58;
   color: #fff;
 }
-.meta .team-tag {
-  font-size: .625rem;
-  padding: 2px 5px;
+.team-dot {
+  width: 10px;
+  height: 10px;
+  align-self: center;
+  border-radius: 50%;
+}
+.team-dot.own {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
 }
 
 .cue-kicker { flex-wrap: wrap; }
