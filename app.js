@@ -74,7 +74,7 @@
     return h ? h + "h" : mm + "m";
   }
   /* ---------- boot ---------- */
-  fetch("data/rundown.json?v=17", { cache: "no-cache" })
+  fetch("data/rundown.json?v=18", { cache: "no-cache" })
     .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
     .then(function (j) { D = j; init(); })
     .catch(function (e) {
